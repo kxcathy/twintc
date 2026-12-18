@@ -1,0 +1,106 @@
+\section{The Cost Model: When and Where to Contract}
+\label{sec:pricing}
+A query starts from a sorted host CSR and ends with the integer on the
+host. A contracted GPU query costs $S+B+U+K+D$: selection, build,
+upload with device allocation, kernel with readback, and deallocation;
+a contracted CPU query costs $S+B+K_C$, Reuse $S+K_N$, and the raw GPU
+route $U_N+K_G+D$. We charge every term to every query, ours and the
+public counters' alike, and call such times \emph{end-to-end}; only
+creating the CUDA context and, in a process's first call, setting up
+the device memory pool are left out (\S\ref{sec:e2e} measures the
+latter).
+
+\paragraph{The model.}
+Contraction pays if and only if $B$ plus the cheaper finish on the
+quotient beats the best uncontracted route. The finish is cheap: the
+quotient's wedges fall by order $s^3$ (\S\ref{sec:algebra}). The build
+is not: it is one pass over all $2m$ adjacency entries. Every
+uncontracted route also has to consume the scalar graph, by counting it
+or by moving it to the GPU, so the decision reduces to a single
+comparison: \emph{is one streaming pass over the edges cheaper than the
+cheapest way to consume the scalar graph?} With per-edge costs $k_N$
+(uncontracted count), $k_B$ (build) and $k_Q$ (quotient count), it pays
+iff $e_q/m<(k_N-k_B)/k_Q$; because compression is bimodal
+(\S\ref{sec:census}), the gate's cutoff of 0.8 is not critical. Four predictions follow, and
+\S\ref{sec:breakeven} confirms each of them.
+
+\paragraph{The model, observed.} Contraction changes what a query's cost
+depends on. Over the 72 matrices of set A (\S\ref{sec:broad}), the best
+uncontracted time follows the edge count $m$ ($R^2=0.67$ in a log--log
+fit, against 0.44 on the quotient size $e_q$); the best contracted time
+follows $e_q$ ($R^2=0.84$, against 0.32 on $m$;
+Figure~\ref{fig:quotient}). Although every contracted query still
+streams all $2m$ entries, that pass is cheap enough that the rest of
+the time is set by the quotient: per input edge, queries on matrices
+with at least 4M edges cost 0.17\,ns contracted against 0.32\,ns
+uncontracted (medians). The input enters only through one streaming
+pass; the irregular work scales with $e_q$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig-quotient}
+\caption{Contraction moves a query's cost from the input to the
+quotient: best end-to-end times on the 72 matrices of set A (H100,
+pageable input) against the edge count (left) and the quotient size
+(right).}
+\label{fig:quotient}
+\end{figure}
+
+
+\noindent\textbf{P1, size.} The pass brings fixed costs (a second traversal, an
+allocation, a transfer) that matter only when the whole query is short:
+small inputs lose, and the gain grows with $m$.
+
+\noindent\textbf{P2, host cores.} Reuse is bound by irregular intersections and
+keeps scaling with cores, while a streaming pass saturates earlier:
+the gain shrinks as cores are added, but persists.
+
+\noindent\textbf{P3, process state.} A GPU finish pays a one-time device setup in
+a fresh process, while the CPU finish does not: a cold query should
+finish on the CPU.
+
+\noindent\textbf{P4, placement.} The pass belongs on the side of the PCIe link
+that reads the scalar graph anyway. From pageable memory the link is
+slow (10--15\,GB/s), so the host should build and ship a payload
+11--38$\times$ smaller. From pinned memory the scalar CSR crosses at
+46--52\,GB/s, and the GPU builds the quotient in under a millisecond
+(\S\ref{sec:build}; its twin test is latency-bound, Appendix~\ref{app:extra}); now the host route still ships only $e_q/m$ of
+the graph but pays a host pass, while the device route ships all of it
+and builds almost for free. The side is therefore set by compression:
+the host when the quotient is small, the device when $e_q/m$ is large.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.96\columnwidth]{fig-placement}
+\caption{Prediction P4 on 80 matrices (the ten compressible evaluation
+matrices and set A; one session): best uncontracted over best
+contracted time. With pinned input, a host-only design loses on 35;
+adding the device build restores the win. Right of the dotted line
+($m\ge4$M) every pageable point and every pinned point with both builds
+lies above 1.}
+\label{fig:placement}
+\end{figure}
+
+P4 matters most (Figure~\ref{fig:placement}). A host-only design loses on seven of the ten
+compressible evaluation matrices once the input is pinned
+(\S\ref{sec:breakeven}); placing the pass on the
+right side of the link recovers the win. A single threshold on $e_q/m$, which the
+gate's sample estimates, makes the choice. Fitted on the ten evaluation
+matrices alone (build on the device iff $e_q/m\ge0.08$), it picks
+the faster build on 65 of the 70 \emph{held-out} matrices of set A,
+within 1.02$\times$ of the better build in geometric mean, whereas
+always building on the device or always on the host loses
+1.31$\times$ and 1.21$\times$. With the faster build, contraction beats every
+uncontracted route on all 40 compressible matrices with at least 4M
+edges that we measured, from pageable and pinned memory alike
+(\S\ref{sec:broad}). The
+model also says what decides contraction in practice: the quotient's
+size, which a 64-arc sample estimates before any build (the
+\emph{gate}, \S\ref{sec:selector}), not machine-specific timings.
+Only the placement threshold depends on the platform; one session on
+the ten evaluation matrices recalibrates it (\S\ref{sec:portability}).
+TwinTC also ships with a fitted selector (contract if the sampled arc
+ratio is below 0.8 and a regression fitted at 8 threads predicts a gain),
+then picks the finish from the payload size and the exact CPU work,
+which it obtains from row metadata alone (Appendix~\ref{app:identity});
+it does not transfer to other machines (\S\ref{sec:selector}).

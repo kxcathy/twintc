@@ -1,0 +1,24 @@
+\section{Exact CPU work from row metadata}
+\label{app:identity}
+Write $f_v=d^+_Q(v)$ for the forward degree of run $v$ in the oriented
+quotient $Q$, $d^-_Q(v)$ for its backward degree, $w_v$ for its width
+and $g_v=d_G(r_v)+1-w_v$ for its external scalar degree, which two CSR
+offsets give. Let $L$ be the sum, over nonempty forward rows, of the
+forward degree of the last destination in each row. The CPU finish
+skips that last traversal, so its number of inner marker reads is
+$M=\sum_v f_v d^-_Q(v)-L$, and gathering it directly costs $O(q+b)$.
+Complete joins imply $g_v=\sum_{u\in N_Q(v)}w_u$. For any width $s$,
+let $E_s=\{u:w_u\neq s\}$ be the runs of \emph{exceptional} width.
+Substituting $w_u=s+(w_u-s)$, multiplying by $f_v$, summing over $v$,
+swapping endpoints in the correction and using
+$d_Q(v)=d^-_Q(v)+f_v$ gives
+\[
+s\Bigl(M+L+\sum_v f_v^2\Bigr)=\sum_v f_vg_v-\sum_{u\in E_s}(w_u-s)\!\!\sum_{v\in N_Q(u)}\!\! f_v .
+\]
+The first sum and $L$ need only row metadata and at most one
+destination per row; the second visits the representative rows of
+exceptional runs only. At uniform width the cost is $O(q)$ regardless
+of $b$. The implementation picks $s$ as the width whose runs carry the
+most external scalar degree, and gathers $M$ directly instead when the
+exceptional runs carry more than half of $b$. Signed 128-bit
+arithmetic protects the intermediate subtraction.

@@ -1,0 +1,4 @@
+platform,pinned_upload_gb_s,fitted_threshold,heldout_right,heldout_regret,h100_cutoff_right,h100_cutoff_regret,gate_right,large_wins,large_geomean
+H100,48.5,0.0825,65/70,1.024,65/70,1.024,85/91,32/32,2.39
+H200,49.3,0.0825,67/70,1.022,67/70,1.022,85/91,32/32,2.42
+Desktop,9.7,1.0,68/70,1.002,37/70,1.418,79/91,32/32,1.48

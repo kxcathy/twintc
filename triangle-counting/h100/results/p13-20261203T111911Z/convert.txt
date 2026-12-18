@@ -1,0 +1,11 @@
+ready /work/USER/tc-h100/cohort-inputs/af_shell1.sg
+ready /work/USER/tc-h100/cohort-inputs/msdoor.sg
+ready /work/USER/tc-h100/cohort-inputs/Fault_639.sg
+ready /work/USER/tc-h100/cohort-inputs/Emilia_923.sg
+ready /work/USER/tc-h100/cohort-inputs/inline_1.sg
+ready /work/USER/tc-h100/cohort-inputs/ldoor.sg
+ready /work/USER/tc-h100/cohort-inputs/Hook_1498.sg
+ready /work/USER/tc-h100/cohort-inputs/Geo_1438.sg
+ready /work/USER/tc-h100/cohort-inputs/Serena.sg
+ready /work/USER/tc-h100/cohort-inputs/audikw_1.sg
+wrote /work/USER/tc-h100/cohort-inputs/inputs.csv and /work/USER/tc-h100/cohort-inputs/manifest.csv

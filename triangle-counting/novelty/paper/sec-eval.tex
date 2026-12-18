@@ -1,0 +1,386 @@
+\section{Evaluation}
+\label{sec:eval}
+The evaluation asks three things: whether TwinTC beats the state of
+the art end-to-end (\S\ref{sec:e2e}, \S\ref{sec:broad}), whether every
+prediction of the cost model holds (\S\ref{sec:local}--\S\ref{sec:breakeven}),
+and which decision matters in practice (\S\ref{sec:selector}).
+
+\subsection{Setup}
+\label{sec:setup}
+\paragraph{Platform.}
+All measurements run on an HGX node of a national HPC cluster with two
+Xeon Platinum 8480+ sockets and H100 80\,GB HBM3 GPUs on
+PCIe~5.0$\times$16 links (CUDA~12.4, GCC~12.5, \texttt{-O3
+-march=native}). The scheduler grants at most 12 cores per GPU, so runs
+use one GPU and 12 cores on one socket (\texttt{OMP\_PLACES=cores}),
+except the scaling runs (\S\ref{sec:scale}).
+
+\paragraph{Inputs.}
+Before measuring any of its large members, we fixed a cohort of eight
+SuiteSparse matrices~\cite{suitecollection} by a written rule: two
+compressible matrices from earlier development (msdoor, af\_shell1;
+9.4 and 8.5M edges), two incompressible controls (hugetric-00010~\cite{dimacs10},
+nd12k), and four large structural matrices. Of ten structural
+candidates with more than 20M nonzeros, eight have
+$e_q/m\le0.5$; the cohort takes the four largest, at most two per
+SuiteSparse group (ldoor, audikw\_1, Geo\_1438, Serena). The cohort is
+not independent of development: we also profiled the builder on
+audikw\_1, and the selector was fitted partly on ldoor. A secondary set
+($^\dagger$) adds the other six candidates: four excluded by the group
+cap (Hook\_1498, inline\_1, Fault\_639, Emilia\_923) and two with
+$e_q/m\ge0.96$ (Flan\_1565, bone010). We call these 14 the
+\emph{evaluation matrices} (Table~\ref{tab:inputs}); ten compress. As
+in the census, a matrix becomes the undirected graph of its
+off-diagonal pattern, excluding explicitly stored zeros.
+
+\paragraph{Routes.}
+Table~\ref{tab:routes} defines the routes. TwinTC's uncontracted
+route, \emph{Reuse}, uses a 64-arc sample to pick one of three kernels;
+on all FEM matrices it is an ID-oriented marker count that processes
+rows backward and, when row $u$'s forward neighbors other than $u+1$
+equal those of row $u+1$, reuses the count of $u+1$. This shortcut
+exploits consecutive twins without any build; without it (No-reuse),
+the kernel is 2.46--4.01$\times$ slower on the ten compressible graphs,
+yet still 2.22$\times$ faster than GAP. Host buffers are pageable
+except for Raw-P and C-Dev.
+
+The public counters are GAP's \texttt{tc}~\cite{sysgap},
+TriBIT~\cite{tribit26} and BTC-TC~\cite{btctc26} (commits 941462c,
+ec747b7 and d59e488). GAP uses our threads and placement and its own
+trial clock, which excludes loading but includes its optional degree
+relabeling. TriBIT runs in its plain and sorted modes, and BTC-TC with
+full preprocessing and automatic reordering, without reordering, or
+with a host-built lower-triangle input. The GPU counters are timed
+end-to-end like our routes, paying preprocessing and transfers on every
+call. Per graph we report the fastest counter and configuration.
+
+\begin{table}[t]
+\caption{Routes, all from the same sorted host CSR to the count on the
+host. TwinTC: Reuse, C-CPU, C-GPU and the selectors.}
+\label{tab:routes}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lp{0.76\columnwidth}@{}}\toprule
+Reuse & TwinTC's CPU counter on the scalar graph, with row reuse (\S\ref{sec:setup})\\
+No-reuse & Reuse without its consecutive-row reuse (ablation)\\
+C-CPU, C-GPU & TwinTC's contraction with the builder of \S\ref{sec:build}, CPU or GPU finish\\
+No prefetch & C-CPU or C-GPU with the earlier builder, whose emit chains dependent loads and does not prefetch (\S\ref{sec:build})\\
+Raw & symmetric scalar CSR uploaded from pageable memory, counted on the GPU\\
+Raw-P & Raw from a copy page-locked once per process, outside the timed calls\\
+C-Dev & Raw-P's upload, then contraction and count on the GPU (\S\ref{sec:build}); separate session\\
+Oriented & host orients the CSR; only forward arcs are uploaded\\
+Policy & the deployed selector (\S\ref{sec:pricing}); at 12 cores it equals Reuse\\
+Rule & the parameter-free rule of \S\ref{sec:selector}\\
+Oracle & per graph in hindsight, the fastest of Reuse, C-CPU, C-GPU, No prefetch, the compact layout of Appendix~\ref{sec:lessons}, Raw and Oriented; No prefetch and the compact layout won on no compressible graph\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{Protocol and statistics.}
+Each session uses 7 fresh processes; each warms up every route once,
+then times 3 rounds in shuffled order, with the public counters in the
+same processes and the graph order rotated. We form paired per-process
+ratios of 3-round medians and report their geometric mean with a 95\%
+bootstrap over processes. Every in-house, TriBIT and BTC-TC count
+matched its reference. The intervals cover noise within a session, not
+between nodes: across sessions, Reuse over C-GPU varied by 6\% and the
+public margin by up to 30\% (7.40 vs.\ 9.59 on six graphs), so we read
+intervals as lower bounds, give public margins as ranges, and never mix
+times across sessions; the broad set, scaling, cold, per-vertex and
+device-build results each come from their own session.
+
+\begin{table}[t]
+\caption{Evaluation matrices: $n$ vertices, $m$ edges, and the shares
+$q/n$ and $e_q/m$ of runs and quotient edges after consecutive
+contraction. $^\dagger$: secondary inputs.}
+\label{tab:inputs}
+\small
+\input{tab-inputs}
+\end{table}
+
+\subsection{Where consecutive twins occur}
+\label{sec:census}
+\textbf{Consecutive twins are common where they matter and rarely cost compression.} We contracted every square, pattern-symmetric SuiteSparse matrix with
+at most 20M nonzeros (a cap set by our download and disk
+budget): 1,313 matrices, 1,290 with edges, none failing. The larger
+evaluation matrices were contracted separately. The distribution of
+$e_q/m$ is bimodal: the median is 1.000, but matrices that compress
+usually compress deeply (median 0.11 among those with $e_q/m\le0.5$;
+only 33 of the 1,290 lie in $(0.7,0.9]$).
+Contraction removes at least 20\% of the edges ($e_q/m\le0.8$) in
+17.0\% of all matrices, 34.9\% of the structural/FEM group (571
+matrices), 4.2\% of graphs and networks (408), and 1.4\% of
+optimization and control matrices. Among matrices with at least 1M
+edges, the rate is 70/106 (66.0\%) in the structural/FEM group and
+60/64 (93.8\%) among those whose SuiteSparse \emph{kind} contains
+``structural''. Restricting to consecutive IDs rarely changes
+\emph{whether} a matrix compresses (only 3.0\% compress globally but
+not consecutively), but it changes \emph{how much}: the consecutive
+quotient keeps up to 1.78$\times$ the edges of the global one
+(\S\ref{sec:hash}).
+Figure~\ref{fig:census} in the appendix shows the distributions.
+
+\paragraph{Vertex order.}
+Under RCM and decreasing-degree orders, which keep twins adjacent
+because twins have equal degrees, no evaluation matrix compresses worse
+than in its natural order (msdoor improves from 0.051 to 0.034; exact
+hashing: 0.033); a random relabeling destroys every run.
+
+\subsection{End-to-end queries}
+\label{sec:e2e}
+\begin{table*}[t]
+\caption{Median end-to-end query time (ms), 7 processes $\times$ 3 rounds.
+Reuse/C-GPU: geometric mean of per-process ratios (95\% intervals
+within $\pm$0.11); on the controls (bottom) it reflects the GPU, not
+contraction. \emph{Public}: fastest public counter (G: GAP, T: TriBIT,
+B: BTC-TC). $^\dagger$: secondary inputs.}
+\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tab-main}
+\end{table*}
+
+\textbf{On every compressible evaluation matrix, contraction beats TwinTC's own fast uncontracted route, and TwinTC beats every public counter.} Table~\ref{tab:main} gives per-graph times and Table~\ref{tab:cohort}
+the summary. We call contraction with a GPU finish \emph{the}
+contracted query, as it is the faster finish on every compressible
+graph except af\_shell1. It beats Reuse on every
+compressible graph in 7 of 7 processes, by 1.59--2.71$\times$
+(geometric mean 2.35$\times$ over all ten, 2.20$\times$ over the six
+cohort graphs); the four secondary graphs fall in the same range. The
+prefetching emit speeds up the contracted CPU query by 1.23$\times$ on
+the six.
+
+\paragraph{Comparison with the state of the art.}
+\input{tab-sota}
+Table~\ref{tab:sota} and Figure~\ref{fig:pergraph} (appendix) compare TwinTC,
+with routes chosen by the hindsight-free rule (\S\ref{sec:selector}),
+against each public counter in its fastest configuration per graph.
+Every counter pays its own preprocessing and transfers, which GPU
+evaluations often exclude~\cite{fox2018adaptive}. TwinTC is faster than
+each on every compressible matrix we measured: by 8.9--15.3$\times$ in
+geometric mean on the ten compressible evaluation matrices, by
+6.8--12.8$\times$ on set A, and by at least 1.35$\times$ on every
+matrix of set A.
+
+\textbf{The margin has three sources} (Table~\ref{tab:breakdown}).
+Disabling row reuse isolates the first two: No-reuse, a plain
+ID-oriented marker count, is already 1.27$\times$ faster than the
+fastest public counter, because the GPU counters pay their
+preprocessing and transfers on every query; row reuse adds
+2.96$\times$, and the rule's contraction 2.36$\times$. On set A, which
+has no No-reuse runs, the first two together give 3.89$\times$ and
+contraction 1.6$\times$. BTC-TC is the strongest public counter, fastest on 11 of
+the 14 evaluation matrices, mostly without reordering; GAP's heuristic
+relabeled none of them, and forced relabeling slowed it
+1.6--5.0$\times$. GBBS and GKTc, timed in a separate session, are
+29.9$\times$ and 18.5$\times$ slower than TwinTC in hindsight on the
+compressible matrices and 33.9$\times$ and 17.9$\times$ on set A.
+
+Part of the GPU counters' deficit lies outside their kernels: BTC-TC's
+kernel is only 0.6--2.8\% of its query (0.11--1.50\,ms), and TriBIT
+spends 49--57\% of its query on host preparation. Kernel against
+kernel, our weighted count is 1.5--6.1$\times$ faster than BTC-TC's.
+When the scalar graph already resides on the GPU, C-Dev's build plus
+count is 1.6--1.8$\times$ faster than counting the scalar graph there.
+
+\paragraph{Pinned and resident BTC-TC.} In a separate session (the ten
+compressible matrices and 30 more of set A with $m\ge4$M), BTC-TC's
+input was page-locked once per process, like Raw-P's and C-Dev's. Pinning speeds BTC-TC up 1.4$\times$, yet TwinTC
+with pinned input is 7.8$\times$ (10/10) and 13.8$\times$ (30/30)
+faster (Table~\ref{tab:pinned}). From a CSR already resident on the
+GPU, BTC-TC with its own device preprocessing is 57--60$\times$ slower
+than C-Dev's build plus count; BTC-TC's kernel alone is faster on 29
+of the 30 large matrices, the boundary stated in \S\ref{sec:conclusion}.
+
+\begin{table}[t]
+\caption{Geometric means [95\% CI] over the six compressible cohort graphs
+and all ten compressible evaluation matrices.}
+\label{tab:cohort}
+\small
+\setlength{\tabcolsep}{2.5pt}
+\input{tab-cohort}
+\end{table}
+
+\paragraph{Where the time goes.}
+In the contracted query, the build takes 57--79\% of the time and the
+upload 16--29\%; kernel and readback take at most 0.30\,ms. The payload
+is 11--38$\times$ smaller than the scalar CSR (2.7--19.2 vs.\
+70--311\,MB).
+
+\paragraph{Pinned memory and orientation.}
+Our routes upload from pageable memory at 10--15\,GB/s. Oriented
+uploads only forward arcs but pays host-side orientation
+(0.84--1.13$\times$ Raw). Raw-P uploads from pre-pinned memory at
+46--52\,GB/s and beats host-built contraction on seven of the ten
+compressible graphs. C-Dev (separate session, 99 graphs, all 14,553
+counts exact) answers this: its device build takes 0.23--0.73\,ms
+against 1.0--9.8\,ms on the host, its count 0.05--0.29\,ms against
+0.36--3.55\,ms for Raw-P's scalar kernel, and it beats Raw-P on all ten
+(1.14$\times$ [1.11, 1.17]). From pageable memory, C-Dev is
+3.0$\times$ slower than C-GPU, exactly as P4 predicts.
+
+\paragraph{Cold queries.}
+Timed as the only call of a fresh process (separate session), the CPU
+finish wins every cold query exactly as P3 predicts: C-CPU beats Reuse
+by 1.50$\times$ and the best uncontracted route by 1.47$\times$
+(Table~\ref{tab:breakeven}). The GPU finish's first call additionally
+sets up the device memory pool (8.5--10.5\,ms), which is why the model
+sends cold queries to the CPU.
+
+\paragraph{Controls.}
+On the four incompressible matrices, forced C-CPU is 2.3--3.0$\times$
+slower than Reuse; the GPU wins there as a GPU effect (Raw or Oriented
+take 6.3--39.2\,ms against Reuse's 17.7--109.7\,ms), so incompressible
+inputs need a correct fallback.
+
+\subsection{Breadth: all large compressible census matrices}
+\label{sec:broad}
+\input{tab-broad}
+\textbf{On every large compressible matrix fixed in advance, contraction wins from pageable and from pinned memory.} Because the evaluation matrices are few and overlap development, we
+fixed two census sets before further timing. Set A contains every
+matrix with at least 1M edges and $e_q/m\le0.8$ (72 matrices, 1.0--9.4M
+edges, 59 structural); set B, for the gate, contains all seven with
+$0.8<e_q/m\le0.95$ and 12 drawn at random from those with $e_q/m>0.95$.
+One session timed all routes and public counters on all 91 (11,466
+exact counts; Table~\ref{tab:broad}). From pageable memory, contraction beats the faster of
+Reuse and Raw on 67 of the 72 (1.69$\times$) and on \emph{all} 32 with
+at least 4M edges (2.07$\times$). From pinned memory, with C-Dev
+(separate session), it beats the faster of Reuse and Raw-P on 58 of the
+72 (1.40$\times$) and again on all 32 large ones (1.66$\times$). Every
+loss in either regime has at most 2.3M edges (P1); the worst,
+TSC\_OPF\_1047, is a 0.34\,ms query. On the 19 incompressible matrices
+of set B, Raw-P beats C-Dev on all, so the gate remains necessary.
+
+\textbf{Contraction moves a query's cost from the input to the
+quotient}: on set A, contracted time follows $e_q$ ($R^2=0.84$), not $m$
+(0.32), the reverse of uncontracted counting
+(Figure~\ref{fig:quotient}, \S\ref{sec:pricing}).
+
+\subsection{Per-vertex counts}
+\label{sec:local}
+\textbf{Per-vertex counts gain more than global ones.} Local clustering coefficients need every vertex's triangle count. All
+members of a run $a$ share it,
+$t_a=\binom{w_a-1}{2}+(w_a-1)D_a+E_a$, where $D_a$ is the total width
+of $a$'s quotient neighbors and $E_a$ the number of scalar edges among
+them, which the forward enumeration of \S\ref{sec:algebra} accumulates
+per quotient triangle. A scalar counter updates three vertices per
+scalar triangle, $s^3$ times as many updates. Against the faster of two
+scalar variants of Reuse's kernel (atomic or per-thread counters; all
+agree vertex by vertex), the quotient version, build included, is
+2.85$\times$ faster on set A (63 of 72) and 4.44$\times$ on all 32
+large matrices, more than the global count gains, because it removes
+more work per triangle for the same build.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig-scaling}
+\caption{Strong scaling of TwinTC's routes (median of 21 runs per
+point). Top: speedup over one-core Reuse. Bottom: Reuse over contracted
+time; above 1, contraction wins. Right of the dashed line: second socket.}
+\label{fig:scaling}
+\end{figure*}
+
+\subsection{Consecutive runs versus hashing}
+\label{sec:hash}
+\textbf{The consecutive restriction makes the build cheaper than hashing's discovery alone.} G-SCIS-style hashing finds every true-twin class, consecutive or
+not~\cite{gscis}. Against our parallel version of its discovery step
+(lock-free open addressing on a degree-and-sample key, every match
+confirmed exactly), timed in the same processes on the 31 symmetric
+matrices of set A with at least 4M edges, our \emph{complete} build
+finishes before hashing has merely discovered the classes on 29 of 31,
+by 2.75$\times$ in geometric mean. The consecutive restriction costs
+1.01--1.78$\times$ the exact quotient's edges (1.15$\times$ in
+geometric mean) and order dependence (\S\ref{sec:census}).
+
+\subsection{Strong scaling}
+\label{sec:scale}
+\textbf{Contraction stays ahead at every core count, strong and weak.} Figure~\ref{fig:scaling} shows strong scaling from 1 to 48 cores (a
+four-GPU allocation, 24 cores per socket; 3,024 exact counts). Every
+route speeds up, and contraction stays ahead on all three graphs at
+every core count: from 1 to 48 cores Reuse speeds up 22.2--30.0$\times$
+and C-CPU 20.4--23.8$\times$ (18.7$\times$ without prefetching), so at
+48 cores C-CPU is 37.7--46.2$\times$ faster than one-core Reuse. As P2
+predicts, the advantage narrows: Reuse over C-CPU falls from
+1.79--2.08$\times$ at one core to 1.40--1.64$\times$ at 48, and C-GPU,
+whose upload and kernel do not shrink with host cores, flattens beyond
+about 24 cores.
+
+\paragraph{Weak scaling.} With $t$ disjoint copies of msdoor or
+af\_shell1 on $t$ cores (built in memory, untimed, so $s$ and $e_q/m$
+are fixed), the efficiency $T_1/T_t$ of C-CPU falls from 0.68--0.71 at
+12 cores to 0.31--0.39 at 48, and that of Reuse from 0.64--0.67 to
+0.28--0.35; both decline alike, which suggests shared memory bandwidth
+and cross-socket traffic rather than the build, and contraction stays
+1.5--2.7$\times$ faster than Reuse at every scale.
+
+\subsection{When contraction pays}
+\label{sec:breakeven}
+\input{tab-breakeven}
+\textbf{All four predictions of the cost model hold.} Table~\ref{tab:breakeven} checks the predictions of
+\S\ref{sec:pricing}, varying one condition at a time from a baseline of
+12 cores, a warm process and pageable input, in which contraction beats
+every uncontracted route on all ten compressible evaluation matrices.
+P1: the gain grows with size, from 1.33$\times$ below 2M edges to
+2.07$\times$ at 4M edges and above, where contraction wins on all 32
+matrices of set A. P2: one core widens the gain to 3.42$\times$, 48
+cores shrink it to 1.55$\times$. P3: in a fresh process only the CPU
+finish still wins (1.47$\times$). P4: with pinned input, host builds beat
+the uncontracted routes only on the three most compressible graphs;
+with the device build added, contraction wins on all ten (1.17$\times$).
+The side follows compression as predicted: the device build is the
+faster one on 36 of the 39 matrices with $e_q/m\ge0.1$ and the host
+build on 26 of the 27 with $e_q/m<0.05$ (Figure~\ref{fig:placement}); a threshold
+fitted on the ten evaluation matrices picks the faster build on 65 of
+the 70 held-out matrices of set A (\S\ref{sec:pricing}). The model thus
+predicts not only when contraction pays but where its pass must run.
+
+\subsection{Selecting a route}
+\label{sec:selector}
+TwinTC's fitted selector was tied to the 8-thread machine it was
+fitted on; the model replaces it with a parameter-free rule: keep the
+sampled gate (contract if the estimated arc ratio is below 0.8) and
+finish on the GPU. On the ten compressible evaluation matrices it is
+within 1.014$\times$ [0.997, 1.030] of the oracle.
+
+\textbf{The gate transfers to held-out inputs.} On the 91 broad-set matrices, which include the nine near the threshold
+($0.5<e_q/m\le0.95$), the gate agrees with hindsight on 84. Five
+disagreements are compressible matrices with at most 2.7M edges, since
+the gate estimates $e_q/m$, not size (P1); two are incompressible
+matrices where C-GPU beats Raw by at most 5\%. The gate thus transfers unchanged to held-out inputs; the finish, as
+the model predicts, is priced per input (on four skewed-degree matrices
+of B, Reuse is the right fallback rather than the GPU).
+
+\paragraph{Degree guard.} On those four matrices (skew
+$d_{\max}/d_{\mathrm{avg}}$ of 198--5,461), raw GPU counting is
+6.4--342$\times$ slower than Reuse. An $O(n)$ guard added after
+review, \emph{if the gate declines and $d_{\max}\ge100\,d_{\mathrm{avg}}$,
+finish with Reuse}, reroutes exactly these four, leaves set A
+unchanged, and lowers the rule's regret on set B from 2.07$\times$ to
+1.02$\times$ (offline; the cutoff is post hoc, any value in 52--198
+routes alike). The complete rule:
+contract iff the sample estimates $e_q/m<0.8$; build on the GPU iff the
+input is pinned and $e_q/m\ge t$, else on the host; finish on the GPU
+in a warm process and on the CPU in a cold one.
+
+\subsection{Portability: H200 and desktop}
+\label{sec:portability}
+\begin{table}[t]
+\caption{Device-build session (99 matrices) on three platforms;
+desktop: i7-12700K, RTX~4060~Ti. Held out: right of 70 (regret);
+$t=0.08$: the H100's threshold. Last row: contraction's gain at
+$m\ge4$M, pageable, 32/32 wins.}
+\label{tab:platforms}
+\footnotesize
+\input{tab-platforms}
+\end{table}
+\textbf{Only the placement threshold needs calibration.} We repeated the device-build session unchanged on
+an H200 node (PCIe~5.0) and on a desktop (Table~\ref{tab:platforms};
+every count exact). Calibration is one session on the ten evaluation
+matrices, fitting $t$ as in \S\ref{sec:pricing}. The H200 fits the
+H100's threshold and picks the faster build on 67 of 70 held-out
+matrices. The desktop's pinned link is five times slower, so the device
+build never pays: calibration yields ``always host'', right on 68 of
+70, whereas the H100's $t$ would be right on 37 and cost 1.42$\times$.
+Contraction wins on all 32 large matrices of set A on every platform
+(2.39--2.42$\times$ on the GPU nodes, 1.48$\times$ on the desktop). The
+gate agrees with hindsight on 85, 85 and 79 of 91; every miss has at
+most 2.7M edges, and the extra desktop misses are mostly near-ties.

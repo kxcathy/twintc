@@ -1,0 +1,18 @@
+-----------------
+loading CUDA 12.4
+-----------------
+
+== h100-bench
+built /work/USER/tc-h100/bin/h100-bench (sm_90, host /work/HPC_software/LMOD/gcc/12.5.0/bin/g++)
+== buildprof
+built /work/USER/tc-h100/bin/buildprof (sm_90, host /work/HPC_software/LMOD/gcc/12.5.0/bin/g++)
+== tribit
+== btc
+make: Entering directory '/work/USER/tc-h100/src/gapbs-relabel-on'
+rm -f bc bfs cc cc_sv pr pr_spmv sssp tc converter test/out/*
+/work/USER/tc-h100/gxx-wrap/g++ -std=c++11 -O3 -Wall -fopenmp src/tc.cc -o tc
+make: Leaving directory '/work/USER/tc-h100/src/gapbs-relabel-on'
+make: Entering directory '/work/USER/tc-h100/src/gapbs-relabel-off'
+rm -f bc bfs cc cc_sv pr pr_spmv sssp tc converter test/out/*
+/work/USER/tc-h100/gxx-wrap/g++ -std=c++11 -O3 -Wall -fopenmp src/tc.cc -o tc
+make: Leaving directory '/work/USER/tc-h100/src/gapbs-relabel-off'

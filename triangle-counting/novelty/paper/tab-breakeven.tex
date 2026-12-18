@@ -1,0 +1,24 @@
+\begin{table}[t]
+\caption{When contraction pays. Each row changes one condition from the baseline (12 cores, a process that has used the GPU, pageable input). Ratio: fastest uncontracted over fastest contracted time, geometric mean over graphs (fresh process: ratio of medians); range: per graph; finish: the winning contracted route. $^\dagger$Scaling session (three graphs), against Reuse. $^\ddagger$Device-build session; uncontracted: Reuse and Raw-P. Size rows: set A; wins by median time, as in Table~\ref{tab:broad}.}
+\label{tab:breakeven}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Condition & Wins & Ratio & Range & Finish \\
+\midrule
+Baseline (10 graphs) & 10/10 & 2.37 & 1.75--2.71 & CPU 1, GPU 9 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Change one condition (10 compressible evaluation matrices):}}\\
+\quad Cores $\to$ 1$^\dagger$ & 3/3 & 3.42 & 2.54--4.54 & GPU 3 \\
+\quad Cores $\to$ 48$^\dagger$ & 3/3 & 1.55 & 1.40--1.68 & CPU 3 \\
+\quad Process $\to$ fresh & 10/10 & 1.47 & 1.18--1.74 & CPU 10 \\
+\quad Input $\to$ pinned & 3/10 & 0.95 & 0.76--1.54 & CPU 1, GPU 2 \\
+\quad Pinned, with C-Dev$^\ddagger$ & 10/10 & 1.17 & 1.05--1.40 & CPU 1, GPU 9 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Change graph size (set A, 72 graphs):}}\\
+\quad $m<2$M & 22/25 & 1.33 & 0.27--2.39 & CPU 9, GPU 13 \\
+\quad $2\le m<4$M & 13/15 & 1.64 & 0.70--2.52 & CPU 4, GPU 9 \\
+\quad $m\ge4$M & 32/32 & 2.07 & 1.39--3.34 & CPU 24, GPU 8 \\
+\bottomrule
+\end{tabular}
+\end{table}

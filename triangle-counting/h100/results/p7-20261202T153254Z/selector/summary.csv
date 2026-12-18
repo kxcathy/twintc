@@ -1,0 +1,15 @@
+graph,e_consec/m,native,cpu_policy,policy,quotient_cpu,quotient_gpu,compact_gpu,raw_gpu,fast_quotient_cpu,fast_quotient_gpu,simple_policy,gap,tribit,best_ours,best_public,speedup_vs_public,quotient_cpu_vs_native
+msdoor,0.051,3.27,3.02,3.26,2.47,2.30,2.68,5.85,1.83,1.68,1.67,nan,nan,simple_policy,gap,nan,1.33
+af_shell1,0.059,2.28,2.30,2.29,1.28,1.48,1.91,5.30,1.31,1.48,1.46,nan,nan,quotient_cpu,gap,nan,1.77
+ldoor,0.034,8.16,6.90,8.12,5.40,4.83,5.21,16.77,4.37,3.94,3.93,nan,nan,simple_policy,gap,nan,1.51
+audikw_1,0.108,32.13,28.60,32.00,29.06,22.31,23.52,35.32,17.70,11.79,11.81,nan,nan,fast_quotient_gpu,gap,nan,1.11
+Flan_1565,0.980,110.61,110.70,110.63,304.89,69.16,75.34,51.27,280.78,46.21,51.33,nan,nan,fast_quotient_gpu,gap,nan,0.36
+Hook_1498,0.116,22.38,20.80,22.34,14.52,9.65,12.08,24.58,12.53,8.30,8.14,nan,nan,simple_policy,gap,nan,1.54
+Geo_1438,0.107,19.18,15.65,19.16,11.16,8.32,10.62,24.95,10.47,7.32,7.28,nan,nan,simple_policy,gap,nan,1.72
+Serena,0.106,23.15,20.85,23.13,13.97,9.45,12.03,26.81,12.29,7.97,8.39,nan,nan,fast_quotient_gpu,gap,nan,1.66
+bone010,0.965,31.10,31.18,31.13,85.58,26.77,26.74,20.62,77.01,18.53,20.63,nan,nan,fast_quotient_gpu,gap,nan,0.36
+inline_1,0.109,13.51,15.26,13.53,11.87,8.72,9.39,14.88,8.02,5.09,5.14,nan,nan,fast_quotient_gpu,gap,nan,1.14
+Fault_639,0.149,9.22,9.18,9.20,6.70,4.46,5.37,9.25,6.41,3.70,3.73,nan,nan,fast_quotient_gpu,gap,nan,1.38
+Emilia_923,0.106,12.79,9.79,12.76,7.05,5.18,6.57,15.91,6.41,4.74,5.07,nan,nan,fast_quotient_gpu,gap,nan,1.81
+hugetric-00010,1.000,17.90,17.94,17.86,47.13,36.61,35.95,12.64,40.46,31.02,12.29,nan,nan,simple_policy,gap,nan,0.38
+nd12k,1.000,49.49,49.50,49.47,154.60,12.65,10.10,6.97,150.07,8.28,6.67,nan,nan,simple_policy,gap,nan,0.32

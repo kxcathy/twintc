@@ -1,0 +1,21 @@
+# B: held-out gate test. Near threshold, 0.8 < e_q/m <= 0.95 (all), plus 12 matrices with e_q/m > 0.95
+# drawn with random.Random(20261203) from the sorted list. A's matrices with 0.5 <= e_q/m <= 0.8 also count as near-threshold.
+DNVS/shipsec1
+SNAP/com-DBLP
+GHS_psdef/ramage02
+DNVS/shipsec8
+DNVS/ship_003
+FreeFieldTechnologies/mono_500Hz
+Oberwolfach/boneS01
+PARSEC/GaAsH6
+TSOPF/TSOPF_FS_b39_c30
+Sinclair/3Dspectralwave2
+SNAP/com-Youtube
+ND/nd3k
+PARSEC/Si41Ge41H72
+FlowIPM22/Spielman_k200
+PARSEC/Ga19As19H42
+Schenk_ISEI/para-10
+DIMACS10/delaunay_n19
+Bodendiek/CurlCurl_2
+DIMACS10/delaunay_n20

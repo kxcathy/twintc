@@ -1,0 +1,25 @@
+\begin{table}[t]
+\caption{Broad set (\S\ref{sec:broad}), fixed before timing. A: every census matrix with $m\ge1$M
+and $e_q/m\le0.8$; B: held-out gate set. Uncontracted: Reuse and Raw. Ratios: geometric mean [95\% CI].}
+\label{tab:broad}
+\footnotesize\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}ll@{}}
+\toprule
+ & H100 node, 12 cores \\
+\midrule
+Contraction wins, A (72) & 67/72 \\
+\quad $m\ge4$M (32) & 32/32 \\
+\quad $m<4$M (40) & 35/40 \\
+Best uncontr./best contr., A & 1.69 [1.68, 1.71] \\
+\quad $m\ge4$M & 2.07 [2.04, 2.10] \\
+\quad $m<4$M & 1.44 [1.42, 1.46] \\
+Best public/oracle, A & 7.41 \\
+Raw-P beats contraction, A & 26/72 \\
+Gate right in hindsight, A+B (91) & 84/91 \\
+Rule/oracle, A & 1.17 \\
+Rule/oracle, B (19) & 2.07 \\
+Per-vertex: scalar/quotient, A & 2.85 [2.84, 2.85] \\
+\quad $m\ge4$M & 4.44 [4.43, 4.46] \\
+\bottomrule
+\end{tabular}
+\end{table}

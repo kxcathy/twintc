@@ -1,0 +1,15 @@
+graph,e_consec/m,native,native_noreuse,fast_quotient_cpu,fast_quotient_gpu,raw_gpu,gap,tribit,best_ours,best_public,speedup_vs_public
+msdoor,0.051,3.70,9.67,2.13,1.97,5.79,27.74,21.04,fast_quotient_gpu,tribit,10.68
+af_shell1,0.059,2.77,7.03,1.38,1.60,5.17,17.64,18.62,fast_quotient_cpu,gap,12.81
+ldoor,0.034,8.93,22.27,4.86,4.44,16.77,58.43,53.49,fast_quotient_gpu,tribit,12.04
+audikw_1,0.108,39.07,69.74,18.13,12.31,34.69,255.94,115.69,fast_quotient_gpu,tribit,9.40
+Flan_1565,0.980,148.68,114.73,281.33,47.21,50.99,331.34,149.68,fast_quotient_gpu,tribit,3.17
+Hook_1498,0.116,24.68,45.71,13.07,8.86,25.07,110.34,77.45,fast_quotient_gpu,tribit,8.75
+Geo_1438,0.107,21.96,40.20,10.93,8.16,25.10,102.07,78.82,fast_quotient_gpu,tribit,9.66
+Serena,0.106,25.91,48.74,13.12,9.01,26.99,133.37,83.94,fast_quotient_gpu,tribit,9.32
+bone010,0.965,41.71,32.16,77.53,19.61,21.29,90.01,61.40,fast_quotient_gpu,tribit,3.13
+inline_1,0.109,16.24,29.81,8.57,5.52,14.78,117.47,49.69,fast_quotient_gpu,tribit,9.00
+Fault_639,0.149,10.59,18.62,6.57,4.40,9.70,50.72,34.05,fast_quotient_gpu,tribit,7.75
+Emilia_923,0.106,14.65,27.03,7.14,5.51,15.85,70.61,52.20,fast_quotient_gpu,tribit,9.47
+hugetric-00010,1.000,18.24,18.13,40.58,31.13,12.69,19.56,46.72,raw_gpu,gap,1.54
+nd12k,1.000,78.62,49.48,150.55,8.67,7.10,254.15,14.16,raw_gpu,tribit,1.99

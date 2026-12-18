@@ -1,0 +1,36 @@
+set,graphs,comparison,geomean,ci_lo,ci_hi,contracted_wins
+cohort (10),10,pageable: best uncontracted / best contracted,1.481,1.472,1.490,10/10
+cohort (10),10,pageable: best uncontracted / best host-built,1.481,1.472,1.491,10/10
+cohort (10),10,pinned: best uncontracted / best contracted,1.472,1.439,1.507,10/10
+cohort (10),10,pinned: best uncontracted / best host-built,1.472,1.438,1.507,10/10
+cohort (10),10,pinned: raw_gpu_pinned / gpu_build_pinned,1.117,1.047,1.205,10/10
+cohort (10),10,host GPU route / device build (pinned),0.659,0.615,0.691,0/10
+cohort (10),10,host GPU route / device build (pageable),0.463,0.442,0.481,0/10
+A (72),72,pageable: best uncontracted / best contracted,1.478,1.453,1.500,65/72
+A (72),72,pageable: best uncontracted / best host-built,1.478,1.454,1.500,65/72
+A (72),72,pinned: best uncontracted / best contracted,1.472,1.446,1.495,65/72
+A (72),72,pinned: best uncontracted / best host-built,1.468,1.443,1.491,65/72
+A (72),72,pinned: raw_gpu_pinned / gpu_build_pinned,1.120,1.058,1.186,67/72
+A (72),72,host GPU route / device build (pinned),0.457,0.440,0.473,2/72
+A (72),72,host GPU route / device build (pageable),0.371,0.355,0.388,0/72
+"A, m >= 4e6",32,pageable: best uncontracted / best contracted,1.481,1.461,1.500,32/32
+"A, m >= 4e6",32,pageable: best uncontracted / best host-built,1.481,1.461,1.500,32/32
+"A, m >= 4e6",32,pinned: best uncontracted / best contracted,1.481,1.460,1.499,32/32
+"A, m >= 4e6",32,pinned: best uncontracted / best host-built,1.481,1.460,1.500,32/32
+"A, m >= 4e6",32,pinned: raw_gpu_pinned / gpu_build_pinned,1.140,1.090,1.208,32/32
+"A, m >= 4e6",32,host GPU route / device build (pinned),0.503,0.473,0.527,0/32
+"A, m >= 4e6",32,host GPU route / device build (pageable),0.372,0.355,0.388,0/32
+"A, m < 4e6",40,pageable: best uncontracted / best contracted,1.475,1.440,1.509,33/40
+"A, m < 4e6",40,pageable: best uncontracted / best host-built,1.475,1.439,1.509,33/40
+"A, m < 4e6",40,pinned: best uncontracted / best contracted,1.464,1.428,1.498,33/40
+"A, m < 4e6",40,pinned: best uncontracted / best host-built,1.457,1.421,1.488,33/40
+"A, m < 4e6",40,pinned: raw_gpu_pinned / gpu_build_pinned,1.104,1.025,1.174,35/40
+"A, m < 4e6",40,host GPU route / device build (pinned),0.423,0.406,0.442,2/40
+"A, m < 4e6",40,host GPU route / device build (pageable),0.371,0.354,0.389,0/40
+B (19),19,pageable: best uncontracted / best contracted,0.720,0.702,0.736,2/19
+B (19),19,pageable: best uncontracted / best host-built,0.617,0.593,0.638,1/19
+B (19),19,pinned: best uncontracted / best contracted,0.707,0.681,0.734,0/19
+B (19),19,pinned: best uncontracted / best host-built,0.531,0.510,0.547,0/19
+B (19),19,pinned: raw_gpu_pinned / gpu_build_pinned,0.848,0.812,0.882,0/19
+B (19),19,host GPU route / device build (pinned),1.348,1.319,1.380,17/19
+B (19),19,host GPU route / device build (pageable),1.171,1.142,1.207,16/19

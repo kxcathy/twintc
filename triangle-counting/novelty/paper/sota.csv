@@ -1,0 +1,17 @@
+session,system,ours,geomean,ci_lo,ci_hi,ours_faster_on
+cohort,GAP,oracle,15.54,15.35,15.75,10/10
+cohort,GAP,simple_policy,15.33,15.21,15.45,10/10
+cohort,TriBIT,oracle,10.87,10.66,11.13,10/10
+cohort,TriBIT,simple_policy,10.72,10.62,10.83,10/10
+cohort,BTC-TC,oracle,8.99,8.86,9.13,10/10
+cohort,BTC-TC,simple_policy,8.87,8.80,8.93,10/10
+cohort,best public,oracle,8.92,8.77,9.07,10/10
+cohort,best public,simple_policy,8.80,8.72,8.86,10/10
+broad,GAP,oracle,15.06,14.92,15.21,72/72
+broad,GAP,simple_policy,12.83,12.65,13.03,72/72
+broad,TriBIT,oracle,7.95,7.86,8.05,72/72
+broad,TriBIT,simple_policy,6.77,6.68,6.88,72/72
+broad,BTC-TC,oracle,11.70,11.54,11.84,72/72
+broad,BTC-TC,simple_policy,9.97,9.79,10.15,72/72
+broad,best public,oracle,7.41,7.32,7.52,72/72
+broad,best public,simple_policy,6.31,6.21,6.41,72/72

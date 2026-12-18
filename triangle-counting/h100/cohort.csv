@@ -1,0 +1,15 @@
+group,name,m,e_consec_over_m,triangles,in_cohort,reason
+INPRO,msdoor,9378650,0.051,86875506,1,fixed: mid-size compressible
+Schenk_AFE,af_shell1,8528598,0.059,55746111,1,fixed: mid-size compressible
+GHS_psdef,ldoor,20770807,0.034,189049125,1,selected: large compressible
+GHS_psdef,audikw_1,38354076,0.108,563815347,1,selected: large compressible
+Janna,Flan_1565,56300289,0.980,596531360,0,excluded: e_consec/m=0.980 > 0.5
+Janna,Hook_1498,28938214,0.116,192208572,0,excluded: group Janna already has 2
+Janna,Geo_1438,29399181,0.107,198807437,1,selected: large compressible
+Janna,Serena,31370311,0.106,223346596,1,selected: large compressible
+Oberwolfach,bone010,23432540,0.965,75207761,0,excluded: e_consec/m=0.965 > 0.5
+GHS_psdef,inline_1,18156229,0.109,252410644,0,excluded: group GHS_psdef already has 2
+Janna,Fault_639,13303571,0.149,89514749,0,excluded: group Janna already has 2
+Janna,Emilia_923,19725201,0.106,134086716,0,excluded: group Janna already has 2
+DIMACS10,hugetric-00010,9885854,1.000,0,1,fixed: incompressible control
+ND,nd12k,7092473,1.000,460159481,1,fixed: incompressible control

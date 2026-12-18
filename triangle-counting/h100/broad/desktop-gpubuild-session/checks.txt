@@ -1,0 +1,4 @@
+fixtures passed
+fastcheck passed 100 graphs at 1 threads
+fastcheck passed 100 graphs at 3 threads
+fastcheck passed 100 graphs at 8 threads

@@ -1,0 +1,126 @@
+== /home/USER/pp-final/triangle-counting/h100/gpu_build.cu
+ptxas info    : 18 bytes gmem
+ptxas info    : Compiling entry function '_ZN8gpubuild6tail_kEiPKiS1_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild6tail_kEiPKiS1_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers
+ptxas info    : Compiling entry function '_ZN8gpubuild10weighted_kEPKiS1_S1_S1_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild10weighted_kEPKiS1_S1_S1_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN8gpubuild6emit_kEPKiS1_S1_S1_S1_S1_S1_S1_Pi' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild6emit_kEPKiS1_S1_S1_S1_S1_S1_S1_Pi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers
+ptxas info    : Compiling entry function '_ZN8gpubuild7count_kEiPKiS1_S1_S1_S1_PiS2_S2_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild7count_kEiPKiS1_S1_S1_S1_PiS2_S2_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 32 registers
+ptxas info    : Compiling entry function '_ZN8gpubuild6reps_kEiPKiS1_Pi' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild6reps_kEiPKiS1_Pi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers
+ptxas info    : Compiling entry function '_ZN8gpubuild7heads_kEiPKiS1_Pi' for 'sm_90'
+ptxas info    : Function properties for _ZN8gpubuild7heads_kEiPKiS1_Pi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 17 registers
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200301_900_NS16DeviceScanKernelINS0_16DeviceScanPolicyIiN4cuda3std3__44plusIvEEE9Policy900EPiSA_NS0_13ScanTileStateIiLb1EEES7_NS0_6detail10InputValueIiSA_EEiiEEvT0_T1_T2_iT3_T4_T5_' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub17CUB_200301_900_NS16DeviceScanKernelINS0_16DeviceScanPolicyIiN4cuda3std3__44plusIvEEE9Policy900EPiSA_NS0_13ScanTileStateIiLb1EEES7_NS0_6detail10InputValueIiSA_EEiiEEvT0_T1_T2_iT3_T4_T5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, 12304 bytes smem
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200301_900_NS16DeviceScanKernelINS0_16DeviceScanPolicyIiN4cuda3std3__44plusIvEEE9Policy900EPiSA_NS0_13ScanTileStateIiLb1EEES7_NS0_8NullTypeEiiEEvT0_T1_T2_iT3_T4_T5_' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub17CUB_200301_900_NS16DeviceScanKernelINS0_16DeviceScanPolicyIiN4cuda3std3__44plusIvEEE9Policy900EPiSA_NS0_13ScanTileStateIiLb1EEES7_NS0_8NullTypeEiiEEvT0_T1_T2_iT3_T4_T5_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 64 registers, 12304 bytes smem
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200301_900_NS20DeviceScanInitKernelINS0_13ScanTileStateIiLb1EEEEEvT_i' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub17CUB_200301_900_NS20DeviceScanInitKernelINS0_13ScanTileStateIiLb1EEEEEvT_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 12 registers
+ptxas info    : Compiling entry function '_ZN3cub17CUB_200301_900_NS11EmptyKernelIvEEvv' for 'sm_90'
+ptxas info    : Function properties for _ZN3cub17CUB_200301_900_NS11EmptyKernelIvEEvv
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 4 registers
+== /home/USER/pp-final/triangle-counting/novelty/frontier/hybrid/device.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_Z16weighted_forwardILb0EEviPKiS1_S1_Py' for 'sm_90'
+ptxas info    : Function properties for _Z16weighted_forwardILb0EEviPKiS1_S1_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_Z16weighted_forwardILb1EEviPKiS1_S1_Py' for 'sm_90'
+ptxas info    : Function properties for _Z16weighted_forwardILb1EEviPKiS1_S1_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 23 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_Z10count_runsiPKiS0_S0_S0_Py' for 'sm_90'
+ptxas info    : Function properties for _Z10count_runsiPKiS0_S0_S0_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_Z9run_indexiPKiS0_PKhPiS3_' for 'sm_90'
+ptxas info    : Function properties for _Z9run_indexiPKiS0_PKhPiS3_
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 16 registers
+ptxas info    : Compiling entry function '_Z10find_headsiPKiS0_Ph' for 'sm_90'
+ptxas info    : Function properties for _Z10find_headsiPKiS0_Ph
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 18 registers
+ptxas info    : Compiling entry function '_Z13count_forwardiPKiS0_S0_Py' for 'sm_90'
+ptxas info    : Function properties for _Z13count_forwardiPKiS0_S0_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 22 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_Z10split_rowsiPKiS0_Pi' for 'sm_90'
+ptxas info    : Function properties for _Z10split_rowsiPKiS0_Pi
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 14 registers
+== /home/USER/pp-final/triangle-counting/novelty/frontier/native-width/device.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb1ELb1EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb1ELb1EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb1ELb1EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb1ELb1EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 25 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb1ELb0EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb1ELb0EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 27 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb1ELb0EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb1ELb0EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 26 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb0ELb0EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeIjLb0ELb0EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb0ELb0EEEviiPKiS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__752be4ef_9_device_cu_a0af05ab12count_nativeItLb0ELb0EEEviiPKiS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, 64 bytes smem
+== /home/USER/pp-final/triangle-counting/novelty/frontier/native-width/offset-device.cu
+ptxas info    : 0 bytes gmem
+ptxas info    : Compiling entry function '_ZN49_GLOBAL__N__f1009de3_16_offset_device_cu_87de67be12count_offsetIjEEviiPKjPKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN49_GLOBAL__N__f1009de3_16_offset_device_cu_87de67be12count_offsetIjEEviiPKjPKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN49_GLOBAL__N__f1009de3_16_offset_device_cu_87de67be12count_offsetItEEviiPKjPKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN49_GLOBAL__N__f1009de3_16_offset_device_cu_87de67be12count_offsetItEEviiPKjPKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 64 bytes smem
+== /home/USER/pp-final/triangle-counting/novelty/frontier/small-transfer/device.cu
+ptxas info    : 262144 bytes gmem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallIjLb0EEEvjiPKjS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallIjLb0EEEvjiPKjS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 30 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallIjLb1EEEvjiPKjS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallIjLb1EEEvjiPKjS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 29 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallItLb0EEEvjiPKjS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallItLb0EEEvjiPKjS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 25 registers, 64 bytes smem
+ptxas info    : Compiling entry function '_ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallItLb1EEEvjiPKjS2_PKT_Py' for 'sm_90'
+ptxas info    : Function properties for _ZN41_GLOBAL__N__fc07dd82_9_device_cu_7e6a3a9c11count_smallItLb1EEEvjiPKjS2_PKT_Py
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 28 registers, 64 bytes smem

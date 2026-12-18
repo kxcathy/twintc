@@ -1,0 +1,10 @@
+quantity,value
+fitted threshold,0.0825
+cohort right/regret,"(9, 10, 1.0045047339241413)"
+held-out A right/regret,"(67, 70, 1.0224777760710464)"
+held-out A always device,"(34, 70, 1.329494350423758)"
+held-out A always host,"(36, 70, 1.2164437090315299)"
+"device faster, e_q/m in [0,0.05)",1/27
+"device faster, e_q/m in [0.05,0.1)",4/14
+"device faster, e_q/m in [0.1,0.2)",20/22
+"device faster, e_q/m in [0.2,1)",17/17

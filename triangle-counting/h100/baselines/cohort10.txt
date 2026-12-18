@@ -1,0 +1,11 @@
+# The ten compressible cohort matrices (Table 2), for P13
+INPRO/msdoor
+Schenk_AFE/af_shell1
+GHS_psdef/ldoor
+GHS_psdef/audikw_1
+Janna/Geo_1438
+Janna/Serena
+Janna/Hook_1498
+GHS_psdef/inline_1
+Janna/Fault_639
+Janna/Emilia_923

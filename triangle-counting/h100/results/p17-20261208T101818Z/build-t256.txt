@@ -1,0 +1,1 @@
+built /work/USER/tc-h100/bin/h100-bench-t256 (sm_90, host /work/HPC_software/LMOD/gcc/12.5.0/bin/g++, tile 256)

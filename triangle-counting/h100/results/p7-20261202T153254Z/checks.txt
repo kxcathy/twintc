@@ -1,0 +1,12 @@
+variant 0
+fastcheck passed 200 graphs at 1 threads
+fastcheck passed 200 graphs at 3 threads
+fastcheck passed 200 graphs at 8 threads
+variant 2
+fastcheck passed 200 graphs at 1 threads
+fastcheck passed 200 graphs at 3 threads
+fastcheck passed 200 graphs at 8 threads
+variant 7
+fastcheck passed 200 graphs at 1 threads
+fastcheck passed 200 graphs at 3 threads
+fastcheck passed 200 graphs at 8 threads

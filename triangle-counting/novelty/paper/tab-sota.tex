@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\caption{End-to-end time of each public counter (fastest configuration per graph) over TwinTC with the
+hindsight-free Rule, as a geometric mean, with the number of graphs on which TwinTC is faster. Preprocessing and
+transfers are charged to every counter. In hindsight: TwinTC's fastest fixed route per graph. $^\ast$Separate
+session, against TwinTC in hindsight.}
+\label{tab:sota}
+\footnotesize
+\begin{tabular}{@{}llllll@{}}
+\toprule
+System & Device & Main technique & Compressible (10) & Broad set A (72) \\
+\midrule
+GAP~\cite{sysgap} & CPU & degree orientation, merge & 15.33$\times$ (10/10) & 12.83$\times$ (72/72) \\
+TriBIT~\cite{tribit26} & GPU & bit-packed tiles, tensor cores & 10.72$\times$ (10/10) & 6.77$\times$ (72/72) \\
+BTC-TC~\cite{btctc26} & GPU & binary tensor cores, reordering & 8.87$\times$ (10/10) & 9.97$\times$ (72/72) \\
+GBBS~\cite{shun}$^\ast$ & CPU & degree orientation, merge & 29.87$\times$ (10/10) & 33.93$\times$ (72/72) \\
+GKTc~\cite{gktc}$^\ast$ & CPU & hash map, degree ordering & 18.47$\times$ (10/10) & 17.93$\times$ (71/71) \\
+\midrule
+Fastest of GAP, TriBIT, BTC-TC & & & 8.80$\times$ (10/10) & 6.31$\times$ (72/72) \\
+\quad vs.\ TwinTC in hindsight & & & 8.92$\times$ (10/10) & 7.41$\times$ (72/72) \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,61 @@
+\section{Counting on a Weighted Quotient}
+\label{sec:algebra}
+Let $G$ be an undirected simple graph on ordered IDs $0,\ldots,n-1$
+with $m$ edges and sorted adjacency rows $N(u)$. A \emph{run}
+$a=[r_a,r_a+w_a)$ is an interval of consecutive IDs with identical
+closed rows $N[u]$; $r_a$ is its representative and $w_a$ its width.
+The runs partition the vertices. The builder takes maximal intervals
+within each 1,024-ID tile (\S\ref{sec:build}), so a run need not be
+maximal in $G$; splitting twins into several runs is always safe, so no
+global grouping is needed.
+
+\paragraph{Jump invariant.}
+For distinct runs $a,b$, one edge between them implies all $w_aw_b$
+edges, since closed rows are equal and adjacency is symmetric. As an
+interval, $b$ appears in the sorted row of $r_a$ as the contiguous
+block $r_b,\ldots,r_b+w_b-1$. A cursor starting after $a$'s own block
+thus always points at a representative and stays on one when advanced
+by that run's width, so the quotient's forward lists can be read
+directly from the representatives' scalar rows.
+
+\paragraph{Weighted count.}
+Triangles within one run or with two vertices in one run contribute
+\[
+C_a=\binom{w_a}{3}+\binom{w_a}{2}\bigl(d(r_a)+1-w_a\bigr),
+\]
+where $d(r_a)+1-w_a$ counts the scalar neighbors outside $a$. Orient
+the quotient edges by increasing representative ID and let $F_a$ be the
+forward runs of $a$. Triangles across three runs contribute
+$\sum_a w_a\sum_{b\in F_a}w_b\sum_{c\in F_a\cap F_b}w_c$. Each
+three-run triangle has one increasing order, and each choice of one
+member per run gives a distinct scalar triangle, so
+$T(G)=\sum_aC_a+\sum_a w_a\sum_{b\in F_a}w_b\,w(F_a\cap F_b)$. The
+identity holds for any partition into runs and reduces to the ordinary
+oriented count when all widths are one. We verified it exhaustively on
+all 33,868 labeled simple graphs with at most six vertices, on
+$K_{3000}$, and on every input.
+
+\paragraph{How much work and traffic can disappear?}
+Take a base graph $H$ with $q$ vertices and $b$ edges. Write $d^-(u)$
+and $d^+(u)$ for the numbers of neighbors of $u$ with smaller and
+larger IDs; a \emph{monotone wedge} is a path $v<u<w$ with both edges
+present, and $H$ has $W(H)=\sum_u d^-(u)d^+(u)$ of them, the work an
+ID-oriented counter must do. Replace every vertex by a run of $s$
+clique twins and every edge by a complete join to obtain $G$. With
+$R=s^2(s-1)b+q\binom{s}{3}$,
+\[
+W(G)=s^3W(H)+R,\qquad T(G)=s^3T(H)+R.
+\]
+(The member at position $k$ of a run has $sd^-+k$ lower and
+$sd^++s-1-k$ higher neighbors; summing the products over $k$ gives the
+first identity.) The wedges an unweighted counter must close thus grow
+as $s^3$, whereas the weighted count closes only the $W(H)$ wedges of
+$H$ plus $O(q)$ closed-form corrections. Finding the runs, however,
+reads all $2m=\Theta(s^2(q+b))$ adjacency entries, so with the build
+the work drops from $\Theta(s^3(W(H)+b+q))$ to
+$\Theta(s^2(q+b)+W(H))$: by a factor of order $s$ when
+$W(H)=\Theta(b)$, and more when $H$ has many wedges. The symmetric CSR
+of $G$ holds $1+(q+2b)s^2$ words and a forward-only scalar CSR about
+half that; our upload holds $q+1$ forward offsets, $q$ widths and $b$
+forward destinations, $1+2q+b$ words, a reduction of order $s^2$ even
+against the forward-only upload.

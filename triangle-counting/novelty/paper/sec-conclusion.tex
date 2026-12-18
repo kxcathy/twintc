@@ -1,0 +1,22 @@
+\section{Limitations and Conclusion}
+\label{sec:conclusion}
+\paragraph{Limitations.}
+The technique targets matrices with consecutive true twins, about a
+third of structural/FEM matrices and few networks, in their natural or
+a bandwidth-reducing order. The main evaluation uses one H100 node
+with 12 cores per GPU (scaling runs reach 48), the placement threshold
+must be calibrated per platform (\S\ref{sec:portability}), and weak
+scaling uses replicated meshes. When the scalar graph already
+resides on the GPU, BTC-TC's kernel alone (its preprocessing excluded)
+is faster than our device build plus count on most mid-size matrices.
+
+\paragraph{Conclusion.}
+In finite-element and structural matrices, true twins are consecutive,
+which turns contraction into a single streaming pass that pays inside
+one query. A simple cost model predicts when it pays and on which side
+of the PCIe link its pass must run; all four of its predictions held,
+and only its placement threshold needs calibration per platform.
+TwinTC outperforms every state-of-the-art counter on every
+compressible matrix we measured, by 6.8--12.8$\times$ in geometric
+mean. We expect the model to carry over to other kernels that can run
+on a contracted representation, such as $k$-truss decomposition.

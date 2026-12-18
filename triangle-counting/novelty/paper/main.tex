@@ -1,0 +1,137 @@
+% Course paper, camera-ready: 10-page body, workload distribution, references and appendix.
+\documentclass[sigplan,10pt]{acmart}
+\settopmatter{printfolios=true,printccs=false,printacmref=false}
+\acmConference[NTU-PP-MiniConf '26]{NTU Parallel Programming Mini-Conference}{December 2026}{Taipei, Taiwan}
+\acmYear{2026}
+\setcopyright{none}
+\acmISBN{}
+\acmDOI{}
+\setlength{\emergencystretch}{2em}
+\usepackage{booktabs}
+\bibliographystyle{ACM-Reference-Format}
+\begin{document}
+\title{TwinTC: When and Where to Contract for Fast Triangle Counting}
+\author{Chao-Wei Tsai}
+\affiliation{%
+  \department{Student ID R15922063}
+  \institution{National Taiwan University}
+  \city{Taipei}
+  \country{Taiwan}}
+\email{r15922063@csie.ntu.edu.tw}
+\author{Kai-Xin Chen}
+\affiliation{%
+  \department{Student ID R15922035}
+  \institution{National Taiwan University}
+  \city{Taipei}
+  \country{Taiwan}}
+\email{r15922035@csie.ntu.edu.tw}
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+\keywords{triangle counting, true twins, graph contraction, finite-element matrices, OpenMP, GPU}
+\maketitle
+
+\input{sec-intro}
+\input{sec-related}
+\input{sec-algebra}
+\input{sec-build}
+\input{sec-pricing}
+\input{sec-eval}
+\input{sec-conclusion}
+
+\section*{Workload Distribution}
+Both members contributed equally (50\% each) and wrote and revised the
+paper together.
+\emph{Chao-Wei Tsai} designed TwinTC and implemented the counter, the
+host and device quotient builds (including the prefetching emit) and
+the per-vertex counts; ran the SuiteSparse census; defined the broad
+sets A and B and ran the broad, per-vertex, hashing, GBBS/GKTc,
+weak-scaling, device-build and GPU-resident sessions (P10--P16) and the
+desktop session; and prepared the public repository.
+\emph{Kai-Xin Chen} ported the benchmark to the H100 cluster (job
+scripts and toolchain workarounds) and ran the strong-scaling,
+builder-profile, cold-query and headline sessions (P6--P9) with GAP,
+TriBIT and BTC-TC; added the parameter-free rule and the reuse
+ablation; ran the post-review sessions (pinned and resident BTC-TC,
+tile and schedule ablation, Nsight Compute profile, H200); and led the
+rebuttal, the poster and the camera-ready revision.
+
+\bibliography{references,survey,systems,heterogeneous,placement,merge}
+
+\clearpage
+\appendix
+\section{Census distribution}
+\label{app:census}
+Figure~\ref{fig:census} shows the distributions behind \S\ref{sec:census}.
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{fig-census}
+\caption{Cumulative distribution of $e_q/m$ over the 1,290 SuiteSparse
+matrices of \S\ref{sec:census}, by group: consecutive runs (left) and
+all true twins in any order (right).}
+\label{fig:census}
+\end{figure*}
+
+\input{app-identity}
+
+\section{Additional results}
+\label{app:extra}
+\begin{table}[h]
+\caption{Speedup breakdown on the ten compressible evaluation matrices
+(P9, ratios of median query times). Overheads: fastest public counter
+over No-reuse; Reuse: No-reuse over Reuse; Contraction: Reuse over the
+rule; Total: their product.}
+\label{tab:breakdown}
+\footnotesize
+\input{tab-breakdown}
+\end{table}
+
+\begin{table}[h]
+\caption{BTC-TC with page-locked input (P17; geometric means of
+per-process ratios, in parentheses the matrices on which TwinTC is
+faster). Resident: the scalar CSR is already on the GPU; C-Dev
+builds and counts the quotient there. Absolute times in this session
+are not comparable with the other sessions (noisier uploads).}
+\label{tab:pinned}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\input{tab-pinned}
+\end{table}
+
+\begin{table}[h]
+\caption{Tile size and certification schedule (P17, six evaluation
+matrices): times relative to the default (1,024 IDs, static), and the
+range of quotient edges relative to the default.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\input{tab-ablation}
+\end{table}
+
+\paragraph{GPU profile.} Nsight Compute on audikw\_1 and msdoor (P17):
+every main build and count kernel uses at most 32 registers per thread
+and reaches 100\% theoretical and 72--99\% achieved occupancy. The
+weighted count kernel reaches 54--75\% of SM throughput at about 2\%
+of DRAM bandwidth, and takes 0.32\,ms on audikw\_1 against 4.22\,ms
+for the scalar forward count. The longest build kernel, the twin test,
+reaches only 16--25\% of DRAM bandwidth: it is latency-bound, not
+bandwidth-bound.
+
+\input{sec-lessons}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=\columnwidth]{fig-pergraph}
+\caption{Each public counter's end-to-end time over TwinTC (rule) on
+every matrix of set A, by edge count. Every point lies above 1.}
+\label{fig:pergraph}
+\end{figure}
+
+\section{Artifact}
+The code, the job scripts for every session (including the workarounds
+the cluster required), the raw trials, the census data and the
+scripts that regenerate every table and figure are public at
+\url{https://github.com/kxcathy/twintc}. Its README lists the hardware
+and software environment and the build and run commands.
+\clearpage
+\end{document}

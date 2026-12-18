@@ -1,0 +1,3 @@
+local check passed 200 graphs at 1 threads
+local check passed 200 graphs at 3 threads
+local check passed 200 graphs at 8 threads

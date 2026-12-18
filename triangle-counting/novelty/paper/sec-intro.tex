@@ -1,0 +1,107 @@
+\section{Introduction}
+\label{sec:intro}
+Fast triangle counters compete on adjacency-list intersection: degree
+orientation, hashing and bitmaps on CPUs~\cite{shun,lotus,tom}, load
+balancing and binary tensor cores on GPUs~\cite{tribit26,btctc26}. All
+of them treat the input as an arbitrary sparse graph. This paper argues
+that the \emph{structure of the input} is a second axis of speed, and
+shows how far it reaches on finite-element and structural matrices,
+about a third of the structural matrices in a SuiteSparse census.
+
+\paragraph{What is known and what is new.} The counting algebra is
+prior work: merging each run of $s$ true twins into one weighted vertex
+gives a quotient on which the triangle count has a closed form
+(\S\ref{sec:algebra}), with the wedges to close reduced by order $s^3$
+and the PCIe payload by order $s^2$~\cite{modules,fan,gscis}. What kept
+it out of fast counters is the cost of finding twins, high for a query
+that wants one integer, and the lack of a rule for when that cost
+pays; prior summarization work does not state whether summarization
+is timed~\cite{gscis}. Our contributions are the streaming build that
+makes the algebra affordable, the cost model that decides when and
+where to use it, and an end-to-end evaluation that charges every step
+to every query.
+
+\smallskip\noindent\fbox{\parbox{\dimexpr\columnwidth-2\fboxsep-2\fboxrule\relax}{\textbf{Key insight.}
+In mesh-derived matrices, true twins are \emph{consecutive}, so
+contracting them costs one streaming pass over the edges, after which
+a query's cost follows the quotient, not the input. That pass
+pays exactly when it is cheaper than the cheapest way to consume the
+uncontracted graph, and it must run on the side of the PCIe link where
+reading the graph is cheaper: the host for pageable input; for pinned
+input, the host when the quotient is small and the GPU when it is not,
+which the same 64-arc sample can tell before any build.}}
+\smallskip
+
+\noindent Our contributions are:
+
+\smallskip\noindent\textbf{C1. Consecutive twins as a streaming
+structure} (\S\ref{sec:algebra}, \S\ref{sec:build}). Finding twins,
+which in general needs hashing, reduces to comparing each row with the
+next. Our tile-parallel build finishes before a parallel hash table
+has even discovered the twin classes (2.75$\times$ in geometric mean,
+\S\ref{sec:hash}), and the same structure lets the uncontracted counter
+reuse rows at no cost (2.5--4.0$\times$).
+
+\smallskip\noindent\textbf{C2. Contraction on the device}
+(\S\ref{sec:build}). A GPU builder derives the weighted quotient from
+an uploaded CSR in 0.23--0.73\,ms, against 1.0--9.8\,ms on the host,
+and counts it 3.5--16$\times$ faster than the scalar graph; it beats
+uploading and counting the scalar graph on every compressible
+evaluation matrix.
+
+\smallskip\noindent\textbf{C3. A cost model for when and where to
+contract} (\S\ref{sec:pricing}). To our knowledge, no prior counter
+decides within a query whether to contract, let alone where. Our model
+makes four predictions, all confirmed (\S\ref{sec:breakeven}), and
+explains the gain: across 72 matrices, contracted time tracks the
+quotient size ($R^2=0.84$) rather than the edge count (0.32),
+the reverse of uncontracted counting (Figure~\ref{fig:quotient}). Its
+placement rule, a threshold on the compression ratio that the gate
+already estimates, picks the faster build on 65 of 70 held-out
+matrices with pinned input, turns a loss on seven of ten matrices into a win on all
+ten, and lets contraction win on all 40 large compressible matrices we
+measured under either memory regime (Figure~\ref{fig:placement}).
+Only the threshold depends on the platform: recalibrated on the same
+ten matrices, it picks the faster build on 67 and 68 of the 70 on an
+H200 and an RTX~4060~Ti desktop, where the H100's threshold would
+cost 1.42$\times$ (\S\ref{sec:portability}).
+
+\smallskip\noindent\textbf{C4. State-of-the-art speed on every
+compressible matrix} (\S\ref{sec:eval}). End-to-end on an H100 node,
+with every preprocessing step and transfer charged, TwinTC is
+6.8--12.8$\times$ faster than each of GAP, TriBIT and BTC-TC on 72 large
+compressible matrices selected before timing, faster than each on
+every one of them, and 18--34$\times$ faster than GBBS and GKTc
+(Figure~\ref{fig:overview}); with BTC-TC's input page-locked like
+ours, it is still 7.8--13.8$\times$ faster. Per-vertex counts gain
+2.85$\times$, and 4.44$\times$ on large matrices.
+
+\paragraph{Where the speedup comes from.} On the ten compressible
+evaluation matrices, TwinTC's margin over the fastest public counter
+per matrix (8.9$\times$ in medians) factors into three parts (\S\ref{sec:e2e}).
+\emph{Baseline overheads}, 1.27$\times$: TwinTC's CPU counter with row
+reuse disabled already beats the public counters, because the GPU
+counters pay preprocessing and transfers on every query (BTC-TC's
+kernel is under 3\% of its query). \emph{Row reuse}, 2.96$\times$:
+reusing the count of consecutive twin rows, with no build. \emph{Contraction},
+2.36$\times$: building and counting the quotient. On set A, which has no runs with reuse disabled, baseline overheads
+and row reuse together give 3.89$\times$ and contraction 1.6$\times$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig-overview}
+\caption{TwinTC against the state of the art on the 72 large
+compressible SuiteSparse matrices of set A (\S\ref{sec:broad}),
+end-to-end on one H100 node with preprocessing and transfers charged.
+Bar: geometric mean; whisker: per-matrix range. Fastest per matrix:
+the best of the three, chosen in hindsight.}
+\label{fig:overview}
+\end{figure}
+
+\smallskip
+The rest of the paper follows the four contributions: the counting algebra
+(\S\ref{sec:algebra}) and the parallel builds on the host and the
+device (\S\ref{sec:build}); the cost model and its predictions
+(\S\ref{sec:pricing}); and an evaluation that checks every prediction
+and compares against five public counters, reporting every case where
+contraction loses (\S\ref{sec:eval}).

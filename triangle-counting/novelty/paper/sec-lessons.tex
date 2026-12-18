@@ -1,0 +1,21 @@
+\section{What Did Not Work}
+\label{sec:lessons}
+\paragraph{Pricing GPU merge work.}
+Quotients with identical payloads, CPU marker counts and forward-degree
+sequences can differ 3$\times$ in GPU kernel time (0.106 vs.\ 0.330\,ms)
+when one hub's long merge lands in one warp; bounding merge work in
+the builder cost more (72--158\,$\mu$s) than it could save.
+
+\paragraph{Smaller payloads and reordered widths.}
+Packing widths into spare offset bits with 16-bit ranks roughly halves
+the upload, and placing exceptional widths first lets the GPU run an
+unweighted intersection with a signed residual. Both are correct but
+cost more than they save once the build dominates.
+
+\paragraph{Faster builds we did not adopt.}
+A dynamic tile schedule (build 0.91$\times$ on six graphs) and a
+single-pass AVX-512 twin test (1.11--1.13$\times$ on large graphs, 9\%
+slower on msdoor) were found after the main sessions and are not used;
+tile sizes from 256 to 4,096 change the build by at most 7\%
+(Table~\ref{tab:ablation}); 2\,MiB pages or one shared arena made the
+build \emph{slower}.

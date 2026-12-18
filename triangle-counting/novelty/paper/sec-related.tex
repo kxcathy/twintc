@@ -1,0 +1,76 @@
+\section{Background and Related Work}
+\label{sec:related}
+\paragraph{Twins, modules and contraction.}
+Compressing indistinguishable variables is classic in sparse direct
+solvers~\cite{ashcraft,ost,liu}, and PETSc's inode routines group
+consecutive rows with equal sparsity patterns~\cite{petscinode}, which,
+with the diagonal added, is our twin condition. Kratsch and Nelles
+count triangles on a weighted modular decomposition~\cite{modules}, Fan
+et al.\ recover counts from a lossless contraction~\cite{fan}, and
+complete true-twin partitions take linear time~\cite{jansen,bessy}. The
+closest end-to-end precedent is G-SCIS~\cite{gscis}, an improvement on
+SWeG~\cite{sweg}. It hashes sorted closed and open neighbor lists to
+find clique and independent-set supernodes in expected $O(m)$ time,
+resolves collisions exactly, and counts triangles on the summary with
+our three terms. It is sequential Java evaluated on web and social
+graphs; Liu et al.\ survey summarization~\cite{summarysurvey}. We claim
+neither the grouping nor the algebra: we restrict grouping to
+consecutive twins certified without hashing, charge the build to the
+query, and evaluate on FEM matrices against parallel counters
+(\S\ref{sec:hash}).
+
+\paragraph{Parallel and GPU triangle counting.}
+Shun and Tangwongsan balance intersections across workers~\cite{shun};
+GAP orients by degree when profitable~\cite{sysgap}; LOTUS exploits hub
+locality~\cite{lotus}; Tom et al.\ and GKTc study hashing and ordering
+on multicores~\cite{tom,gktc}. On GPUs, Fox et al.\ bin intersections
+by estimated work but exclude transfer and preprocessing from their
+times~\cite{fox2018adaptive}, WeTriC distributes
+wedges~\cite{hybWeTriC}, and the SC26 systems TriBIT and BTC-TC use
+bit-packed blocks and binary tensor-core
+operations~\cite{tribit26,btctc26}. Block-based and word-packed
+intersections exploit dense blocks rather than equal
+rows~\cite{frontkokkos,bsr}; bbTC splits such blocks between CPU and
+GPU~\cite{bbtc}.
+
+\begin{table}[t]
+\caption{Positioning. \emph{Twins}: removes the redundant work of true
+twins; \emph{Decides}: chooses within a query whether to contract and
+on which side of the PCIe link. Every counter here is compared
+end-to-end in \S\ref{sec:e2e} except LOTUS (no public code).}
+\label{tab:position}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lcccc@{}}\toprule
+& Twins & Parallel & GPU & Decides\\\midrule
+G-SCIS~\cite{gscis} & $\bullet$ & & & \\
+GAP~\cite{sysgap}, GBBS~\cite{shun} & & $\bullet$ & & \\
+GKTc~\cite{gktc}, LOTUS~\cite{lotus} & & $\bullet$ & & \\
+TriBIT~\cite{tribit26}, BTC-TC~\cite{btctc26} & & $\bullet$ & $\bullet$ & \\
+TwinTC (this work) & $\bullet$ & $\bullet$ & $\bullet$ & $\bullet$\\
+\bottomrule\end{tabular}
+\end{table}
+
+\paragraph{State of the art and our position.}
+On our matrices, the fastest published counters are GAP's on the CPU
+and the SC26 tensor-core counters TriBIT and BTC-TC on the GPU. We take
+these as the state of the art and also compare with GBBS's
+Shun--Tangwongsan counter and GKTc (Table~\ref{tab:sota}); LOTUS has no
+public implementation. All of them reorder, tile or bit-pack an
+arbitrary graph but still close every scalar wedge. TwinTC instead
+exploits consecutive true twins, by reusing a row's count when its successor
+repeats its forward neighbors and by counting on a weighted quotient.
+G-SCIS exploits the same redundancy through sequential global hashing;
+our parallel certification is faster than parallel hashing's discovery
+step alone (\S\ref{sec:hash}). TwinTC is the only counter in
+Table~\ref{tab:position} that combines twin contraction, parallel CPU
+and GPU execution, and a per-query decision of whether and where to
+contract.
+
+\paragraph{Choosing a strategy per input.}
+GAP and LAGraph choose orientation heuristically~\cite{sysgap,syslagraph},
+HyKernel chooses among GPU kernels~\cite{syshybrid}, and algorithm
+portfolios price their selection features~\cite{valuesatzilla,valuepao}.
+TwinTC's cost model instead decides whether to change the representation
+at all and, if so, on which side of the PCIe link to build it and on
+which processor to finish.

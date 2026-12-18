@@ -1,0 +1,9 @@
+# Frozen H100 cohort (2026-11-30), selected by the rule in docs/H100-PLAN.md; see cohort.csv.
+INPRO/msdoor
+Schenk_AFE/af_shell1
+GHS_psdef/ldoor
+GHS_psdef/audikw_1
+Janna/Geo_1438
+Janna/Serena
+DIMACS10/hugetric-00010
+ND/nd12k

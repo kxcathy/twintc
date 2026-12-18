@@ -1,0 +1,1314 @@
+group,name,kind,n,m,q_consec,e_consec,q_tile,e_tile,q_global,e_global,wedge,wedge_consec,status
+Arenas,PGPgiantcompo,undirected multigraph,10680,24316,10680,24316,10680,24316,10202,22033,434797,434797,ok
+AG-Monien,whitaker3,2D/3D problem,9800,28989,9800,28989,9800,28989,9800,28989,143830,143830,ok
+DIMACS10,fe_4elt2,undirected graph,11143,32818,11143,32818,11143,32818,11143,32818,164907,164907,ok
+FIDAP,ex13,computational fluid dynamics problem,2568,36530,1231,8347,1232,8362,1215,8203,1168767,125172,ok
+AG-Monien,big_dual,2D/3D problem,30269,44929,30269,44929,30269,44929,30269,44929,88909,88909,ok
+Newman,as-22july06,undirected graph,22963,48436,22960,48430,22960,48430,22954,48414,12615661,12611590,ok
+FIDAP,ex15,computational fluid dynamics problem,6867,45902,4891,20549,4892,20555,4891,20549,633423,161110,ok
+Pothen,bodyy5,structural problem,18589,55132,18589,55132,18589,55132,18589,55132,274665,274665,ok
+HB,bcsstk18,structural problem,11948,68571,11670,66299,11670,66299,10926,61086,1065790,1030724,ok
+Nasa,skirt,duplicate structural problem,12598,91961,10813,70387,10816,70417,10650,69067,1501377,1089865,ok
+Pothen,skirt,structural problem,12598,91961,10813,70387,10816,70417,10650,69067,1501377,1089865,ok
+GHS_psdef,jnlbrng1,optimization problem,40000,79600,40000,79600,40000,79600,40000,79600,237604,237604,ok
+GHS_psdef,copter1,computational fluid dynamics problem,17222,96921,17222,96921,17222,96921,17222,96921,1278639,1278639,ok
+Cylshell,s1rmt3m1,structural problem,5489,106081,2269,19288,2272,19333,1866,12022,4068906,340279,ok
+HB,man_5976,structural problem,5976,109582,2597,17401,2600,17456,2492,16256,4265658,244696,ok
+IPSO,OPF_6000,power network problem,29902,129517,24359,65716,24359,65716,24352,65657,1558174,519328,ok
+TKK,t520,structural problem,5563,140389,947,3672,951,3705,945,3654,7155170,26495,ok
+Cote,vibrobox,acoustics problem,12328,144686,12328,144686,12328,144686,12324,144614,4656161,4656161,ok
+Newman,cond-mat-2005,undirected weighted graph,40421,175691,33626,144479,33630,144493,32170,137385,4629240,3960585,ok
+Boeing,bcsstk38,structural problem,8032,173714,3933,52115,3937,52173,3456,40656,9019572,1812063,ok
+SNAP,loc-Brightkite,undirected graph,58228,214078,57904,213268,57904,213268,57357,212383,13423403,13417123,ok
+HB,bcsstk17,structural problem,10974,208838,5239,40880,5242,40916,5219,40531,9043232,786429,ok
+GHS_psdef,wathen100,random 2D/3D problem,30401,220600,30199,218396,30199,218396,29997,216208,3203610,3167298,ok
+Oberwolfach,t3dl,model reduction problem,20360,244753,20346,244615,20346,244615,20346,244615,5797022,5794080,ok
+GHS_psdef,gridgena,optimization problem,48962,231561,48425,226220,48425,226220,48425,226220,2091500,2011730,ok
+GHS_psdef,apache1,structural problem,80800,230692,80800,230692,80800,230692,80800,230692,1095756,1095756,ok
+GHS_psdef,ford2,structural problem,100196,222246,97906,210429,97908,210437,97906,210429,885329,791289,ok
+Oberwolfach,rail_79841,model reduction problem,79841,237040,79841,237040,79841,237040,79841,237040,1327883,1327883,ok
+Schmid,thermal1,thermal problem,82654,245902,82654,245902,82654,245902,82654,245902,1249022,1249022,ok
+Boeing,crystm03,materials problem,24696,279537,24696,279537,24696,279537,24696,279537,6323898,6323898,ok
+HB,bcsstk29,structural problem,13992,302748,11084,187923,11086,187986,10202,156923,14510013,7422259,ok
+GHS_indef,copter2,computational fluid dynamics problem,55476,352238,55476,352238,55476,352238,55476,352238,4607330,4607330,ok
+GHS_psdef,copter2,duplicate computational fluid dynamics problem,55476,352238,55476,352238,55476,352238,55476,352238,4607330,4607330,ok
+Andrews,Andrews,computer graphics/vision problem,60000,350077,60000,350077,60000,350077,59999,350068,4084807,4084807,ok
+TKK,tube1,structural problem,21498,437779,3584,10672,3604,10811,3584,10672,17687400,54248,ok
+DIMACS10,fe_tooth,undirected graph,78136,452591,78136,452591,78136,452591,78136,452591,5762032,5762032,ok
+DNVS,crplat2,structural problem,18010,471468,3004,11865,3015,11967,3004,11865,24721710,84230,ok
+Chen,pkustk01,structural problem,22044,478668,3740,11994,3756,12117,3740,11994,24815631,86221,ok
+GHS_indef,dawson5,structural problem,51537,479620,49774,459699,49777,459734,46014,412245,9177549,8811146,ok
+Simon,olafu,structural problem,16146,499505,11977,360814,11978,360834,10467,270973,31649818,23241654,ok
+Boeing,bcsstk37,structural problem,25503,557737,8212,65713,8229,65925,7093,44462,26128037,1352296,ok
+Boeing,bcsstk36,structural problem,23052,560044,4561,22200,4580,22383,4351,18583,28373816,261271,ok
+HB,bcsstk31,structural problem,35588,572914,20829,200548,20839,200697,17403,144403,21971865,4486750,ok
+DIMACS10,caidaRouterLevel,undirected graph,192244,609066,191638,607844,191638,607844,190742,605156,22468727,22460766,ok
+Boeing,msc10848,structural problem,10848,609464,2423,33170,2430,33336,2340,31319,80418094,1116473,ok
+Simon,raefsky4,structural problem,19779,648505,7402,90066,7417,90398,7387,89570,44289362,2355815,ok
+DIMACS10,fe_rotor,undirected graph,99617,662431,99617,662431,99617,662431,99617,662431,8913053,8913053,ok
+Li,pli,duplicate electromagnetics problem,22695,663807,22695,663807,22695,663807,22695,663807,47846522,47846522,ok
+Boeing,bcsstk35,structural problem,30237,709963,7194,44688,7213,44868,6611,32967,35692410,775453,ok
+DIMACS10,coAuthorsCiteseer,undirected graph,227320,814134,188802,594775,188833,594939,169028,468323,17869624,11861086,ok
+Um,2cubes_sphere,electromagnetics problem,101492,772886,101492,772886,101492,772886,101492,772886,11355899,11355899,ok
+Cunningham,qa8fk,acoustics problem,66127,797226,66113,797091,66113,797091,66113,797091,19003857,19000981,ok
+Oberwolfach,gas_sensor,model reduction problem,66917,818224,66890,817802,66890,817802,66889,817787,19604563,19590841,ok
+SNAP,loc-Gowalla,undirected graph,196591,950327,195181,946495,195182,946498,194455,944023,290400040,290283097,ok
+GHS_psdef,opt1,structural problem,15449,957603,3818,61271,3831,61675,3587,55762,131704990,2378861,ok
+DNVS,trdheim,structural problem,22098,956613,3133,20013,3148,20212,2868,17772,93444204,283299,ok
+DIMACS10,coAuthorsDBLP,undirected graph,299067,977676,261791,816050,261823,816210,242112,718541,19820428,16631214,ok
+HB,bcsstk32,structural problem,44609,985046,18624,189824,18651,190272,14821,113487,47866406,4663042,ok
+Chen,pkustk05,structural problem,37164,1083990,6194,27530,6218,27788,6194,27530,73417656,269351,ok
+Chen,pkustk07,structural problem,16860,1200972,4987,107286,4998,107689,4987,107286,201399519,5622354,ok
+DNVS,tsyl201,structural problem,20685,1217136,6893,132876,6907,133402,2881,20816,150451968,5302608,ok
+Boeing,ct20stif,structural problem,52329,1273983,22035,264668,22064,265145,20051,220112,67922198,7834043,ok
+Boeing,pct20stif,structural problem,52329,1323067,19383,214083,19412,214458,17723,178333,73123302,5949829,ok
+GHS_psdef,srb1,structural problem,54924,1453614,9154,36564,9190,36886,9154,36564,76148808,258588,ok
+Rothberg,3dtube,computational fluid dynamics problem,45330,1584144,15924,183453,15953,184173,15909,181865,144915715,6940329,ok
+DNVS,shipsec1,structural problem,140874,1713651,135119,1584728,135127,1584830,129874,1482638,47968608,42499203,ok
+GHS_psdef,s3dkt3m2,structural problem,90449,1797887,41553,406172,41602,406929,32865,225609,70137058,8122227,ok
+TKK,smt,structural problem,25710,1861936,11766,443397,11780,444245,10083,336874,296759147,39618462,ok
+Williams,consph,2D/3D problem,83334,2963573,32470,361321,32518,362581,31432,338954,222990129,8890955,ok
+Guettel,TEM152078,electromagnetics problem,152078,3153624,78190,836158,78190,836158,76109,771175,148587119,20073288,ok
+Chen,pkustk12,structural problem,94653,3708832,14913,130965,14987,131937,14913,130965,1329065716,11548861,ok
+Rothberg,gearbox,structural problem,153746,4463329,61260,781070,61352,783053,56175,693142,272936049,23512486,ok
+DNVS,m_t1,structural problem,97578,4827996,17249,153638,17329,155017,17044,149597,512723790,3085593,ok
+GHS_psdef,hood,structural problem,220542,4837440,49627,165866,49783,167140,41413,94129,233793830,1454645,ok
+GHS_psdef,bmwcra_1,structural problem,148770,5246416,55690,773901,55783,776353,54846,740805,390192111,24391428,ok
+Boeing,pwtk,structural problem,217918,5653257,47082,317962,47276,319906,46643,310038,290892862,6054585,ok
+DNVS,fullb,structural problem,199187,5754445,33442,147249,33626,149064,33442,147249,342704200,1222512,ok
+Mycielski,mycielskian2,undirected graph,2,1,1,0,1,0,1,0,0,0,ok
+Mycielski,mycielskian3,undirected graph,5,5,5,5,5,5,5,5,5,5,ok
+vanHeukelum,cage3,directed weighted graph,5,7,5,7,5,7,5,7,14,14,ok
+HB,bcsstm01,structural problem,48,0,48,0,48,0,48,0,0,0,ok
+Mycielski,mycielskian4,undirected graph,11,20,11,20,11,20,11,20,55,55,ok
+Oberwolfach,LFAT5,model reduction problem,14,16,14,16,14,16,14,16,28,28,ok
+vanHeukelum,cage4,directed weighted graph,9,20,9,20,9,20,9,20,70,70,ok
+HB,bcsstm02,structural problem,66,0,66,0,66,0,66,0,0,0,ok
+HB,bcsstm04,structural problem,132,0,132,0,132,0,132,0,0,0,ok
+HB,bcsstm03,structural problem,112,0,112,0,112,0,112,0,0,0,ok
+Oberwolfach,LF10,model reduction problem,18,32,18,32,18,32,18,32,86,86,ok
+Pajek,Stranke94,undirected weighted graph,10,45,1,0,1,0,1,0,360,0,ok
+HB,bcspwr01,power network problem,39,46,39,46,39,46,39,46,82,82,ok
+HB,bcsstm22,structural problem,138,0,138,0,138,0,138,0,0,0,ok
+Mycielski,mycielskian5,undirected graph,23,71,23,71,23,71,23,71,410,410,ok
+JGD_Trefethen,Trefethen_20b,combinatorial problem,19,64,19,64,19,64,19,64,374,374,ok
+HB,bcsstm05,structural problem,153,0,153,0,153,0,153,0,0,0,ok
+Newman,karate,undirected graph,34,78,34,78,34,78,34,78,528,528,ok
+JGD_Trefethen,Trefethen_20,combinatorial problem,20,69,20,69,20,69,20,69,414,414,ok
+HB,can_24,structural problem,24,68,24,68,24,68,24,68,356,356,ok
+HB,bcspwr02,power network problem,49,59,49,59,49,59,49,59,131,131,ok
+HB,lap_25,structural problem,25,72,25,72,25,72,25,72,384,384,ok
+HB,can_62,structural problem,62,78,62,78,62,78,62,78,150,150,ok
+HB,dwt_72,structural problem,72,75,72,75,72,75,72,75,95,95,ok
+vanHeukelum,cage5,directed weighted graph,37,98,37,98,37,98,37,98,486,486,ok
+Pajek,Sandi_authors,undirected weighted graph,86,124,85,122,85,122,76,99,463,459,ok
+Pajek,GD96_c,undirected graph,65,125,65,125,65,125,65,125,379,379,ok
+Pajek,GD99_b,undirected multigraph,64,125,64,125,64,125,64,125,368,368,ok
+Pajek,GD97_b,undirected weighted graph,47,132,47,132,47,132,47,132,1069,1069,ok
+HB,dwt_59,structural problem,59,104,59,104,59,104,59,104,290,290,ok
+FIDAP,ex5,computational fluid dynamics problem,27,126,27,126,27,126,9,11,1188,1188,ok
+Pothen,mesh1e1,structural problem,48,129,48,129,48,129,48,129,590,590,ok
+Pothen,mesh1em1,structural problem,48,129,48,129,48,129,48,129,590,590,ok
+Pothen,mesh1em6,structural problem,48,129,48,129,48,129,48,129,590,590,ok
+HB,steam3,computational fluid dynamics problem,80,156,80,156,80,156,80,156,700,700,ok
+Newman,dolphins,undirected graph,62,159,62,159,62,159,62,159,923,923,ok
+HB,dwt_66,structural problem,66,127,66,127,66,127,66,127,375,375,ok
+Pajek,GD97_a,directed graph,84,166,84,166,84,166,84,166,492,492,ok
+Pajek,GD98_c,undirected graph,112,168,112,168,112,168,112,168,336,336,ok
+DIMACS10,chesapeake,undirected graph,39,170,39,170,39,170,39,170,2048,2048,ok
+Bai,bfwb62,electromagnetics problem,62,140,62,140,62,140,62,140,601,601,ok
+HB,can_73,structural problem,73,152,73,152,73,152,73,152,652,652,ok
+Pajek,GD06_theory,undirected graph,101,190,101,190,101,190,101,190,1845,1845,ok
+Bai,tub100,computational fluid dynamics problem,100,148,100,148,100,148,100,148,292,292,ok
+Bai,odepb400,2D/3D problem,400,0,400,0,400,0,400,0,0,0,ok
+HB,bcsstk01,structural problem,48,176,48,176,48,176,48,176,1178,1178,ok
+HB,bcsstm06,structural problem,420,0,420,0,420,0,420,0,0,0,ok
+Pothen,sphere2,structural problem,66,192,66,192,66,192,66,192,936,936,ok
+Mycielski,mycielskian6,undirected graph,47,236,47,236,47,236,47,236,2587,2587,ok
+HB,bcspwr03,power network problem,118,179,118,179,118,179,118,179,509,509,ok
+HB,bcsstm20,structural problem,485,0,485,0,485,0,485,0,0,0,ok
+Newman,lesmis,undirected weighted graph,77,254,65,196,65,196,63,174,2808,2117,ok
+HB,ash85,least squares problem,85,219,85,219,85,219,85,219,993,993,ok
+HB,dwt_87,structural problem,87,227,87,227,87,227,87,227,1191,1191,ok
+HB,can_61,structural problem,61,248,61,248,61,248,51,190,2226,2226,ok
+HB,nos4,structural problem,100,247,100,247,100,247,100,247,1078,1078,ok
+HB,bcsstk03,structural problem,112,264,88,169,88,169,64,74,1000,556,ok
+HB,bcsstk22,structural problem,138,279,136,275,136,275,134,271,1084,1071,ok
+HB,can_96,structural problem,96,336,96,336,96,336,96,336,2112,2112,ok
+vanHeukelum,cage6,directed weighted graph,93,346,93,346,93,346,93,346,2452,2452,ok
+Bai,bwm200,chemical process simulation problem,200,298,200,298,200,298,200,298,592,592,ok
+HB,bcsstm19,structural problem,817,0,817,0,817,0,817,0,0,0,ok
+HB,dwt_234,structural problem,234,300,234,300,234,300,234,300,722,722,ok
+AG-Monien,grid1_dual,2D/3D problem,224,420,224,420,224,420,224,420,1178,1178,ok
+Newman,adjnoun,undirected graph,112,425,112,425,112,425,112,425,5429,5429,ok
+Newman,polbooks,undirected graph,105,441,105,441,105,441,105,441,4822,4822,ok
+VDOL,spaceStation_1,optimal control problem,99,438,99,438,99,438,97,436,4662,4662,ok
+AG-Monien,grid1,2D/3D problem,252,476,252,476,252,476,252,476,1346,1346,ok
+Bai,ck104,2D/3D problem,104,444,52,98,52,98,52,98,3416,280,ok
+HB,nos1,structural problem,237,390,237,390,237,390,237,390,1005,1005,ok
+Bai,pde225,2D/3D problem,225,420,225,420,225,420,225,420,1174,1174,ok
+HB,bcsstm08,structural problem,1074,0,1074,0,1074,0,1074,0,0,0,ok
+HB,bcsstm09,structural problem,1083,0,1083,0,1083,0,1083,0,0,0,ok
+Bai,rdb200,computational fluid dynamics problem,200,460,200,460,200,460,200,460,1688,1688,ok
+Bai,rdb200l,computational fluid dynamics problem,200,460,200,460,200,460,200,460,1688,1688,ok
+HB,saylr1,computational fluid dynamics problem,238,445,238,445,238,445,238,445,1246,1246,ok
+HB,dwt_162,structural problem,162,510,162,510,162,510,159,497,2945,2945,ok
+Newman,football,undirected multigraph,115,613,115,613,115,613,115,613,5967,5967,ok
+HB,can_144,structural problem,144,576,144,576,144,576,120,384,4680,4680,ok
+HB,zenios,optimization problem,2873,657,2873,657,2873,657,2765,207,4247,4247,ok
+Rommes,M10PI_n1,eigenvalue/model reduction problem,528,533,528,533,528,533,528,533,603,603,ok
+Rommes,S10PI_n1,eigenvalue/model reduction problem,528,533,528,533,528,533,528,533,603,603,ok
+HB,can_161,structural problem,161,608,161,608,161,608,161,608,4104,4104,ok
+Pothen,mesh3e1,structural problem,289,544,289,544,289,544,289,544,1534,1534,ok
+Pothen,mesh3em5,structural problem,289,544,289,544,289,544,289,544,1534,1534,ok
+HB,dwt_198,structural problem,198,597,198,597,198,597,198,597,3456,3456,ok
+ML_Graph,breasttissue_10NN,undirected weighted graph,106,706,106,706,106,706,106,706,9389,9389,ok
+HB,dwt_245,structural problem,245,608,239,572,239,572,239,572,3235,2905,ok
+HB,bcsstm11,structural problem,1473,0,1473,0,1473,0,1473,0,0,0,ok
+Rajat,rajat14,circuit simulation problem,180,655,180,655,180,655,180,655,25192,25192,ok
+HB,can_187,structural problem,187,652,187,652,187,652,187,652,4085,4085,ok
+Mycielski,mycielskian7,undirected graph,95,755,95,755,95,755,95,755,14960,14960,ok
+HB,bcspwr04,power network problem,274,669,274,669,274,669,264,620,4089,4089,ok
+HB,bcspwr05,power network problem,443,590,443,590,443,590,443,590,1531,1531,ok
+HB,dwt_221,structural problem,221,704,221,704,221,704,221,704,4066,4066,ok
+Rommes,M10PI_n,eigenvalue/model reduction problem,682,689,682,689,682,689,682,689,797,797,ok
+Rommes,S10PI_n,eigenvalue/model reduction problem,682,689,682,689,682,689,682,689,797,797,ok
+HB,494_bus,power network problem,494,586,494,586,494,586,492,582,1301,1301,ok
+HB,dwt_209,structural problem,209,767,209,767,209,767,209,767,5393,5393,ok
+HB,lshp_265,thermal problem,265,744,265,744,265,744,265,744,3521,3521,ok
+HB,plskz362,2D/3D problem,362,880,362,880,362,880,362,880,3676,3676,ok
+HB,can_229,structural problem,229,774,229,774,229,774,229,774,4974,4974,ok
+VDOL,tumorAntiAngiogenesis_1,optimal control problem,205,830,205,830,205,830,205,830,25467,25467,ok
+Pothen,sphere3,structural problem,258,768,258,768,258,768,258,768,3816,3816,ok
+HB,bcsstm26,structural problem,1922,0,1922,0,1922,0,1922,0,0,0,ok
+Pothen,mesh2e1,structural problem,306,856,306,856,306,856,306,856,4149,4149,ok
+Pothen,mesh2em5,structural problem,306,856,306,856,306,856,306,856,4149,4149,ok
+JGD_Trefethen,Trefethen_150,combinatorial problem,150,945,150,945,150,945,150,945,11054,11054,ok
+HB,ash292,least squares problem,292,958,290,949,290,949,290,949,5774,5716,ok
+HB,steam1,computational fluid dynamics problem,240,1382,240,1382,240,1382,240,1382,16106,16106,ok
+ML_Graph,YaleA_10NN,undirected weighted graph,165,1134,163,1114,163,1114,157,1058,15954,15612,ok
+Bai,mhdb416,electromagnetics problem,416,948,334,633,334,633,281,359,4231,2757,ok
+AG-Monien,netz4504_dual,2D/3D problem,615,1171,615,1171,615,1171,615,1171,3339,3339,ok
+FEMLAB,poisson2D,computational fluid dynamics problem,367,1025,367,1025,367,1025,367,1025,4951,4951,ok
+HB,bcsstk05,structural problem,153,1135,121,655,121,655,121,655,17704,7008,ok
+ML_Graph,dermatology_5NN,undirected weighted graph,366,1220,365,1215,365,1215,362,1197,7526,7488,ok
+HB,lund_b,structural problem,147,1147,77,270,77,270,76,261,18186,1836,ok
+HB,dwt_310,structural problem,310,1069,310,1069,310,1069,310,1069,6640,6640,ok
+HB,lund_a,structural problem,147,1151,69,201,69,201,69,201,18294,1069,ok
+HB,662_bus,power network problem,662,906,662,906,662,906,662,906,2303,2303,ok
+HB,dwt_307,structural problem,307,1108,307,1108,307,1108,307,1108,7073,7073,ok
+HB,can_292,structural problem,292,1124,292,1124,292,1124,288,988,11786,11786,ok
+Rommes,M20PI_n1,eigenvalue/model reduction problem,1028,1033,1028,1033,1028,1033,1028,1033,1103,1103,ok
+Rommes,S20PI_n1,eigenvalue/model reduction problem,1028,1033,1028,1033,1028,1033,1028,1033,1103,1103,ok
+Bai,rdb450,computational fluid dynamics problem,450,1065,450,1065,450,1065,450,1065,4028,4028,ok
+Bai,rdb450l,computational fluid dynamics problem,450,1065,450,1065,450,1065,450,1065,4028,4028,ok
+Pajek,Erdos971,undirected graph,472,1314,471,1312,471,1312,461,1293,16552,16544,ok
+VDOL,tumorAntiAngiogenesis_2,optimal control problem,305,1258,305,1258,305,1258,305,1258,54169,54169,ok
+HB,lshp_406,thermal problem,406,1155,406,1155,406,1155,406,1155,5528,5528,ok
+Pajek,Erdos981,undirected graph,485,1381,484,1379,484,1379,473,1359,17766,17758,ok
+FEMLAB,problem1,2D/3D problem,415,1182,415,1182,415,1182,415,1182,5767,5767,ok
+Pajek,Erdos991,undirected graph,492,1417,491,1415,491,1415,479,1394,18349,18341,ok
+JGD_Trefethen,Trefethen_200b,combinatorial problem,199,1337,199,1337,199,1337,199,1337,16781,16781,ok
+Rommes,M20PI_n,eigenvalue/model reduction problem,1182,1198,1182,1198,1182,1198,1182,1198,1369,1369,ok
+Rommes,S20PI_n,eigenvalue/model reduction problem,1182,1198,1182,1198,1182,1198,1182,1198,1369,1369,ok
+JGD_Trefethen,Trefethen_200,combinatorial problem,200,1345,200,1345,200,1345,200,1345,16900,16900,ok
+VDOL,orbitRaising_1,optimal control problem,442,1333,442,1333,442,1333,441,1332,8746,8746,ok
+Bai,bfwb398,electromagnetics problem,398,1256,398,1256,398,1256,398,1256,7908,7908,ok
+HB,can_256,structural problem,256,1330,256,1330,256,1330,251,1293,19186,19186,ok
+HB,dwt_361,structural problem,361,1296,361,1296,361,1296,361,1296,8335,8335,ok
+ML_Graph,Glass_10NN,undirected weighted graph,214,1493,213,1481,213,1481,206,1409,20334,20119,ok
+HB,can_268,structural problem,268,1407,266,1399,266,1399,265,1394,17810,17674,ok
+vanHeukelum,cage7,directed weighted graph,340,1372,340,1372,340,1372,340,1372,11162,11162,ok
+HB,bcsstm23,structural problem,3134,0,3134,0,3134,0,3134,0,0,0,ok
+HB,bcsstk20,structural problem,485,1325,352,612,352,612,276,314,7265,1932,ok
+HB,dwt_492,structural problem,492,1332,492,1332,492,1332,492,1332,6812,6812,ok
+Gset,G11,undirected weighted random graph,800,1600,800,1600,800,1600,800,1600,4800,4800,ok
+Gset,G12,undirected weighted random graph,800,1600,800,1600,800,1600,800,1600,4800,4800,ok
+Gset,G13,undirected weighted random graph,800,1600,800,1600,800,1600,800,1600,4800,4800,ok
+HB,dwt_346,structural problem,346,1440,346,1440,346,1440,341,1427,13546,13546,ok
+JGD_BIBD,bibd_81_2,combinatorial problem,3240,0,3240,0,3240,0,3240,0,0,0,ok
+HB,685_bus,power network problem,685,1282,684,1280,684,1280,679,1269,4616,4607,ok
+HB,nos6,2D/3D problem,675,1290,675,1290,675,1290,675,1290,3695,3695,ok
+Bai,dwg961a,electromagnetics problem,961,1350,960,1348,960,1348,959,1346,3930,3925,ok
+VDOL,hangGlider_1,optimal control problem,360,1639,360,1639,360,1639,360,1639,62261,62261,ok
+HB,dwt_193,structural problem,193,1650,190,1606,190,1606,190,1606,30088,29097,ok
+HB,dwt_512,structural problem,512,1495,489,1469,489,1469,488,1468,10313,10300,ok
+HB,bcsstm24,structural problem,3562,0,3562,0,3562,0,3562,0,0,0,ok
+HB,dwt_419,structural problem,419,1572,419,1572,419,1572,403,1500,10860,10860,ok
+HB,bcsstm21,structural problem,3600,0,3600,0,3600,0,3600,0,0,0,ok
+AG-Monien,L,2D/3D problem,956,1820,956,1820,956,1820,956,1820,5188,5188,ok
+HB,bcsstk04,structural problem,132,1758,132,1758,132,1758,132,1758,52696,52696,ok
+AG-Monien,stufe,2D/3D problem,1036,1868,1036,1868,1036,1868,1036,1868,4996,4996,ok
+HB,saylr3,computational fluid dynamics problem,1000,1375,998,1373,998,1373,998,1373,4438,4438,ok
+HB,sherman1,computational fluid dynamics problem,1000,1375,998,1373,998,1373,998,1373,4438,4438,ok
+HB,sherman4,computational fluid dynamics problem,1104,1341,1104,1341,1104,1341,1104,1341,5448,5448,ok
+HB,can_445,structural problem,445,1682,445,1682,445,1682,445,1682,11385,11385,ok
+HB,lshp_577,thermal problem,577,1656,577,1656,577,1656,577,1656,7985,7985,ok
+VDOL,tumorAntiAngiogenesis_3,optimal control problem,410,1853,410,1853,410,1853,410,1853,98286,98286,ok
+Bai,tub1000,computational fluid dynamics problem,1000,1498,1000,1498,1000,1498,1000,1498,2992,2992,ok
+HB,1138_bus,power network problem,1138,1458,1133,1446,1133,1446,1130,1437,4126,4083,ok
+Arenas,celegans_metabolic,undirected multigraph,453,2025,448,1881,448,1881,425,1804,79173,71864,ok
+HB,young1c,acoustics problem,841,1624,841,1624,841,1624,841,1624,4702,4702,ok
+HB,young2c,duplicate acoustics problem,841,1624,841,1624,841,1624,841,1624,4702,4702,ok
+HB,young4c,acoustics problem,841,1624,841,1624,841,1624,841,1624,4702,4702,ok
+HB,nos2,structural problem,957,1590,957,1590,957,1590,957,1590,4125,4125,ok
+HB,hor_131,directed weighted graph,434,2071,434,2071,434,2071,434,2071,20682,20682,ok
+Pajek,USAir97,undirected weighted graph,332,2126,325,2106,325,2106,317,2081,92189,91697,ok
+Oberwolfach,t2dal_e,duplicate model reduction problem,4257,0,4257,0,4257,0,4257,0,0,0,ok
+FIDAP,ex1,computational fluid dynamics problem,216,2068,208,1975,208,1975,191,1744,46135,43588,ok
+HB,bcsstk02,structural problem,66,2145,1,0,1,0,1,0,137280,0,ok
+Bai,pde900,2D/3D problem,900,1740,900,1740,900,1740,900,1740,5044,5044,ok
+Barabasi,NotreDame_yeast,undirected graph,2114,2203,2102,2191,2102,2191,1989,2041,12107,12107,ok
+ML_Graph,Ecoli_10NN,undirected weighted graph,336,2280,336,2280,336,2280,336,2280,30281,30281,ok
+VDOL,tumorAntiAngiogenesis_4,optimal control problem,455,2160,455,2160,455,2160,455,2160,121595,121595,ok
+VDOL,tumorAntiAngiogenesis_7,optimal control problem,475,2156,475,2156,475,2156,475,2156,130061,130061,ok
+HB,nos7,2D/3D problem,729,1944,729,1944,729,1944,729,1944,8613,8613,ok
+Bai,rdb800l,computational fluid dynamics problem,800,1920,800,1920,800,1920,800,1920,7368,7368,ok
+JGD_Trefethen,Trefethen_300,combinatorial problem,300,2189,300,2189,300,2189,300,2189,29950,29950,ok
+Bai,cdde1,computational fluid dynamics problem sequence,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+Bai,cdde2,subsequent computational fluid dynamics problem,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+Bai,cdde3,subsequent computational fluid dynamics problem,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+Bai,cdde4,subsequent computational fluid dynamics problem,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+Bai,cdde5,subsequent computational fluid dynamics problem,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+Bai,cdde6,subsequent computational fluid dynamics problem,961,1860,961,1860,961,1860,961,1860,5398,5398,ok
+VDOL,tumorAntiAngiogenesis_5,optimal control problem,460,2207,460,2207,460,2207,460,2207,124652,124652,ok
+Mycielski,mycielskian8,undirected graph,191,2360,191,2360,191,2360,191,2360,82285,82285,ok
+VDOL,tumorAntiAngiogenesis_8,optimal control problem,490,2241,490,2241,490,2241,490,2241,138222,138222,ok
+VDOL,tumorAntiAngiogenesis_6,optimal control problem,465,2258,465,2258,465,2258,465,2258,127869,127869,ok
+Rommes,M40PI_n1,eigenvalue/model reduction problem,2028,2033,2028,2033,2028,2033,2028,2033,2103,2103,ok
+Rommes,S40PI_n1,eigenvalue/model reduction problem,2028,2033,2028,2033,2028,2033,2028,2033,2103,2103,ok
+VDOL,spaceStation_3,optimal control problem,467,2422,467,2422,467,2422,465,2420,30042,30042,ok
+HB,dwt_592,structural problem,592,2256,592,2256,592,2256,592,2256,15702,15702,ok
+AG-Monien,cage,undirected graph sequence,366,2562,366,2562,366,2562,366,2562,33306,33306,ok
+HB,dwt_607,structural problem,607,2262,607,2262,607,2262,607,2262,16302,16302,ok
+AG-Monien,netz4504,2D/3D problem,1961,2578,1961,2578,1961,2578,1961,2578,5072,5072,ok
+HB,nos5,structural problem,468,2352,468,2352,468,2352,468,2352,22703,22703,ok
+VDOL,freeFlyingRobot_1,optimal control problem,798,2385,798,2385,798,2385,797,2384,26889,26889,ok
+HB,lshp_778,thermal problem,778,2247,778,2247,778,2247,778,2247,10892,10892,ok
+HB,bcspwr06,power network problem,1454,1923,1454,1923,1454,1923,1450,1914,4954,4954,ok
+Rommes,M40PI_n,eigenvalue/model reduction problem,2182,2198,2182,2198,2182,2198,2182,2198,2369,2369,ok
+Rommes,S40PI_n,eigenvalue/model reduction problem,2182,2198,2182,2198,2182,2198,2182,2198,2369,2369,ok
+VDOL,dynamicSoaringProblem_1,optimal control problem,647,2502,647,2502,647,2502,647,2502,59667,59667,ok
+Newman,netscience,undirected weighted graph,1589,2742,960,1018,960,1018,918,884,16284,5132,ok
+Arenas,jazz,undirected multigraph,198,2742,198,2742,198,2742,191,2605,103212,103212,ok
+ML_Graph,iris_dataset_30NN,undirected weighted graph,150,2759,148,2679,148,2679,125,1977,102269,97796,ok
+Bai,rdb968,computational fluid dynamics problem,968,2332,968,2332,968,2332,968,2332,8984,8984,ok
+ML_Graph,Olivetti_norm_10NN,undirected weighted graph,400,2828,397,2798,397,2798,394,2769,44421,43826,ok
+HB,steam2,computational fluid dynamics problem,600,3670,600,3670,600,3670,600,3670,48816,48816,ok
+HB,plat362,2D/3D problem,362,2712,362,2712,362,2712,362,2712,39937,39937,ok
+VDOL,spaceStation_2,optimal control problem,329,2818,329,2818,329,2818,327,2816,57012,57012,ok
+HB,bcspwr07,power network problem,1612,2106,1612,2106,1612,2106,1608,2097,5493,5493,ok
+HB,orsirr_2,computational fluid dynamics problem,886,2542,886,2542,886,2542,886,2542,12903,12903,ok
+Bai,bfwb782,electromagnetics problem,782,2600,782,2600,782,2600,782,2600,17244,17244,ok
+HB,dwt_758,structural problem,758,2618,758,2618,758,2618,758,2618,16315,16315,ok
+HB,dwt_503,structural problem,503,2762,503,2762,503,2762,503,2762,33824,33824,ok
+HB,bcspwr08,power network problem,1624,2213,1624,2213,1624,2213,1622,2209,6188,6188,ok
+VDOL,orbitRaising_3,optimal control problem,761,2842,761,2842,761,2842,760,2841,24825,24825,ok
+Bai,qh1484,power network problem,1484,2492,1484,2492,1484,2492,1484,2492,7508,7508,ok
+DIMACS10,delaunay_n10,undirected graph,1024,3056,1024,3056,1024,3056,1024,3056,16086,16086,ok
+VDOL,lowThrust_1,optimal control problem,584,2819,584,2819,584,2819,584,2819,75486,75486,ok
+HB,jagmesh1,2D/3D problem,936,2664,936,2664,936,2664,936,2664,12748,12748,ok
+HB,bcspwr09,power network problem,1723,2394,1721,2390,1721,2390,1721,2390,6857,6842,ok
+VDOL,orbitRaising_2,optimal control problem,739,3062,739,3062,739,3062,738,3061,30165,30165,ok
+Gleich,minnesota,undirected graph,2642,3303,2641,3302,2641,3302,2641,3302,5696,5696,ok
+Cunningham,m3plates,acoustics problem,11107,0,11107,0,11107,0,11107,0,0,0,ok
+HB,can_715,structural problem,715,2975,715,2975,715,2975,715,2975,34158,34158,ok
+HB,bcsstk19,structural problem,817,3018,682,1853,682,1853,652,1727,21452,8937,ok
+HB,orsirr_1,computational fluid dynamics problem,1030,2914,1030,2914,1030,2914,1030,2914,14231,14231,ok
+HB,jagmesh2,2D/3D problem,1009,2928,1009,2928,1009,2928,1009,2928,14249,14249,ok
+HB,lshp1009,duplicate thermal problem,1009,2928,1009,2928,1009,2928,1009,2928,14249,14249,ok
+VDOL,spaceShuttleEntry_1,optimal control problem,560,3286,560,3286,560,3286,560,3286,166922,166922,ok
+ML_Graph,umistfacesnorm_10NN,undirected weighted graph,575,3495,556,3303,556,3303,545,3185,40532,37675,ok
+AG-Monien,ukerbe1_dual,2D/3D problem,1866,3538,1866,3538,1866,3538,1866,3538,10034,10034,ok
+HB,can_634,structural problem,634,3297,634,3297,634,3297,630,3189,35670,35670,ok
+HB,bcsstm07,structural problem,420,3416,403,3057,403,3057,328,1929,59870,49654,ok
+HB,dwt_869,structural problem,869,3208,857,3160,857,3160,857,3160,21677,21436,ok
+Bai,rdb1250,computational fluid dynamics problem,1250,3025,1250,3025,1250,3025,1250,3025,11708,11708,ok
+Bai,rdb1250l,computational fluid dynamics problem,1250,3025,1250,3025,1250,3025,1250,3025,11708,11708,ok
+VDOL,reorientation_1,optimal control problem,677,3465,677,3465,677,3465,676,3464,232384,232384,ok
+HB,jagmesh3,2D/3D problem,1089,3136,1089,3136,1089,3136,1089,3136,15167,15167,ok
+Bates,Chem97ZtZ,statistical/mathematical problem,2541,2410,2541,2410,2541,2410,2540,2409,42002,42002,ok
+Sandia,fpga_trans_01,circuit simulation problem sequence,1220,3114,1220,3114,1220,3114,1220,3114,33800,33800,ok
+Sandia,fpga_trans_02,subsequent circuit simulation problem,1220,3114,1220,3114,1220,3114,1220,3114,33800,33800,ok
+HB,dwt_918,structural problem,918,3233,918,3233,918,3233,918,3233,21072,21072,ok
+ML_Graph,Spectro_10NN,undirected weighted graph,531,3711,531,3711,531,3711,525,3640,51123,51123,ok
+HB,dwt_878,structural problem,878,3285,878,3285,878,3285,878,3285,21909,21909,ok
+HB,jagmesh7,2D/3D problem,1138,3156,1138,3156,1138,3156,1138,3156,14754,14754,ok
+HB,jagmesh8,2D/3D problem,1141,3162,1141,3162,1141,3162,1141,3162,14771,14771,ok
+HB,gr_30_30,2D/3D problem,900,3422,900,3422,900,3422,900,3422,23084,23084,ok
+HB,jagmesh5,2D/3D problem,1180,3285,1180,3285,1180,3285,1180,3285,15426,15426,ok
+VDOL,orbitRaising_4,optimal control problem,915,3646,915,3646,915,3646,914,3645,33857,33857,ok
+HB,bcsstk06,structural problem,420,3720,398,3480,398,3480,347,2576,70956,65061,ok
+HB,bcsstk07,duplicate structural problem,420,3720,398,3480,398,3480,347,2576,70956,65061,ok
+Bai,bwm2000,chemical process simulation problem,2000,2998,2000,2998,2000,2998,2000,2998,5992,5992,ok
+Gset,G32,undirected weighted random graph,2000,4000,2000,4000,2000,4000,2000,4000,12000,12000,ok
+Gset,G33,undirected weighted random graph,2000,4000,2000,4000,2000,4000,2000,4000,12000,12000,ok
+Gset,G34,undirected weighted random graph,2000,4000,2000,4000,2000,4000,2000,4000,12000,12000,ok
+AG-Monien,diag,2D/3D problem,2559,4092,2559,4092,2559,4092,2559,4092,9202,9202,ok
+JGD_Trefethen,Trefethen_500,combinatorial problem,500,3989,500,3989,500,3989,500,3989,60142,60142,ok
+VDOL,goddardRocketProblem_1,optimal control problem,831,4041,831,4041,831,4041,831,4041,176927,176927,ok
+HB,dwt_1007,structural problem,1007,3784,1007,3784,1007,3784,1007,3784,25343,25343,ok
+HB,dwt_1005,structural problem,1005,3808,1005,3808,1005,3808,1005,3808,31631,31631,ok
+HB,lshp1270,thermal problem,1270,3699,1270,3699,1270,3699,1270,3699,18056,18056,ok
+Rajat,rajat04,circuit simulation problem,1041,3905,1035,3887,1035,3887,1035,3887,386357,385838,ok
+JGD_SPG,EX1,combinatorial problem,560,4368,560,4368,560,4368,560,4368,64464,64464,ok
+JGD_SPG,EX2,combinatorial problem,560,4368,560,4368,560,4368,560,4368,64464,64464,ok
+Oberwolfach,rail_1357,model reduction problem,1357,3814,1357,3814,1357,3814,1357,3814,20031,20031,ok
+HB,jagmesh6,2D/3D problem,1377,3808,1377,3808,1377,3808,1377,3808,17769,17769,ok
+GHS_indef,laser,materials problem,3002,4000,3002,4000,3002,4000,3002,4000,8996,8996,ok
+Meszaros,iprob,linear programming problem,3001,3000,3001,3000,3001,3000,3001,3000,4498500,4498500,ok
+VDOL,goddardRocketProblem_2,optimal control problem,867,4312,867,4312,867,4312,867,4312,191885,191885,ok
+HB,jagmesh9,2D/3D problem,1349,3876,1349,3876,1349,3876,1349,3876,18701,18701,ok
+Gset,G15,duplicate undirected random graph,800,4661,800,4661,800,4661,800,4661,108351,108351,ok
+Gset,G19,undirected weighted random graph,800,4661,800,4661,800,4661,800,4661,108351,108351,ok
+Gset,G17,duplicate undirected random graph,800,4667,800,4667,800,4667,800,4667,105319,105319,ok
+Gset,G21,undirected weighted random graph,800,4667,800,4667,800,4667,800,4667,105319,105319,ok
+Gset,G16,duplicate undirected random graph,800,4672,800,4672,800,4672,800,4672,103461,103461,ok
+Gset,G20,undirected weighted random graph,800,4672,800,4672,800,4672,800,4672,103461,103461,ok
+Gset,G14,duplicate undirected random graph,800,4694,800,4694,800,4694,800,4694,103616,103616,ok
+Gset,G18,undirected weighted random graph,800,4694,800,4694,800,4694,800,4694,103616,103616,ok
+HB,jagmesh4,2D/3D problem,1440,4032,1440,4032,1440,4032,1440,4032,19018,19018,ok
+HB,plsk1919,2D/3D problem,1919,4831,1919,4831,1919,4831,1919,4831,20786,20786,ok
+ML_Graph,micromass_10NN,undirected weighted graph,571,4834,569,4810,569,4810,563,4747,129398,128170,ok
+Rommes,M80PI_n1,eigenvalue/model reduction problem,4028,4033,4028,4033,4028,4033,4028,4033,4103,4103,ok
+Rommes,S80PI_n1,eigenvalue/model reduction problem,4028,4033,4028,4033,4028,4033,4028,4033,4103,4103,ok
+HB,can_838,structural problem,838,4586,838,4586,838,4586,838,4586,61836,61836,ok
+Rommes,M80PI_n,eigenvalue/model reduction problem,4182,4198,4182,4198,4182,4198,4182,4198,4369,4369,ok
+Rommes,S80PI_n,eigenvalue/model reduction problem,4182,4198,4182,4198,4182,4198,4182,4198,4369,4369,ok
+HB,dwt_1242,structural problem,1242,4592,1238,4577,1238,4577,1238,4577,31726,31647,ok
+Boeing,bcsstm38,structural problem,8032,2643,7770,1537,7771,1538,7451,1139,11560,2190,ok
+Bai,dwg961b,electromagnetics problem,961,4815,960,4810,960,4810,955,4781,51804,51759,ok
+HB,lshp1561,thermal problem,1561,4560,1561,4560,1561,4560,1561,4560,22313,22313,ok
+Oberwolfach,filter2D,model reduction problem,1668,4541,1668,4541,1668,4541,1668,4541,21426,21426,ok
+ML_Graph,Vehicle_10NN,undirected weighted graph,846,5447,846,5447,846,5447,842,5408,68218,68218,ok
+Arenas,email,undirected graph,1133,5451,1132,5449,1132,5449,1131,5437,96415,96405,ok
+vanHeukelum,cage8,directed weighted graph,1015,4994,1015,4994,1015,4994,1015,4994,49232,49232,ok
+FIDAP,ex32,computational fluid dynamics problem,1159,5092,1159,5092,1159,5092,1159,5092,43235,43235,ok
+Rajat,rajat02,circuit simulation problem,1960,4621,1891,4425,1891,4425,1883,4404,302496,281797,ok
+VDOL,freeFlyingRobot_2,optimal control problem,1338,5400,1338,5400,1338,5400,1337,5399,84407,84407,ok
+Gset,G51,undirected random graph,1000,5909,1000,5909,1000,5909,1000,5909,147511,147511,ok
+Gset,G53,undirected random graph,1000,5914,1000,5914,1000,5914,1000,5914,141167,141167,ok
+Gset,G52,undirected random graph,1000,5916,1000,5916,1000,5916,1000,5916,140963,140963,ok
+Gset,G54,undirected random graph,1000,5916,1000,5916,1000,5916,1000,5916,140801,140801,ok
+Gset,G48,undirected random graph,3000,6000,3000,6000,3000,6000,3000,6000,18000,18000,ok
+Gset,G49,undirected random graph,3000,6000,3000,6000,3000,6000,3000,6000,18000,18000,ok
+Gset,G50,undirected random graph,3000,6000,3000,6000,3000,6000,3000,6000,18000,18000,ok
+Bai,rdb2048,computational fluid dynamics problem,2048,4992,2048,4992,2048,4992,2048,4992,19464,19464,ok
+Bai,rdb2048_noL,computational fluid dynamics problem,2048,4992,2048,4992,2048,4992,2048,4992,19464,19464,ok
+Pajek,Journals,undirected weighted graph,124,5972,123,5849,123,5849,113,4677,601310,582109,ok
+HB,can_1054,structural problem,1054,5571,1054,5571,1054,5571,1033,5444,69772,69772,ok
+AG-Monien,grid2_dual,2D/3D problem,3136,6112,3136,6112,3136,6112,3136,6112,17860,17860,ok
+DIMACS10,delaunay_n11,undirected graph,2048,6127,2048,6127,2048,6127,2048,6127,32521,32521,ok
+HB,can_1072,structural problem,1072,5686,1072,5686,1072,5686,1051,5559,71727,71727,ok
+JGD_Trefethen,Trefethen_700,combinatorial problem,700,5977,700,5977,700,5977,700,5977,96612,96612,ok
+Rajat,rajat12,circuit simulation problem,1879,5525,1855,5453,1855,5453,1855,5453,1172094,1145895,ok
+AG-Monien,grid2,2D/3D problem,3296,6432,3296,6432,3296,6432,3296,6432,18822,18822,ok
+HB,lshp1882,thermal problem,1882,5511,1882,5511,1882,5511,1882,5511,27020,27020,ok
+VDOL,freeFlyingRobot_3,optimal control problem,1718,5947,1718,5947,1718,5947,1717,5946,104201,104201,ok
+HB,bcsstk08,structural problem,1074,5943,1074,5943,1074,5943,1059,5876,298335,298335,ok
+Hamm,add20,circuit simulation problem,2395,5378,2395,5378,2395,5378,2395,5378,74642,74642,ok
+Pajek,USpowerGrid,undirected graph,4941,6594,4935,6580,4935,6580,4907,6516,18933,18887,ok
+Newman,power,undirected graph,4941,6594,4935,6580,4935,6580,4907,6516,18933,18887,ok
+ML_Graph,mice_10NN,undirected weighted graph,1077,6742,1016,6121,1016,6121,1006,6038,81053,71474,ok
+VDOL,spaceStation_4,optimal control problem,950,6547,950,6547,950,6547,948,6545,109983,109983,ok
+DIMACS10,uk,undirected graph,4824,6837,4824,6837,4824,6837,4824,6837,12941,12941,ok
+Pajek,yeast,undirected graph,2361,6646,2345,6628,2345,6628,2342,6620,103504,103481,ok
+HB,orsreg_1,computational fluid dynamics problem,2205,5964,2205,5964,2205,5964,2205,5964,26753,26753,ok
+Pajek,Erdos972,undirected graph,5488,7085,5488,7085,5488,7085,5485,7081,108310,108310,ok
+Mycielski,mycielskian9,undirected graph,383,7271,383,7271,383,7271,383,7271,439010,439010,ok
+Sandia,adder_trans_01,circuit simulation problem sequence,1814,6387,1814,6387,1814,6387,1779,6192,1067065,1067065,ok
+Sandia,adder_trans_02,subsequent circuit simulation problem,1814,6387,1814,6387,1814,6387,1779,6192,1067065,1067065,ok
+Bai,pde2961,2D/3D problem,2961,5812,2961,5812,2961,5812,2961,5812,17110,17110,ok
+Pajek,Erdos982,undirected graph,5822,7375,5822,7375,5822,7375,5819,7371,114291,114291,ok
+VDOL,hangGlider_2,optimal control problem,1647,6920,1647,6920,1647,6920,1647,6920,1112629,1112629,ok
+HB,blckhole,structural problem,2132,6370,2132,6370,2132,6370,2132,6370,32663,32663,ok
+Pajek,Erdos992,undirected graph,6100,7515,6100,7515,6100,7515,6097,7509,115164,115164,ok
+Schenk_IBMNA,c-18,optimization problem,2169,6488,2169,6488,2169,6488,2169,6488,111568,111568,ok
+VDOL,spaceStation_5,optimal control problem,1019,7324,1019,7324,1019,7324,1017,7322,128850,128850,ok
+HB,lshp2233,thermal problem,2233,6552,2233,6552,2233,6552,2233,6552,32177,32177,ok
+HB,bcsstm25,structural problem,15439,0,15439,0,15439,0,15439,0,0,0,ok
+Boeing,bcsstm37,structural problem,25503,760,25493,741,25493,741,25481,729,1695,1668,ok
+VDOL,dynamicSoaringProblem_2,optimal control problem,1591,7347,1591,7347,1591,7347,1591,7347,326058,326058,ok
+AG-Monien,ukerbe1,2D/3D problem,5981,7852,5981,7852,5981,7852,5981,7852,15590,15590,ok
+HB,nos3,structural problem,960,7442,610,3053,610,3053,610,3053,110829,30274,ok
+ML_Graph,collins_15NN,undirected weighted graph,1000,8246,947,7490,947,7490,934,7320,128892,112445,ok
+HB,dwt_992,structural problem,992,7876,992,7876,992,7876,496,1845,120060,120060,ok
+Pajek,Erdos02,undirected graph,6927,8472,6927,8472,6927,8472,6927,8472,257919,257919,ok
+VDOL,spaceStation_10,optimal control problem,1272,8382,1272,8382,1272,8382,1270,8380,142737,142737,ok
+VDOL,spaceStation_6,optimal control problem,1111,8486,1111,8486,1111,8486,1109,8484,160095,160095,ok
+PARSEC,Si2,theoretical/quantum chemistry problem,769,8516,769,8516,769,8516,769,8516,211496,211496,ok
+VDOL,reorientation_2,optimal control problem,1544,8502,1544,8502,1544,8502,1543,8501,1138225,1138225,ok
+HB,lshp2614,thermal problem,2614,7683,2614,7683,2614,7683,2614,7683,37784,37784,ok
+VDOL,freeFlyingRobot_4,optimal control problem,2358,8403,2358,8403,2358,8403,2357,8402,175372,175372,ok
+Oberwolfach,spiral,model reduction problem,1434,8397,1434,8397,1434,8397,1434,8397,392593,392593,ok
+VDOL,spaceStation_7,optimal control problem,1134,8808,1134,8808,1134,8808,1132,8806,169500,169500,ok
+ML_Graph,cnae9_10NN,undirected weighted graph,1080,9139,1080,9139,1080,9139,1072,8997,276767,276767,ok
+Bai,mhd3200b,electromagnetics problem,3200,7558,2596,5155,2596,5155,2197,2971,34325,22933,ok
+HB,bcsstk09,structural problem,1083,8677,1083,8677,1083,8677,1083,8677,139414,139414,ok
+HB,eris1176,power network problem,1176,8688,1028,4601,1028,4601,911,1737,449125,158133,ok
+Bai,rdb3200l,computational fluid dynamics problem,3200,7840,3200,7840,3200,7840,3200,7840,30728,30728,ok
+VDOL,spaceStation_8,optimal control problem,1157,9148,1157,9148,1157,9148,1155,9146,179922,179922,ok
+VDOL,spaceStation_11,optimal control problem,1364,9094,1364,9094,1364,9094,1362,9092,156429,156429,ok
+FIDAP,ex21,computational fluid dynamics problem,656,9244,427,3052,427,3052,421,2982,319317,56545,ok
+Wang,wang1,semiconductor device problem sequence,2903,8095,2903,8095,2903,8095,2903,8095,37584,37584,ok
+Wang,wang2,subsequent semiconductor device problem,2903,8095,2903,8095,2903,8095,2903,8095,37584,37584,ok
+ML_Graph,Binaryalphadigs_10NN,undirected weighted graph,1404,9696,1404,9696,1404,9696,1391,9527,134294,134294,ok
+HB,bcsstm12,structural problem,1473,9093,991,3460,992,3471,991,3460,122804,22826,ok
+VDOL,spaceStation_9,optimal control problem,1180,9506,1180,9506,1180,9506,1178,9504,191415,191415,ok
+VDOL,spaceStation_12,optimal control problem,1410,9468,1410,9468,1410,9468,1408,9466,163941,163941,ok
+Hamm,add32,circuit simulation problem,4960,7444,4960,7444,4960,7444,4960,7444,24146,24146,ok
+Gset,G43,undirected random graph,1000,9990,1000,9990,1000,9990,1000,9990,199396,199396,ok
+Gset,G44,undirected random graph,1000,9990,1000,9990,1000,9990,1000,9990,199623,199623,ok
+Gset,G45,undirected random graph,1000,9990,1000,9990,1000,9990,1000,9990,199025,199025,ok
+Gset,G46,undirected random graph,1000,9990,1000,9990,1000,9990,1000,9990,198651,198651,ok
+Gset,G47,undirected random graph,1000,9990,1000,9990,1000,9990,1000,9990,199222,199222,ok
+Gset,G57,undirected weighted random graph,5000,10000,5000,10000,5000,10000,5000,10000,30000,30000,ok
+HB,sherman3,computational fluid dynamics problem,5005,7514,5005,7514,5005,7514,5005,7514,32798,32798,ok
+Oberwolfach,t3dl_e,duplicate model reduction problem,20360,0,20360,0,20360,0,20360,0,0,0,ok
+Schenk_IBMNA,c-20,optimization problem,2921,8762,2921,8762,2921,8762,2921,8762,196140,196140,ok
+VDOL,kineticBatchReactor_1,optimal control problem,2052,9764,2052,9764,2052,9764,2050,9762,520846,520846,ok
+Boeing,bcsstm35,structural problem,30237,2408,29332,104,29332,104,29228,0,8079,0,ok
+HB,lshp3025,thermal problem,3025,8904,3025,8904,3025,8904,3025,8904,43841,43841,ok
+Wang,swang1,semiconductor device problem sequence,3169,8836,3169,8836,3169,8836,3169,8836,41743,41743,ok
+Wang,swang2,subsequent semiconductor device problem,3169,8836,3169,8836,3169,8836,3169,8836,41743,41743,ok
+HB,bcsstm13,computational fluid dynamics problem,2003,9970,1983,9392,1983,9392,1962,9371,344730,315174,ok
+ML_Graph,plantstexture_10NN,undirected weighted graph,1599,10602,1597,10581,1597,10581,1574,10354,139257,138910,ok
+Boeing,bcsstk34,structural problem,588,10415,393,4326,393,4326,393,4326,384009,99325,ok
+Schenk_IBMNA,c-19,optimization problem,2327,9745,2327,9745,2327,9745,2327,9745,239162,239162,ok
+HB,bcspwr10,power network problem,5300,8271,5291,8243,5291,8243,5291,8243,23056,22902,ok
+ML_Graph,Plants_10NN,undirected weighted graph,1600,10965,1598,10941,1598,10941,1580,10745,150037,149620,ok
+HB,bcsstk10,structural problem,1086,10492,472,1762,473,1771,467,1705,209378,12340,ok
+HB,bcsstm10,structural problem,1086,10503,448,1559,449,1568,447,1548,209794,9871,ok
+HB,lock_700,structural problem,700,10742,186,641,186,641,185,633,372534,4627,ok
+FIDAP,ex33,computational fluid dynamics problem,1733,10228,1504,7235,1504,7235,1504,7235,125977,69183,ok
+ML_Graph,semeion_10NN,undirected weighted graph,1593,11113,1593,11113,1593,11113,1592,11102,157134,157134,ok
+HB,saylr4,computational fluid dynamics problem,3564,9376,3564,9376,3564,9376,3564,9376,40948,40948,ok
+FIDAP,ex22,computational fluid dynamics problem,839,10938,572,3989,572,3989,554,3806,351438,72837,ok
+HB,sstmodel,structural problem,3345,9702,3344,9699,3344,9699,3341,9689,72856,72841,ok
+Bai,mhd1280b,electromagnetics problem,1280,10749,910,4803,910,4803,402,530,232636,66389,ok
+ML_Graph,dataset18mfeatmorphological_10NN,undirected weighted graph,2000,11416,1998,11395,1998,11395,1453,6150,121279,120961,ok
+Gset,G36,duplicate undirected random graph,2000,11766,2000,11766,2000,11766,2000,11766,312007,312007,ok
+Gset,G40,undirected weighted random graph,2000,11766,2000,11766,2000,11766,2000,11766,312007,312007,ok
+Gset,G35,duplicate undirected random graph,2000,11778,2000,11778,2000,11778,2000,11778,316237,316237,ok
+Gset,G39,undirected weighted random graph,2000,11778,2000,11778,2000,11778,2000,11778,316237,316237,ok
+Gset,G38,duplicate undirected random graph,2000,11779,2000,11779,2000,11779,2000,11779,319981,319981,ok
+Gset,G42,undirected weighted random graph,2000,11779,2000,11779,2000,11779,2000,11779,319981,319981,ok
+Gset,G37,duplicate undirected random graph,2000,11785,2000,11785,2000,11785,2000,11785,322751,322751,ok
+Gset,G41,undirected weighted random graph,2000,11785,2000,11785,2000,11785,2000,11785,322751,322751,ok
+AG-Monien,airfoil1_dual,2D/3D problem,8034,11813,8034,11813,8034,11813,8034,11813,23150,23150,ok
+VDOL,spaceStation_13,optimal control problem,1617,11370,1617,11370,1617,11370,1615,11368,206841,206841,ok
+FIDAP,ex29,computational fluid dynamics problem,2870,10442,2870,10442,2870,10442,2870,10442,71504,71504,ok
+Pajek,geom,undirected weighted graph,7343,11898,7342,11897,7342,11897,5709,8310,169559,169559,ok
+HB,lshp3466,thermal problem,3466,10215,3466,10215,3466,10215,3466,10215,50348,50348,ok
+VDOL,spaceShuttleEntry_2,optimal control problem,1428,11629,1428,11629,1428,11629,1428,11629,1052209,1052209,ok
+Boeing,bcsstm34,structural problem,588,11841,297,2730,297,2730,297,2730,499763,51729,ok
+VDOL,spaceStation_14,optimal control problem,1640,11701,1640,11701,1640,11701,1638,11699,217059,217059,ok
+FIDAP,ex25,computational fluid dynamics problem,848,11882,587,4719,587,4719,572,4504,410543,98316,ok
+DIMACS10,delaunay_n12,undirected graph,4096,12264,4096,12264,4096,12264,4096,12264,65007,65007,ok
+AG-Monien,airfoil1,2D/3D problem,4253,12289,4253,12289,4253,12289,4253,12289,59791,59791,ok
+VDOL,freeFlyingRobot_5,optimal control problem,2878,11429,2878,11429,2878,11429,2877,11428,266785,266785,ok
+Gset,G55,duplicate undirected random graph,5000,12498,5000,12498,5000,12498,5000,12498,62746,62746,ok
+Gset,G56,undirected weighted random graph,5000,12498,5000,12498,5000,12498,5000,12498,62746,62746,ok
+HB,dwt_2680,structural problem,2680,11173,2680,11173,2680,11173,2678,11163,86601,86601,ok
+TSOPF,TSOPF_FS_b9_c1,power network problem,2454,12201,2454,12201,2454,12201,2451,12168,2346940,2346940,ok
+Grund,meg4,circuit simulation problem,5860,9726,5852,9718,5852,9718,5576,9442,886024,886024,ok
+ML_Graph,plantsmargin_12NN,undirected weighted graph,1600,12741,1593,12648,1593,12648,1568,12374,206194,204495,ok
+Boeing,msc01050,structural problem,1050,12574,1006,11328,1006,11328,986,11118,460012,389090,ok
+VDOL,lowThrust_2,optimal control problem,2312,12489,2312,12489,2312,12489,2312,12489,927977,927977,ok
+SNAP,as-735,undirected graph sequence,7716,12572,7716,12572,7716,12572,7712,12564,2059364,2059364,ok
+AG-Monien,3elt_dual,2D/3D problem,9000,13278,9000,13278,9000,13278,9000,13278,26112,26112,ok
+HB,bcsstk21,structural problem,3600,11500,3600,11500,3600,11500,3600,11500,64264,64264,ok
+Bai,qc324,electromagnetics problem,324,13203,324,13203,324,13203,324,13203,1062882,1062882,ok
+FIDAP,ex2,computational fluid dynamics problem,441,13199,86,501,86,501,79,440,921298,6588,ok
+VDOL,freeFlyingRobot_6,optimal control problem,3358,12509,3358,12509,3358,12509,3357,12508,328344,328344,ok
+ML_Graph,dataset22mfeatzernike_10NN,undirected weighted graph,2000,13707,2000,13707,2000,13707,1941,13001,188739,188739,ok
+ML_Graph,dataset12mfeatfactors_10NN,undirected weighted graph,2000,13721,2000,13721,2000,13721,1996,13676,188691,188691,ok
+AG-Monien,3elt,2D/3D problem,4720,13722,4720,13722,4720,13722,4720,13722,67125,67125,ok
+Bai,mhd4800b,electromagnetics problem,4800,11360,3896,7757,3896,7757,3295,4469,51633,34541,ok
+ML_Graph,dataset16mfeatkarhunen_10NN,undirected weighted graph,2000,13834,2000,13834,2000,13834,1998,13813,191828,191828,ok
+ML_Graph,dataset20mfeatpixel_10NN,undirected weighted graph,2000,13966,2000,13966,2000,13966,1993,13882,198604,198604,ok
+Gset,G62,undirected weighted random graph,7000,14000,7000,14000,7000,14000,7000,14000,42000,42000,ok
+TAMU_SmartGridCenter,ACTIVSg2000,power network problem,4000,12667,4000,12667,4000,12667,2001,2668,89944,89944,ok
+MathWorks,tomography,computer graphics/vision problem,500,14113,500,14113,500,14113,496,13673,1788712,1788712,ok
+VDOL,spaceShuttleEntry_3,optimal control problem,1834,13855,1834,13855,1834,13855,1834,13855,1640761,1640761,ok
+Schenk_IBMNA,c-22,optimization problem,3792,12539,3792,12539,3792,12539,3791,12538,371633,371633,ok
+SNAP,ca-GrQc,undirected graph,5242,14484,5229,14415,5229,14415,4105,8968,229867,227827,ok
+Bai,rdb5000,computational fluid dynamics problem,5000,12300,5000,12300,5000,12300,5000,12300,48408,48408,ok
+DIMACS10,data,undirected graph,2851,15093,2850,15086,2850,15086,2850,15086,155168,155082,ok
+HB,bcsstk26,structural problem,1922,14207,1824,12896,1824,12896,1290,6912,226978,199727,ok
+Schenk_IBMNA,c-28,optimization problem,4598,12996,4598,12996,4598,12996,4598,12996,247017,247017,ok
+TKK,plbuckle,structural problem,1282,14681,859,6678,860,6694,670,3925,335034,105316,ok
+Schenk_IBMNA,c-27,optimization problem,4563,13182,4563,13182,4563,13182,4563,13182,310806,310806,ok
+VDOL,freeFlyingRobot_7,optimal control problem,3918,14349,3918,14349,3918,14349,3917,14348,421867,421867,ok
+Schenk_IBMNA,c-23,optimization problem,3969,13555,3969,13555,3969,13555,3969,13555,523860,523860,ok
+Newman,hep-th,undirected weighted graph,8361,15751,7397,13275,7397,13275,7084,12600,121083,101972,ok
+Pothen,commanche_dual,structural problem,7920,11880,7920,11880,7920,11880,7920,11880,23760,23760,ok
+FIDAP,ex4,computational fluid dynamics problem,1601,15349,1573,14956,1573,14956,1573,14956,327256,317678,ok
+Gset,G65,undirected weighted random graph,8000,16000,8000,16000,8000,16000,8000,16000,48000,48000,ok
+VDOL,dynamicSoaringProblem_3,optimal control problem,2871,15204,2871,15204,2871,15204,2871,15204,999238,999238,ok
+Schenk_IBMNA,c-21,optimization problem,3509,14318,3509,14318,3509,14318,3503,14312,421016,421016,ok
+VDOL,reorientation_3,optimal control problem,2513,15345,2513,15345,2513,15345,2512,15344,2971603,2971603,ok
+HB,plat1919,2D/3D problem,1919,15240,1919,15240,1919,15240,1919,15240,234747,234747,ok
+Rajat,rajat03,circuit simulation problem,7602,12551,7602,12551,7602,12551,7602,12551,33525,33525,ok
+VDOL,reorientation_4,optimal control problem,2717,16017,2717,16017,2717,16017,2716,16016,3442867,3442867,ok
+HB,bcsstk11,structural problem,1473,16384,781,4559,781,4559,779,4522,381509,57904,ok
+HB,bcsstk12,duplicate structural problem,1473,16384,781,4559,781,4559,779,4522,381509,57904,ok
+Gset,G60,duplicate undirected random graph,7000,17148,7000,17148,7000,17148,6999,17147,83554,83554,ok
+Gset,G61,undirected weighted random graph,7000,17148,7000,17148,7000,17148,6999,17147,83554,83554,ok
+Boeing,msc00726,structural problem,726,16896,726,16896,726,16896,726,16896,894019,894019,ok
+Schenk_IBMNA,c-26,optimization problem,4307,15115,4307,15115,4307,15115,4307,15115,429008,429008,ok
+ML_Graph,YaleB_10NN,undirected weighted graph,2414,17404,2413,17394,2413,17394,2410,17366,262571,262416,ok
+VDOL,freeFlyingRobot_8,optimal control problem,4398,16161,4398,16161,4398,16161,4397,16160,516442,516442,ok
+Oberwolfach,rail_5177,model reduction problem,5177,15004,5177,15004,5177,15004,5177,15004,81731,81731,ok
+VDOL,reorientation_5,optimal control problem,2904,16942,2904,16942,2904,16942,2903,16941,3914661,3914661,ok
+Schenk_IBMNA,c-24,optimization problem,4119,15790,4119,15790,4119,15790,4119,15790,572669,572669,ok
+Gset,G66,undirected weighted random graph,9000,18000,9000,18000,9000,18000,9000,18000,54000,54000,ok
+VDOL,dynamicSoaringProblem_4,optimal control problem,3191,17361,3191,17361,3191,17361,3191,17361,1224381,1224381,ok
+VDOL,dynamicSoaringProblem_6,optimal control problem,3431,17406,3431,17406,3431,17406,3431,17406,1372704,1372704,ok
+VDOL,dynamicSoaringProblem_5,optimal control problem,3271,17475,3271,17475,3271,17475,3271,17475,1275087,1275087,ok
+VDOL,reorientation_7,optimal control problem,3057,17677,3057,17677,3057,17677,3056,17676,4323897,4323897,ok
+VDOL,reorientation_6,optimal control problem,3006,17788,3006,17788,3006,17788,3005,17787,4195119,4195119,ok
+Oberwolfach,t2dal_a,duplicate model reduction problem,4257,16604,4257,16604,4257,16604,4257,16604,114128,114128,ok
+Oberwolfach,t2dal_bci,model reduction problem,4257,16604,4257,16604,4257,16604,4257,16604,114128,114128,ok
+Oberwolfach,t2dal,model reduction problem,4257,16604,4257,16604,4257,16604,4257,16604,114128,114128,ok
+FIDAP,ex27,computational fluid dynamics problem,974,19904,797,12036,797,12036,749,11027,1160575,551191,ok
+VDOL,dynamicSoaringProblem_7,optimal control problem,3511,17853,3511,17853,3511,17853,3511,17853,1433679,1433679,ok
+VDOL,reorientation_8,optimal control problem,3108,18034,3108,18034,3108,18034,3107,18033,4467651,4467651,ok
+VDOL,dynamicSoaringProblem_8,optimal control problem,3543,18072,3543,18072,3543,18072,3543,18072,1459349,1459349,ok
+Gset,G1,undirected random graph,800,19176,800,19176,800,19176,800,19176,916081,916081,ok
+Gset,G10,undirected weighted random graph,800,19176,800,19176,800,19176,800,19176,917799,917799,ok
+Gset,G2,undirected random graph,800,19176,800,19176,800,19176,800,19176,917110,917110,ok
+Gset,G3,undirected random graph,800,19176,800,19176,800,19176,800,19176,917854,917854,ok
+Gset,G4,undirected random graph,800,19176,800,19176,800,19176,800,19176,917929,917929,ok
+Gset,G5,undirected random graph,800,19176,800,19176,800,19176,800,19176,917799,917799,ok
+Gset,G6,undirected weighted random graph,800,19176,800,19176,800,19176,800,19176,916081,916081,ok
+Gset,G7,undirected weighted random graph,800,19176,800,19176,800,19176,800,19176,917110,917110,ok
+Gset,G8,undirected weighted random graph,800,19176,800,19176,800,19176,800,19176,917854,917854,ok
+Gset,G9,undirected weighted random graph,800,19176,800,19176,800,19176,800,19176,917929,917929,ok
+Boeing,nasa1824,duplicate structural problem,1824,18692,1153,7964,1153,7964,983,5936,409630,121238,ok
+Nasa,nasa1824,structural problem,1824,18692,1153,7964,1153,7964,983,5936,409630,121238,ok
+VDOL,spaceShuttleEntry_4,optimal control problem,2450,19135,2450,19135,2450,19135,2450,19135,2855243,2855243,ok
+VDOL,freeFlyingRobot_9,optimal control problem,4778,18550,4778,18550,4778,18550,4777,18549,617826,617826,ok
+Gset,G22,undirected random graph,2000,19990,2000,19990,2000,19990,2000,19990,400256,400256,ok
+Gset,G23,undirected random graph,2000,19990,2000,19990,2000,19990,2000,19990,398610,398610,ok
+Gset,G24,undirected random graph,2000,19990,2000,19990,2000,19990,2000,19990,400211,400211,ok
+Gset,G25,undirected random graph,2000,19990,2000,19990,2000,19990,2000,19990,399903,399903,ok
+Gset,G26,undirected random graph,2000,19990,2000,19990,2000,19990,2000,19990,400421,400421,ok
+Gset,G27,undirected weighted random graph,2000,19990,2000,19990,2000,19990,2000,19990,400256,400256,ok
+Gset,G28,undirected weighted random graph,2000,19990,2000,19990,2000,19990,2000,19990,399099,399099,ok
+Gset,G29,undirected weighted random graph,2000,19990,2000,19990,2000,19990,2000,19990,400211,400211,ok
+Gset,G30,undirected weighted random graph,2000,19990,2000,19990,2000,19990,2000,19990,399903,399903,ok
+Gset,G31,undirected weighted random graph,2000,19990,2000,19990,2000,19990,2000,19990,400421,400421,ok
+Gset,G67,undirected weighted random graph,10000,20000,10000,20000,10000,20000,10000,20000,60000,60000,ok
+VDOL,freeFlyingRobot_11,optimal control problem,5438,18397,5438,18397,5438,18397,5437,18396,723553,723553,ok
+VDOL,freeFlyingRobot_10,optimal control problem,5218,18476,5218,18476,5218,18476,5217,18475,687230,687230,ok
+Pothen,barth4,structural problem,6019,17473,6019,17473,6019,17473,6019,17473,85430,85430,ok
+vanHeukelum,cage9,directed weighted graph,3534,19030,3534,19030,3534,19030,3534,19030,210790,210790,ok
+JGD_Trefethen,Trefethen_2000,combinatorial problem,2000,19953,2000,19953,2000,19953,2000,19953,380146,380146,ok
+VDOL,freeFlyingRobot_12,optimal control problem,5578,19298,5578,19298,5578,19298,5577,19297,766560,766560,ok
+MathWorks,Kaufhold,counter-example problem,8765,16853,8759,16840,8759,16840,8668,16660,70749,70708,ok
+Alemdar,Alemdar,2D/3D problem,6245,18168,6245,18168,6245,18168,6245,18168,104946,104946,ok
+FIDAP,ex23,computational fluid dynamics problem,1409,21147,1112,12773,1113,12790,1084,12096,767599,380964,ok
+VDOL,freeFlyingRobot_14,optimal control problem,5958,19863,5958,19863,5958,19863,5957,19862,850855,850855,ok
+VDOL,freeFlyingRobot_15,optimal control problem,6038,19879,6038,19879,6038,19879,6037,19878,867215,867215,ok
+Schenk_IBMNA,c-29,optimization problem,5033,19349,5033,19349,5033,19349,5033,19349,772011,772011,ok
+VDOL,freeFlyingRobot_13,optimal control problem,5718,20283,5718,20283,5718,20283,5717,20282,812851,812851,ok
+VDOL,freeFlyingRobot_16,optimal control problem,6078,20181,6078,20181,6078,20181,6077,20180,881655,881655,ok
+Mycielski,mycielskian10,undirected graph,767,22196,767,22196,767,22196,767,22196,2297287,2297287,ok
+VDOL,kineticBatchReactor_2,optimal control problem,4361,21281,4361,21281,4361,21281,4359,21279,2560314,2560314,ok
+Boeing,msc01440,structural problem,1440,21779,1178,13767,1178,13767,1178,13767,679265,337544,ok
+GHS_indef,qpband,optimization problem,20000,15000,20000,15000,20000,15000,20000,15000,15000,15000,ok
+HB,bcsstk23,structural problem,3134,21022,3128,20903,3128,20903,2930,17628,298111,294601,ok
+Marini,eurqsa,economic problem,7245,20509,7245,20509,7245,20509,7245,20509,160684,160684,ok
+Pothen,barth,structural problem,6691,19748,6691,19748,6691,19748,6691,19748,102580,102580,ok
+FIDAP,ex7,computational fluid dynamics problem,1633,26455,1610,26075,1610,26075,1587,25695,1022454,1007808,ok
+Boeing,bcsstm39,structural problem,46772,0,46772,0,46772,0,46772,0,0,0,ok
+SNAP,Oregon-1,undirected graph sequence,11492,23409,11491,23407,11491,23407,11486,23396,6193927,6193887,ok
+Rajat,rajat06,circuit simulation problem,10922,18061,10922,18061,10922,18061,10922,18061,48330,48330,ok
+FIDAP,ex24,computational fluid dynamics problem,2283,23227,2177,21325,2177,21325,2151,20965,530396,470509,ok
+Rajat,rajat13,circuit simulation problem,7598,20665,7598,20665,7598,20665,7598,20665,18255687,18255687,ok
+FIDAP,ex6,computational fluid dynamics problem,1651,23941,1150,9385,1151,9405,1121,8968,850194,196208,ok
+DIMACS10,delaunay_n13,undirected graph,8192,24547,8192,24547,8192,24547,8192,24547,129946,129946,ok
+GHS_indef,tuma2,2D/3D problem,12992,20925,12992,20925,12992,20925,12992,20925,54175,54175,ok
+Schenk_IBMNA,c-25,optimization problem,3797,22919,3797,22919,3797,22919,3797,22919,1015028,1015028,ok
+GHS_indef,bloweybq,materials problem,10001,19999,10001,19999,10001,19999,10001,19999,59988,59988,ok
+JGD_Homology,n3c6-b7,combinatorial problem,6435,25740,6435,25740,6435,25740,6435,25740,180180,180180,ok
+HB,lock1074,structural problem,1074,25275,206,612,207,621,206,612,1299684,4230,ok
+SNAP,ca-HepTh,undirected graph,9877,25973,9866,25940,9866,25940,8606,21949,299356,298889,ok
+FIDAP,ex3,computational fluid dynamics problem,1821,25432,904,6419,904,6419,898,6366,804491,102542,ok
+FIDAP,ex36,computational fluid dynamics problem,3079,25382,3030,24922,3030,24922,2949,24100,476093,468085,ok
+VDOL,kineticBatchReactor_3,optimal control problem,5082,25282,5082,25282,5082,25282,5080,25280,3689035,3689035,ok
+GHS_indef,ncvxqp9,optimization problem,16554,22493,16554,22493,16554,22493,16554,22493,57695,57695,ok
+Schenk_IBMNA,c-32,optimization problem,5975,24248,5975,24248,5975,24248,5975,24248,12532344,12532344,ok
+FIDAP,ex10,computational fluid dynamics problem,2410,26215,1590,10336,1590,10336,1518,9702,703005,149853,ok
+Schenk_IBMNA,c-33,optimization problem,6317,24903,6317,24903,6317,24903,6317,24903,3969175,3969175,ok
+HB,bcsstk27,structural problem,1224,27451,222,761,223,770,222,761,1262548,4712,ok
+HB,bcsstm27,structural problem,1224,27451,222,761,223,770,222,761,1262548,4712,ok
+Moqri,MISKnowledgeMap,undirected weighted graph,2427,28511,2427,28511,2427,28511,2400,28107,854568,854568,ok
+AG-Monien,whitaker3_dual,2D/3D problem,19190,28581,19190,28581,19190,28581,19190,28581,56754,56754,ok
+FIDAP,ex10hs,computational fluid dynamics problem,2548,27380,1731,11518,1732,11543,1697,11220,723745,170551,ok
+Gset,G58,duplicate undirected random graph,5000,29570,5000,29570,5000,29570,5000,29570,941490,941490,ok
+Gset,G59,undirected weighted random graph,5000,29570,5000,29570,5000,29570,5000,29570,941490,941490,ok
+AG-Monien,crack_dual,2D/3D problem,20141,30043,20141,30043,20141,30043,20141,30043,59749,59749,ok
+AG-Monien,crack,2D/3D problem,10240,30380,10240,30380,10240,30380,10240,30380,168094,168094,ok
+GHS_indef,sit100,2D/3D problem,10262,26952,10262,26952,10262,26952,10262,26952,124622,124622,ok
+ML_Graph,yeast_30NN,undirected weighted graph,1484,31175,1465,30533,1465,30533,1463,30453,1336202,1299286,ok
+Schenk_IBMNA,c-35,optimization problem,6537,28177,6537,28177,6537,28177,6537,28177,973782,973782,ok
+Negre,dendrimer,computational chemistry problem,730,31147,730,31147,730,31147,730,31147,3211061,3211061,ok
+HB,bcsstk14,structural problem,1806,30824,1685,26876,1685,26876,1411,18093,1103710,906316,ok
+Rajat,rajat07,circuit simulation problem,14842,24571,14842,24571,14842,24571,14842,24571,65835,65835,ok
+Schenk_IBMNA,c-34,optimization problem,6611,28861,6611,28861,6611,28861,6611,28861,1183017,1183017,ok
+SNAP,Oregon-2,undirected graph sequence,11806,32730,11805,32728,11805,32728,11796,32706,7258311,7258270,ok
+Schenk_IBMNA,c-30,optimization problem,5321,30186,5321,30186,5321,30186,5321,30186,15129906,15129906,ok
+FIDAP,ex14,computational fluid dynamics problem,3251,31762,3214,31172,3214,31172,3163,30558,687505,672639,ok
+Schenk_IBMNA,c-36,optimization problem,7479,29231,7479,29231,7479,29231,7479,29231,3225787,3225787,ok
+Brunetiere,thermal,thermal problem,3456,31536,3456,31536,3456,31536,3456,31536,586656,586656,ok
+Oberwolfach,flowmeter0,model reduction problem,9669,28861,9669,28861,9669,28861,9669,28861,144177,144177,ok
+Oberwolfach,flowmeter5,model reduction problem,9669,28861,9669,28861,9669,28861,9669,28861,144177,144177,ok
+FIDAP,ex37,computational fluid dynamics problem,3565,32013,3551,31462,3551,31462,3478,30094,1279176,1250413,ok
+FIDAP,ex20,computational fluid dynamics problem,2203,33889,1967,27096,1967,27096,1904,25462,1270303,945863,ok
+GHS_indef,dtoc,optimization problem,24993,34986,24993,34986,24993,34986,24993,34986,74963,74963,ok
+GHS_indef,aug3d,2D/3D problem,24300,34992,24300,34992,24300,34992,24300,34992,104004,104004,ok
+Gaertner,nopoly,undirected weighted graph,10774,30034,10774,30034,10774,30034,10774,30034,143924,143924,ok
+AG-Monien,L-9,2D/3D problem,17983,35596,17983,35596,17983,35596,17983,35596,105683,105683,ok
+FIDAP,ex18,computational fluid dynamics problem,5773,33016,4860,20811,4860,20811,4856,20803,411419,176596,ok
+JGD_SPG,EX3,combinatorial problem,2600,35880,2600,35880,2600,35880,2600,35880,957840,957840,ok
+JGD_SPG,EX4,combinatorial problem,2600,35880,2600,35880,2600,35880,2600,35880,957840,957840,ok
+Nasa,nasa2146,structural problem,2146,35052,551,2062,553,2080,551,2062,1136472,13744,ok
+Cannizzo,sts4098,structural problem,4098,34129,4022,32801,4022,32801,4011,32377,1307861,1231257,ok
+GHS_indef,ncvxqp1,optimization problem,12111,33426,12111,33426,12111,33426,12111,33426,214167,214167,ok
+FIDAP,ex26,computational fluid dynamics problem,2163,45935,1735,27630,1735,27630,1686,26372,2456317,1181606,ok
+Schenk_IBMNA,c-37,optimization problem,8204,33236,8204,33236,8204,33236,8204,33236,1138498,1138498,ok
+VDOL,kineticBatchReactor_4,optimal control problem,7105,35579,7105,35579,7105,35579,7103,35577,8681892,8681892,ok
+HB,cegb3306,structural problem,3306,35847,621,772,623,780,621,772,950652,2322,ok
+GHS_indef,aug2d,2D/3D problem,29008,38416,29008,38416,29008,38416,29008,38416,76636,76636,ok
+FIDAP,ex28,computational fluid dynamics problem,2603,37589,1738,13279,1739,13297,1719,13016,1333487,262607,ok
+Schenk_IBMNA,c-38,optimization problem,8127,34781,8127,34781,8127,34781,8127,34781,1369112,1369112,ok
+Schenk_IBMNA,c-31,optimization problem,5339,36616,5339,36616,5339,36616,5339,36616,2856528,2856528,ok
+FIDAP,ex12,computational fluid dynamics problem,3973,38119,3973,38119,3973,38119,3973,38119,815232,815232,ok
+Gaertner,pesa,directed weighted graph,11738,33914,11738,33914,11738,33914,11738,33914,166658,166658,ok
+ML_Graph,optdigits_10NN,undirected weighted graph,5620,39825,5620,39825,5620,39825,5616,39784,579012,579012,ok
+HB,cegb3024,structural problem,3024,38426,1466,8605,1466,8605,1446,8437,1071008,109961,ok
+Oberwolfach,LFAT5000,model reduction problem,19994,29986,19994,29986,19994,29986,19994,29986,69958,69958,ok
+GHS_indef,aug2dc,2D/3D problem,30200,40000,30200,40000,30200,40000,30200,40000,79800,79800,ok
+HB,lock2232,structural problem,2232,39072,392,932,394,948,392,932,1468848,4368,ok
+VDOL,lowThrust_3,optimal control problem,7064,38361,7064,38361,7064,38361,7064,38361,7915397,7915397,ok
+VDOL,kineticBatchReactor_5,optimal control problem,7641,38388,7641,38388,7641,38388,7639,38386,10196198,10196198,ok
+ML_Graph,usps_norm_5NN,undirected weighted graph,11000,40556,10998,40547,10998,40547,10988,40494,292448,292398,ok
+Schenk_IBMNA,c-40,optimization problem,9941,35780,9941,35780,9941,35780,9941,35780,9912790,9912790,ok
+VDOL,kineticBatchReactor_6,optimal control problem,7773,39220,7773,39220,7773,39220,7771,39218,10525780,10525780,ok
+Gset,G63,duplicate undirected random graph,7000,41459,7000,41459,7000,41459,7000,41459,1374246,1374246,ok
+Gset,G64,undirected weighted random graph,7000,41459,7000,41459,7000,41459,7000,41459,1374246,1374246,ok
+Rajat,rajat08,circuit simulation problem,19362,32081,19362,32081,19362,32081,19362,32081,86040,86040,ok
+HB,bcsstk13,computational fluid dynamics problem,2003,40940,1656,24393,1656,24393,1592,22649,2153449,841373,ok
+AG-Monien,biplane-9,2D/3D problem,21701,42038,21701,42038,21701,42038,21701,42038,122130,122130,ok
+VDOL,kineticBatchReactor_7,optimal control problem,7968,40173,7968,40173,7968,40173,7966,40171,11034041,11034041,ok
+Garon,garon1,computational fluid dynamics problem,3175,41075,3175,41075,3175,41075,2742,32804,1175019,1175019,ok
+Schenk_IBMNA,c-44,optimization problem,10728,37136,10728,37136,10728,37136,10728,37136,1101405,1101405,ok
+VDOL,kineticBatchReactor_8,optimal control problem,8052,40494,8052,40494,8052,40494,8050,40492,11236076,11236076,ok
+Norris,fv1,2D/3D problem,9604,37830,9604,37830,9604,37830,9604,37830,261900,261900,ok
+VDOL,kineticBatchReactor_9,optimal control problem,8115,40972,8115,40972,8115,40972,8113,40970,11412248,11412248,ok
+Norris,fv2,2D/3D problem,9801,38612,9801,38612,9801,38612,9801,38612,267344,267344,ok
+Norris,fv3,2D/3D problem,9801,38612,9801,38612,9801,38612,9801,38612,267344,267344,ok
+TKK,t2d_q4,structural problem sequence,9801,38612,9801,38612,9801,38612,9801,38612,267344,267344,ok
+TKK,t2d_q9,structural problem sequence,9801,38612,9801,38612,9801,38612,9801,38612,267344,267344,ok
+DIMACS10,cs4,undirected graph,22499,43858,22499,43858,22499,43858,22499,43858,128155,128155,ok
+GHS_indef,tuma1,2D/3D problem,22967,37200,22967,37200,22967,37200,22967,37200,96441,96441,ok
+FIDAP,ex8,computational fluid dynamics problem,3096,51624,3045,50733,3045,50733,2907,47977,2028639,1993219,ok
+FIDAP,ex31,computational fluid dynamics problem,3909,55724,3837,54758,3837,54758,3686,52192,2071422,2040705,ok
+Gaertner,big,directed weighted graph,13209,39128,13209,39128,13209,39128,13209,39128,198442,198442,ok
+VDOL,hangGlider_3,optimal control problem,10260,43502,10260,43502,10260,43502,10260,43502,41848315,41848315,ok
+AG-Monien,stufe-10,2D/3D problem,24010,46414,24010,46414,24010,46414,24010,46414,134430,134430,ok
+Andrianov,fxm3_6,optimization problem,5026,44500,4681,35795,4682,35815,4149,26692,1258515,886702,ok
+Newman,cond-mat,undirected weighted graph,16726,47594,13412,35093,13416,35107,12720,32334,567647,416769,ok
+GHS_indef,linverse,statistical/mathematical problem,11999,41989,11995,41971,11995,41971,11995,41971,257897,257777,ok
+DIMACS10,cti,undirected graph,16840,48232,16840,48232,16840,48232,16840,48232,230171,230171,ok
+IBM_Austin,coupled,circuit simulation problem,11341,42938,11339,42931,11339,42931,11330,42900,3588897,3588852,ok
+Boeing,msc04515,structural problem,4515,46596,2982,19374,2984,19397,2949,18814,970882,251607,ok
+DIMACS10,delaunay_n14,undirected graph,16384,49122,16384,49122,16384,49122,16384,49122,260320,260320,ok
+AG-Monien,se,undirected graph sequence,32768,49150,32768,49150,32768,49150,32768,49150,98298,98298,ok
+DIMACS10,fe_sphere,undirected graph,16386,49152,16386,49152,16386,49152,16386,49152,245736,245736,ok
+Hamm,memplus,circuit simulation problem,17758,41534,17726,41470,17726,41470,17726,41470,1652422,1652166,ok
+FIDAP,ex9,computational fluid dynamics problem,3363,48054,1689,11676,1692,11715,1653,11350,1548174,177648,ok
+Oberwolfach,LF10000,model reduction problem,19998,39992,19998,39992,19998,39992,19998,39992,119966,119966,ok
+Oberwolfach,piston,model reduction problem,2025,48995,567,2006,568,2012,567,2006,2757122,12752,ok
+GHS_psdef,ford1,structural problem,18728,41424,18299,38463,18299,38463,18210,38070,167294,138471,ok
+Schenk_IBMNA,c-41,optimization problem,9769,45933,9769,45933,9769,45933,9762,45926,1966483,1966483,ok
+Nasa,shuttle_eddy,duplicate structural problem,10429,46585,10429,46585,10429,46585,10363,45787,396607,396607,ok
+Pothen,shuttle_eddy,structural problem,10429,46585,10429,46585,10429,46585,10363,45787,396607,396607,ok
+Boeing,nasa4704,duplicate structural problem,4704,50026,2713,17809,2715,17827,2328,13103,1112037,260668,ok
+Nasa,nasa4704,structural problem,4704,50026,2713,17809,2715,17827,2328,13103,1112037,260668,ok
+Boeing,crystm01,materials problem,4875,50232,4875,50232,4875,50232,4875,50232,1054629,1054629,ok
+Rajat,rajat09,circuit simulation problem,24482,40591,24482,40591,24482,40591,24482,40591,108945,108945,ok
+SNAP,as-caida,directed weighted graph sequence,31379,53381,31378,53379,31378,53379,31372,53367,14906270,14903641,ok
+Pothen,barth5,structural problem,15606,45878,15606,45878,15606,45878,15606,45878,226429,226429,ok
+DIMACS10,vsp_p0291_seymourl_iiasa,random unweighted graph,10498,53868,10498,53868,10498,53868,10498,53868,1876311,1876311,ok
+Grueninger,windtunnel_evap2d,computational fluid dynamics problem,8256,57795,8256,57795,8256,57795,6228,38811,809660,809660,ok
+GHS_indef,bloweybl,materials problem,30003,49999,30003,49999,30003,49999,30003,49999,50124985,50124985,ok
+Schenk_IBMNA,c-42,optimization problem,10471,49907,10471,49907,10471,49907,10471,49907,9372629,9372629,ok
+DIMACS10,vsp_data_and_seymourl,random unweighted graph,9167,55866,9167,55866,9167,55866,9167,55866,1801139,1801139,ok
+Bodendiek,CurlCurl_0,model reduction problem,11083,51130,11083,51130,11083,51130,11083,51130,429879,429879,ok
+GHS_indef,cvxqp3,optimization problem,17500,52481,17500,52481,17500,52481,17500,52481,377307,377307,ok
+DIMACS10,de2010,undirected weighted graph,24115,58028,24098,57982,24098,57982,23816,57262,328056,327690,ok
+Schenk_IBMNA,c-39,optimization problem,9271,53658,9271,53658,9271,53658,9271,53658,4540501,4540501,ok
+HB,bcsstk15,structural problem,3948,56934,3948,56934,3948,56934,3948,56934,1700527,1700527,ok
+Pothen,bodyy4,structural problem,17546,52002,17546,52002,17546,52002,17546,52002,259186,259186,ok
+Schenk_IBMNA,c-43,optimization problem,11125,56267,11125,56267,11125,56267,11117,56259,29831960,29831960,ok
+DIMACS10,hi2010,undirected weighted graph,25016,62063,25000,62018,25000,62018,24788,61439,389727,389329,ok
+DIMACS10,vsp_c-30_data_data,random unweighted graph,11023,62184,11022,62177,11022,62177,11022,62177,15476224,15476138,ok
+ML_Graph,indianpines_10NN,undirected weighted graph,9144,62328,9133,62210,9133,62210,9122,62094,849359,847361,ok
+Okunbor,aft01,acoustics problem,8205,58681,8049,56987,8049,56987,7947,55907,842921,815073,ok
+DIMACS10,ri2010,undirected weighted graph,25181,62875,25167,62838,25167,62838,24990,62366,361685,361364,ok
+Okunbor,aft02,acoustics problem,8184,59789,8011,56743,8011,56743,7930,55877,927105,812857,ok
+GHS_indef,aug3dcqp,2D/3D problem,35543,50286,35543,50286,35543,50286,35543,50286,156636,156636,ok
+Rajat,rajat10,circuit simulation problem,30202,50101,30202,50101,30202,50101,30202,50101,134550,134550,ok
+Schenk_IBMNA,c-46,optimization problem,14913,57742,14913,57742,14913,57742,14913,57742,13556174,13556174,ok
+Schenk_ISEI,igbt3,semiconductor device problem,10938,79253,10938,79253,10938,79253,10938,79253,1146518,1146518,ok
+ML_Graph,JapaneseVowelsSmall_10NN,undirected weighted graph,9961,65572,9933,65286,9933,65286,9927,65227,845836,841263,ok
+Pothen,bodyy6,structural problem,19366,57421,19366,57421,19366,57421,19366,57421,285742,285742,ok
+Mycielski,mycielskian11,undirected graph,1535,67355,1535,67355,1535,67355,1535,67355,11868980,11868980,ok
+TAMU_SmartGridCenter,ACTIVSg10K,power network problem,20000,58867,20000,58867,20000,58867,10001,12218,374712,374712,ok
+Oberwolfach,rail_20209,model reduction problem,20209,59512,20209,59512,20209,59512,20209,59512,330267,330267,ok
+AG-Monien,cca,undirected graph sequence,49152,69632,49152,69632,49152,69632,49152,69632,131072,131072,ok
+GHS_indef,stokes64,computational fluid dynamics problem,12546,65792,12546,65792,12546,65792,12546,65792,649228,649228,ok
+GHS_indef,stokes64s,computational fluid dynamics problem,12546,65792,12546,65792,12546,65792,12546,65792,649228,649228,ok
+IPSO,OPF_3754,power network problem,15435,66796,12683,35213,12683,35213,12682,35206,759407,264988,ok
+Cote,mplate,acoustics problem,5962,68114,5624,63346,5624,63346,5624,63346,1700227,1585233,ok
+AG-Monien,shock-9,2D/3D problem,36476,71290,36476,71290,36476,71290,36476,71290,209122,209122,ok
+Bindel,ted_B,thermal problem,10605,66987,9393,49485,9394,49493,6051,7485,1562175,1095543,ok
+Bindel,ted_B_unscaled,thermal problem,10605,66987,9393,49485,9394,49493,6051,7485,1562175,1095543,ok
+ML_Graph,mnist_test_norm_10NN,undirected weighted graph,10000,72800,10000,72800,10000,72800,10000,72800,1075971,1075971,ok
+AG-Monien,ccc,undirected graph sequence,49152,73728,49152,73728,49152,73728,49152,73728,147456,147456,ok
+QY,case9,power network problem sequence,14454,72171,14454,72171,14454,72171,14451,72138,80673855,80673855,ok
+TSOPF,TSOPF_FS_b9_c6,power network problem,14454,72171,14454,72171,14454,72171,14451,72138,80673855,80673855,ok
+VDOL,hangGlider_4,optimal control problem,15561,70444,15561,70444,15561,70444,15561,70444,96135345,96135345,ok
+GHS_psdef,pds10,optimization problem,16558,66550,16558,66550,16558,66550,16558,66550,904504,904504,ok
+GHS_indef,bloweya,materials problem,30004,70004,30004,70004,30004,70004,30004,70004,50285000,50285000,ok
+vanHeukelum,cage10,directed weighted graph,11397,69624,11397,69624,11397,69624,11397,69624,871473,871473,ok
+DIMACS10,wing_nodal,undirected graph,10937,75488,10937,75488,10937,75488,10937,75488,1011333,1011333,ok
+ML_Graph,har_10NN,undirected weighted graph,10299,75868,10296,75838,10296,75838,10295,75818,1249033,1248478,ok
+VDOL,hangGlider_5,optimal control problem,16011,73176,16011,73176,16011,73176,16011,73176,101772877,101772877,ok
+DIMACS10,vt2010,undirected weighted graph,32580,77799,32555,77733,32555,77733,32151,76671,454339,453718,ok
+ML_Graph,kmnist_norm_10NN,undirected weighted graph,10000,78466,10000,78466,10000,78466,10000,78466,1424363,1424363,ok
+Schenk_IBMNA,c-49,optimization problem,21132,67954,21132,67954,21132,67954,21131,67953,2575935,2575935,ok
+ML_Graph,Fashion_MNIST_norm_10NN,undirected weighted graph,10000,79152,10000,79152,10000,79152,9999,79142,1489390,1489390,ok
+HB,bcsstk24,structural problem,3562,78174,928,6714,930,6744,892,6378,3588122,122992,ok
+HB,lock3491,structural problem,3491,78514,703,2363,705,2383,701,2343,3742617,16713,ok
+VDOL,lowThrust_4,optimal control problem,13562,76707,13562,76707,13562,76707,13562,76707,28599646,28599646,ok
+Schenk_IBMNA,c-48,optimization problem,18354,73863,18354,73863,18354,73863,18354,73863,3131122,3131122,ok
+MathWorks,Muu,structural problem,7102,81516,7102,81516,7102,81516,3010,21040,2143476,2143476,ok
+PARSEC,SiH4,theoretical/quantum chemistry problem,5041,83431,5041,83431,5041,83431,5041,83431,5394858,5394858,ok
+GHS_indef,bratu3d,2D/3D problem,27792,85169,27792,85169,27792,85169,27792,85169,492246,492246,ok
+Boeing,nasa2910,duplicate structural problem,2910,85693,2098,44650,2099,44710,1642,31461,6272519,2366694,ok
+Nasa,nasa2910,structural problem,2910,85693,2098,44650,2099,44710,1642,31461,6272519,2366694,ok
+Schenk_IBMNA,c-45,optimization problem,13206,80623,13206,80623,13206,80623,13206,80623,48726871,48726871,ok
+Oberwolfach,t2dah_a,duplicate model reduction problem,11445,82336,11358,81390,11358,81390,11169,79352,1187986,1172340,ok
+Oberwolfach,t2dah_e,duplicate model reduction problem,11445,82336,11358,81390,11358,81390,11169,79352,1187986,1172340,ok
+Oberwolfach,t2dah,model reduction problem,11445,82336,11358,81390,11358,81390,11169,79352,1187986,1172340,ok
+Wang,wang3,semiconductor device problem,26064,75552,26064,75552,26064,75552,26064,75552,364929,364929,ok
+Wang,wang4,semiconductor device problem,26068,75564,26068,75564,26068,75564,26068,75564,364994,364994,ok
+Pajek,dictionary28,undirected graph,52652,89038,51373,86915,51373,86915,48465,83181,739203,735640,ok
+DIMACS10,t60k,undirected graph,60005,89440,60005,89440,60005,89440,60005,89440,177745,177745,ok
+GHS_indef,brainpc2,optimization problem,27607,82794,27607,82794,27607,82794,27607,82794,238215579,238215579,ok
+Schenk_IBMNA,c-50,optimization problem,22401,78922,22401,78922,22401,78922,22399,78920,5165197,5165197,ok
+SNAP,ca-CondMat,undirected graph,23133,93439,23106,93304,23106,93304,18376,71383,1967650,1964804,ok
+DIMACS10,vsp_befref_fxm_2_4_air02,random unweighted graph,14109,98224,14109,98224,14109,98224,14109,98224,39513847,39513847,ok
+DIMACS10,delaunay_n15,undirected graph,32768,98274,32768,98274,32768,98274,32768,98274,521290,521290,ok
+AG-Monien,bfly,undirected graph sequence,49152,98304,49152,98304,49152,98304,49152,98304,294912,294912,ok
+GHS_psdef,obstclae,optimization problem,40000,78804,40000,78804,40000,78804,40000,78804,235224,235224,ok
+GHS_psdef,torsion1,duplicate optimization problem,40000,78804,40000,78804,40000,78804,40000,78804,235224,235224,ok
+VDOL,lowThrust_5,optimal control problem,16262,94668,16262,94668,16262,94668,16262,94668,40999579,40999579,ok
+PARSEC,SiNa,theoretical/quantum chemistry problem,5743,96522,5743,96522,5743,96522,5743,96522,6240698,6240698,ok
+Watson,chem_master1,2D/3D problem,40401,80400,40401,80400,40401,80400,40401,80400,239998,239998,ok
+Schenk_IBMNA,c-52,optimization problem,23948,89380,23948,89380,23948,89380,23944,89376,3659646,3659646,ok
+Schenk_IBMNA,c-51,optimization problem,23196,89926,23196,89926,23196,89926,23195,89925,4448269,4448269,ok
+DIMACS10,vsp_barth5_1Ksep_50in_5Kout,random unweighted graph,32212,101805,32212,101805,32212,101805,32212,101805,563917,563917,ok
+GHS_psdef,minsurfo,optimization problem,40806,81408,40806,81408,40806,81408,40806,81408,244036,244036,ok
+GHS_indef,mario001,2D/3D problem,38434,90891,38434,90891,38434,90891,38397,90780,384081,384081,ok
+Cylshell,s3rmt3m3,structural problem,5357,100883,1398,7791,1402,7841,1256,5558,3832952,100069,ok
+VDOL,lowThrust_6,optimal control problem,16928,98973,16928,98973,16928,98973,16928,98973,44394225,44394225,ok
+TKK,g3rmt3m3,structural problem,5357,101169,938,2603,942,2632,938,2603,3853494,12363,ok
+Schenk_IBMNA,c-47,optimization problem,15343,98029,15343,98029,15343,98029,15343,98029,12761432,12761432,ok
+VDOL,lowThrust_7,optimal control problem,17378,100954,17378,100954,17378,100954,17378,100954,46740796,46740796,ok
+VDOL,lowThrust_8,optimal control problem,17702,103306,17702,103306,17702,103306,17702,103306,48491379,48491379,ok
+DIMACS10,ak2010,undirected weighted graph,45292,108549,45267,108479,45267,108479,44383,106116,1160397,1159610,ok
+Cylshell,s3rmt3m1,structural problem,5489,106090,2267,19300,2270,19345,1845,11731,4069989,341825,ok
+Cylshell,s2rmt3m1,structural problem,5489,106096,2204,18311,2207,18356,1822,11501,4069908,316334,ok
+Puri,ABACUS_shell_ud,model reduction problem,23412,97536,22610,89530,22610,89530,22610,89530,735195,622852,ok
+Puri,ABACUS_shell_ld,model reduction problem,23412,97536,22610,89530,22610,89530,22610,89530,735195,622852,ok
+Puri,ABACUS_shell_md,model reduction problem,23412,97536,22610,89530,22610,89530,22610,89530,735195,622852,ok
+Puri,ABACUS_shell_hd,model reduction problem,23412,97536,22610,89530,22610,89530,22610,89530,735195,622852,ok
+HB,bcsstk28,structural problem,4410,107307,786,3252,789,3277,774,3178,5321510,27353,ok
+VDOL,lowThrust_9,optimal control problem,18044,104783,18044,104783,18044,104783,18044,104783,50348574,50348574,ok
+VDOL,lowThrust_10,optimal control problem,18260,105931,18260,105931,18260,105931,18260,105931,51544965,51544965,ok
+VDOL,lowThrust_11,optimal control problem,18368,106799,18368,106799,18368,106799,18368,106799,52155981,52155981,ok
+VDOL,lowThrust_12,optimal control problem,18458,107170,18458,107170,18458,107170,18458,107170,52658999,52658999,ok
+VDOL,lowThrust_13,optimal control problem,18476,107317,18476,107317,18476,107317,18476,107317,52761756,52761756,ok
+FIDAP,ex35,computational fluid dynamics problem,19716,104246,17274,71699,17276,71721,17274,71699,1195910,572183,ok
+GHS_indef,spmsrtls,statistical/mathematical problem,29995,99976,19997,39991,20007,40041,19997,39991,569833,119966,ok
+DIMACS10,nh2010,undirected weighted graph,48837,117275,48812,117210,48812,117210,48239,115675,707641,707073,ok
+SNAP,ca-HepPh,undirected graph,12008,118489,11980,118119,11980,118119,9559,70690,15278011,15245657,ok
+Schenk_ISEI,nmos3,semiconductor device problem,18588,145537,18588,145537,18588,145537,18588,145537,2240526,2240526,ok
+Rothberg,struct4,structural problem,4350,116724,4350,116724,4350,116724,4350,116724,7184445,7184445,ok
+TAMU_SmartGridCenter,ACTIVSg70K,power network problem,69999,84314,69999,84314,69999,84314,69991,84298,199755,199755,ok
+DIMACS10,luxembourg_osm,undirected graph,114599,119666,114597,119662,114597,119662,114597,119662,139937,139928,ok
+Newman,cond-mat-2003,undirected weighted graph,31163,120029,25673,95950,25680,95969,24503,90288,2489239,2054270,ok
+ML_Graph,worms20_10NN,undirected weighted graph,20055,120413,20048,120331,20048,120331,19457,113722,1349999,1348592,ok
+Newman,astro-ph,undirected weighted graph,16706,121251,13693,91287,13696,91316,12934,82155,5325457,3881160,ok
+PARSEC,benzene,theoretical/quantum chemistry problem,8219,117225,8219,117225,8219,117225,8219,117225,3346662,3346662,ok
+DIMACS10,wing,undirected graph,62032,121544,62032,121544,62032,121544,62032,121544,357154,357154,ok
+HB,bcsstk25,structural problem,15439,118401,15373,117878,15373,117878,13183,80982,2084629,2075890,ok
+UTEP,Dubcova1,2D/3D problem,16129,118440,16129,118440,16129,118440,16129,118440,1890180,1890180,ok
+Pothen,tandem_vtx,structural problem,18454,117448,18454,117448,18454,117448,18454,117448,1479769,1479769,ok
+GHS_indef,a5esindl,optimization problem,60008,110000,60008,110000,60008,110000,60008,110000,87742506,87742506,ok
+FIDAP,ex19,computational fluid dynamics problem,12005,123937,9161,60824,9163,60844,8658,56102,3341174,936553,ok
+Cylshell,s1rmq4m1,structural problem,5489,128461,4159,69988,4161,70066,3728,54459,6048287,2383595,ok
+Cylshell,s3rmq4m1,structural problem,5489,128727,4056,66034,4058,66115,3563,48697,6072074,2167639,ok
+Cylshell,s2rmq4m1,structural problem,5489,128931,4155,70163,4156,70201,3554,48660,6090406,2392219,ok
+HB,cegb2802,structural problem,2802,137334,581,4380,583,4423,424,1759,15286044,87267,ok
+Oberwolfach,chipcool0,model reduction problem,20082,130534,20082,130534,20082,130534,20082,130534,1639216,1639216,ok
+Oberwolfach,chipcool1,model reduction problem,20082,130534,20082,130534,20082,130534,20082,130534,1639216,1639216,ok
+DIMACS10,vsp_sctap1-2b_and_seymourl,random unweighted graph,40174,140831,40174,140831,40174,140831,40174,140831,13451759,13451759,ok
+HB,bcsstk16,structural problem,4884,142747,1792,18594,1795,18667,1778,18251,8933620,434324,ok
+Simon,raefsky1,computational fluid dynamics problem sequence,3242,145432,1178,16862,1180,16913,1147,15818,13629365,500677,ok
+Simon,raefsky2,subsequent computational fluid dynamics problem,3242,145449,1146,15889,1149,15976,1112,14795,13632362,453825,ok
+JGD_SPG,EX5,combinatorial problem,6545,147840,6545,147840,6545,147840,6545,147840,6540240,6540240,ok
+JGD_SPG,EX6,combinatorial problem,6545,147840,6545,147840,6545,147840,6545,147840,6540240,6540240,ok
+Pajek,Reuters911,undirected weighted graph sequence,13332,148038,13331,148028,13331,148028,13213,147552,32832320,32831071,ok
+GHS_psdef,finance256,optimization problem,37376,130560,37376,130560,37376,130560,37376,130560,1518080,1518080,ok
+Schenk_IBMNA,c-60,optimization problem,43640,127465,43640,127465,43640,127465,43636,127461,5063741,5063741,ok
+GHS_indef,dixmaanl,optimization problem,60000,119999,60000,119999,60000,119999,60000,119999,359994,359994,ok
+FEMLAB,waveguide3D,electromagnetics problem,21036,141216,21036,141216,21036,141216,21036,141216,1882655,1882655,ok
+PARSEC,Na5,theoretical/quantum chemistry problem,5832,149899,5832,149899,5832,149899,5832,149899,17793984,17793984,ok
+Schenk_IBMNA,c-61,optimization problem,43618,133199,43618,133199,43618,133199,43618,133199,6806259,6806259,ok
+Boeing,crystk01,materials problem,4875,155508,1727,19504,1729,19543,1717,19199,10392059,466333,ok
+DIMACS10,rgg_n_2_15_s0,undirected random graph,32768,160240,32651,159018,32651,159018,30790,141642,1570047,1550963,ok
+Boeing,bcsstm36,structural problem,23052,154217,15271,18887,15279,18971,15219,18114,4031089,164447,ok
+HB,cegb2919,structural problem,2919,159342,611,6816,613,6884,543,5275,19751145,214095,ok
+Boeing,crystm02,materials problem,13965,154470,13965,154470,13965,154470,13965,154470,3433455,3433455,ok
+Gleich,usroads-48,undirected graph,126146,161950,126143,161942,126143,161942,126120,161887,292425,292401,ok
+Nasa,pwt,duplicate structural problem,36519,144794,36519,144794,36519,144794,36515,144774,1014836,1014836,ok
+Pothen,pwt,structural problem,36519,144794,36519,144794,36519,144794,36515,144774,1014836,1014836,ok
+GHS_psdef,pwt,duplicate structural problem,36519,144794,36519,144794,36519,144794,36515,144774,1014836,1014836,ok
+DIMACS10,fe_body,undirected graph,45087,163734,44950,163194,44950,163194,44946,163184,1153792,1150640,ok
+MaxPlanck,shallow_water1,computational fluid dynamics problem,81920,122880,81920,122880,81920,122880,81920,122880,245760,245760,ok
+MaxPlanck,shallow_water2,computational fluid dynamics problem,81920,122880,81920,122880,81920,122880,81920,122880,245760,245760,ok
+Andrianov,lpl1,optimization problem,32460,147788,32460,147788,32460,147788,32415,147536,5085729,5085729,ok
+Gleich,usroads,undirected graph,129164,165435,129152,165416,129152,165416,129113,165343,298045,298010,ok
+DIMACS10,me2010,undirected weighted graph,69518,167738,69477,167629,69477,167629,68773,165750,1013990,1012989,ok
+DIMACS10,ct2010,undirected weighted graph,67578,168176,67538,168068,67538,168068,66999,166598,954323,953514,ok
+MathWorks,Kuu,structural problem,7102,166549,2352,21926,2355,21982,1569,11572,9058746,463781,ok
+Oberwolfach,gyro_m,duplicate model reduction problem,17361,161535,17361,161535,17361,161535,16692,150351,3835590,3835590,ok
+GHS_indef,a2nnsnsl,optimization problem,80016,151107,80016,151107,80016,151107,80016,151107,91631497,91631497,ok
+GHS_indef,ncvxbqp1,optimization problem,50000,149984,50000,149984,50000,149984,49997,149966,849821,849821,ok
+GHS_psdef,cvxbqp1,optimization problem,50000,149984,50000,149984,50000,149984,49997,149966,849821,849821,ok
+FEMLAB,poisson3Da,computational fluid dynamics problem,13514,169624,13514,169624,13514,169624,13510,169549,5368710,5368710,ok
+GHS_indef,a0nsdsil,optimization problem,80016,155013,80016,155013,80016,155013,80016,155013,100475006,100475006,ok
+Schenk_IBMNA,c-53,optimization problem,30235,162452,30235,162452,30235,162452,30194,162411,83466648,83466648,ok
+Schenk_IBMNA,c-65,optimization problem,48066,156181,48066,156181,48066,156181,48016,156131,9455544,9455544,ok
+SNAP,email-Enron,directed graph,36692,183831,32113,169978,32119,169997,31580,167908,25566893,24595863,ok
+Garon,garon2,computational fluid dynamics problem,13535,180899,13535,180899,13535,180899,11827,146773,5310545,5310545,ok
+Hamm,bcircuit,circuit simulation problem,68902,153328,67932,150418,67932,150418,67326,148600,701167,686107,ok
+Cunningham,k3plates,acoustics problem,11107,183910,2213,6396,2222,6458,2213,6396,6076963,31833,ok
+DIMACS10,vsp_south31_slptsk,random unweighted graph,39668,189914,39668,189914,39668,189914,39667,189912,339234532,339234532,ok
+DIMACS10,vsp_model1_crew1_cr42_south31,random unweighted graph,45101,189976,45101,189976,45101,189976,45101,189976,334247617,334247617,ok
+Schenk_IBMNA,c-56,optimization problem,35910,172165,35910,172165,35910,172165,35906,172161,19945921,19945921,ok
+Schenk_IBMNA,c-54,optimization problem,31793,177097,31793,177097,31793,177097,31774,177078,23472389,23472389,ok
+DIMACS10,delaunay_n16,undirected graph,65536,196575,65536,196575,65536,196575,65536,196575,1042680,1042680,ok
+Nemeth,nemeth02,subsequent theoretical/quantum chemistry problem,9506,192651,9254,180108,9254,180108,9252,180065,7827434,7020725,ok
+Nemeth,nemeth03,subsequent theoretical/quantum chemistry problem,9506,192651,9254,180108,9254,180108,9252,180065,7827434,7020725,ok
+Nemeth,nemeth04,subsequent theoretical/quantum chemistry problem,9506,192651,9254,180108,9254,180108,9252,180065,7827434,7020725,ok
+Nemeth,nemeth05,subsequent theoretical/quantum chemistry problem,9506,192651,9254,180108,9254,180108,9252,180065,7827434,7020725,ok
+Nemeth,nemeth06,subsequent theoretical/quantum chemistry problem,9506,192651,9254,180108,9254,180108,9252,180065,7827434,7020725,ok
+Nemeth,nemeth07,subsequent theoretical/quantum chemistry problem,9506,192653,9254,180110,9254,180110,9253,180085,7827540,7020825,ok
+Nemeth,nemeth08,subsequent theoretical/quantum chemistry problem,9506,192655,9252,180042,9252,180042,9251,180018,7827681,7017505,ok
+Nemeth,nemeth09,subsequent theoretical/quantum chemistry problem,9506,193000,9003,168436,9004,168484,9001,168395,7859032,6307265,ok
+SNAP,ca-AstroPh,undirected graph,18772,198050,18739,197477,18739,197477,15319,157473,12749380,12714904,ok
+Andrianov,net25,optimization problem,9520,195840,9520,195840,9520,195840,9520,195840,12883110,12883110,ok
+Nemeth,nemeth10,subsequent theoretical/quantum chemistry problem,9506,195971,8658,157855,8659,157900,8657,157826,8121670,5768793,ok
+Schenk_IBMNA,c-57,optimization problem,37833,182770,37833,182770,37833,182770,37785,182722,344063896,344063896,ok
+GHS_indef,c-55,optimization problem,32780,185335,32780,185335,32780,185335,32780,185335,11747629,11747629,ok
+Dehghani,light_in_tissue,electromagnetics problem,29282,188401,29282,188401,29282,188401,14641,43440,2345304,2345304,ok
+Mycielski,mycielskian12,undirected graph,3071,203600,3071,203600,3071,203600,3071,203600,60791665,60791665,ok
+Nemeth,nemeth11,subsequent theoretical/quantum chemistry problem,9506,199379,8720,163233,8722,163316,8719,163212,8405536,6143245,ok
+DIMACS10,sd2010,undirected weighted graph,88360,205361,88328,205266,88328,205266,87829,203923,1008422,1007672,ok
+DIMACS10,nv2010,undirected weighted graph,84538,208499,84472,208318,84472,208318,83464,205555,1375183,1373403,ok
+Pothen,onera_dual,structural problem,85567,166817,85567,166817,85567,166817,85567,166817,487595,487595,ok
+GHS_indef,ncvxqp5,optimization problem,62500,187483,62500,187483,62500,187483,62500,187483,1150988,1150988,ok
+IPSO,OPF_10000,power network problem,43887,202204,36496,111403,36524,111721,36490,111358,2469407,929123,ok
+DIMACS10,wy2010,undirected weighted graph,86204,213793,86146,213634,86146,213634,85306,211332,1383574,1381700,ok
+GHS_indef,helm3d01,2D/3D problem,32226,198109,32226,198109,32226,198109,32226,198109,2861431,2861431,ok
+Botonakis,FEM_3D_thermal1,thermal problem,17880,206430,17880,206430,17880,206430,17880,206430,4726140,4726140,ok
+GHS_indef,c-63,optimization problem,44234,195235,44234,195235,44234,195235,44234,195235,11603179,11603179,ok
+GHS_indef,cont-201,optimization problem,80595,199199,80595,199199,80595,199199,80595,199199,792418,792418,ok
+Guettel,TEM27623,electromagnetics problem,27623,205923,27623,205923,27623,205923,27623,205923,2990143,2990143,ok
+Rajat,rajat15,circuit simulation problem,37261,203162,37261,203162,37261,203162,37261,203162,16211925,16211925,ok
+Schenk_IBMNA,c-66b,subsequent optimization problem,49989,197431,49989,197431,49989,197431,49983,197425,27421373,27421373,ok
+Schenk_IBMNA,c-66,optimization problem sequence,49989,197432,49989,197432,49989,197432,49984,197427,27421392,27421392,ok
+Nemeth,nemeth12,subsequent theoretical/quantum chemistry problem,9506,218656,9002,193040,9003,193090,9001,193006,10040612,8259527,ok
+FIDAP,ex40,computational fluid dynamics problem,7740,225136,7455,206346,7455,206346,7313,196609,15452555,13565916,ok
+Pothen,tandem_dual,structural problem,94069,183212,94069,183212,94069,183212,94069,183212,535180,535180,ok
+Bai,qc2534,electromagnetics problem,2534,230413,2534,230413,2534,230413,2534,230413,41671992,41671992,ok
+Nemeth,nemeth13,subsequent theoretical/quantum chemistry problem,9506,232483,8908,200859,8909,200910,8908,200859,11373167,9066168,ok
+GHS_indef,c-59,optimization problem,41282,219627,41282,219627,41282,219627,41282,219627,13770881,13770881,ok
+DIMACS10,vsp_c-60_data_cti_cs4,random unweighted graph,85830,241080,85829,241073,85829,241073,85826,241070,5655715,5655627,ok
+Nemeth,nemeth14,subsequent theoretical/quantum chemistry problem,9506,243319,9193,226437,9193,226437,9193,226437,12415447,11148074,ok
+Andrianov,fxm4_6,optimization problem,18892,239476,16927,189191,16929,189227,14595,139390,12264783,10018936,ok
+FlowIPM22,uni_chimera_i3,undirected weighted graph,100000,199848,100000,199848,100000,199848,100000,199848,850665,850665,ok
+GHS_indef,ncvxqp3,optimization problem,75000,224982,75000,224982,75000,224982,75000,224982,1497148,1497148,ok
+FlowIPM22,uni_chimera_i5,undirected weighted graph,100000,199991,100000,199991,100000,199991,100000,199991,902751,902751,ok
+Oberwolfach,t3dl_a,duplicate model reduction problem,20360,244753,20346,244615,20346,244615,20346,244615,5797022,5794080,ok
+Schenk_IBMNA,c-67,optimization problem sequence,57975,236127,57975,236127,57975,236127,57634,235786,58632024,58632024,ok
+Schenk_IBMNA,c-67b,subsequent optimization problem,57975,236304,57975,236304,57975,236304,57811,236140,58935652,58935652,ok
+Nemeth,nemeth15,subsequent theoretical/quantum chemistry problem,9506,265148,9005,235675,9006,235733,9005,235675,14699669,12263901,ok
+GHS_indef,c-58,optimization problem,37595,257478,37595,257478,37595,257478,37592,257475,38613228,38613228,ok
+JGD_Trefethen,Trefethen_20000b,combinatorial problem,19999,267218,19999,267218,19999,267218,19999,267218,6887468,6887468,ok
+JGD_Trefethen,Trefethen_20000,combinatorial problem,20000,267233,20000,267233,20000,267233,20000,267233,6887898,6887898,ok
+GHS_indef,stokes128,computational fluid dynamics problem,49666,262656,49666,262656,49666,262656,49666,262656,2609164,2609164,ok
+GHS_indef,c-62ghs,subsequent optimization problem,41731,258804,41731,258804,41731,258804,41729,258802,27521143,27521143,ok
+Schenk_IBMNA,c-62,optimization problem sequence,41731,258805,41731,258805,41731,258805,41730,258804,27521186,27521186,ok
+vanHeukelum,cage11,directed weighted graph,39082,260320,39082,260320,39082,260320,39082,260320,3598780,3598780,ok
+GHS_indef,k1_san,2D/3D problem,67759,256410,67759,256410,67759,256410,67759,256410,1867550,1867550,ok
+GHS_psdef,wathen120,random 2D/3D problem,36441,264660,36199,262016,36199,262016,35997,259828,3845970,3802378,ok
+GHS_indef,c-68,optimization problem,64810,250593,64810,250593,64810,250593,64805,250588,13003059,13003059,ok
+DIMACS10,ut2010,undirected weighted graph,115406,286033,115347,285867,115347,285867,114043,282254,1974638,1972766,ok
+GHS_indef,ncvxqp7,optimization problem,87500,262481,87500,262481,87500,262481,87500,262481,1888307,1888307,ok
+Sandia,ASIC_100ks,circuit simulation problem,99190,239850,98031,235534,98031,235534,97994,235388,2804188,2777913,ok
+Nemeth,nemeth16,subsequent theoretical/quantum chemistry problem,9506,288753,9006,257322,9007,257384,9006,257322,17383034,14573236,ok
+HB,bcsstk33,structural problem,8738,291583,4499,89793,4503,89892,4344,82142,20301857,4151225,ok
+Mulvey,finan512,economic problem,74752,261120,74752,261120,74752,261120,74752,261120,3036160,3036160,ok
+Mulvey,pfinan512,duplicate economic problem,74752,261120,74752,261120,74752,261120,74752,261120,3036160,3036160,ok
+DIMACS10,vsp_bump2_e18_aa01_model1_crew1,random unweighted graph,56438,300801,56438,300801,56438,300801,56438,300801,15857131,15857131,ok
+TSOPF,TSOPF_FS_b162_c1,power network problem,10798,302808,10798,302808,10798,302808,10692,301092,337320179,337320179,ok
+ML_Graph,k49_norm_10NN,undirected weighted graph,38547,309079,38547,309079,38547,309079,38547,309079,5983014,5983014,ok
+GHS_indef,c-69,optimization problem,67458,278228,67458,278228,67458,278228,67430,278200,18264769,18264769,ok
+DIMACS10,nd2010,undirected weighted graph,133769,312973,133696,312785,133696,312785,132596,309835,1612082,1610711,ok
+Nemeth,nemeth17,subsequent theoretical/quantum chemistry problem,9506,310057,9195,288683,9195,288683,9193,288612,20076138,18021495,ok
+DIMACS10,mt2010,undirected weighted graph,132288,319334,132228,319168,132228,319168,130978,315759,2074316,2072550,ok
+GHS_indef,blockqp1,optimization problem,60012,300011,40012,240011,40012,240011,40012,240011,2801960055,2201430055,ok
+GHS_indef,c-70,optimization problem,68924,295031,68924,295031,68924,295031,68924,295031,19904076,19904076,ok
+DIMACS10,wv2010,undirected weighted graph,135218,331461,135147,331270,135147,331270,133353,326323,2228755,2226716,ok
+TKK,cbuckle,structural problem,13681,331417,9901,168430,9905,168575,8866,133695,16145319,5828534,ok
+Andrianov,ex3sta1,optimization problem,16782,331108,12102,152228,12102,152228,12102,152228,17648104,4845518,ok
+Norris,heart2,2D/3D problem,2339,339072,601,25406,603,25558,248,2535,104647741,2737412,ok
+Norris,heart3,2D/3D problem,2339,339072,601,25406,603,25558,248,2535,104647741,2737412,ok
+DIMACS10,rgg_n_2_16_s0,undirected random graph,65536,342127,65399,340660,65399,340660,61759,304715,3575628,3551651,ok
+Nemeth,nemeth18,subsequent theoretical/quantum chemistry problem,9506,342864,9113,314188,9114,314260,9113,314188,24541528,21489936,ok
+DIMACS10,md2010,undirected weighted graph,145247,350189,145156,349949,145156,349949,143389,345238,2144221,2141962,ok
+GHS_indef,c-72,optimization problem,84064,311741,84064,311741,84064,311741,84058,311735,22537944,22537944,ok
+Schenk_IBMNA,c-64b,subsequent optimization problem,51035,328283,51035,328283,51035,328283,51035,328283,568905695,568905695,ok
+Schenk_IBMNA,c-64,optimization problem sequence,51035,328475,51035,328475,51035,328475,51035,328475,569837759,569837759,ok
+Botonakis,thermomech_TC,thermal problem,102158,304700,102158,304700,102158,304700,102158,304700,1539048,1539048,ok
+Botonakis,thermomech_TK,thermal problem,102158,304700,102158,304700,102158,304700,102158,304700,1539048,1539048,ok
+TKK,cyl6,structural problem,13681,350280,2281,8880,2290,8957,2281,8880,18007560,67260,ok
+ACUSIM,Pres_Poisson,computational fluid dynamics problem,14822,350491,11295,209597,11297,209668,7411,85770,16419416,7933323,ok
+Nemeth,nemeth01,theoretical/quantum chemistry problem sequence,9506,357774,9003,311211,9004,311302,9003,311211,27119115,21615468,ok
+Andrianov,pf2177,optimization problem,9728,357708,9728,357708,9728,357708,9728,357708,31181457,31181457,ok
+AMD,G2_circuit,circuit simulation problem,150102,288286,150102,288286,150102,288286,150102,288286,849785,849785,ok
+DIMACS10,id2010,undirected weighted graph,149842,364132,149738,363851,149738,363851,148177,359583,2425200,2421850,ok
+TSOPF,TSOPF_FS_b39_c7,power network problem,28216,361481,28216,361481,28216,361481,28185,361088,995166552,995166552,ok
+AG-Monien,brack2,2D/3D problem,62631,366559,62631,366559,62631,366559,62631,366559,4667902,4667902,ok
+PARSEC,Si5H12,theoretical/quantum chemistry problem,19896,359351,19896,359351,19896,359351,19896,359351,22280320,22280320,ok
+GHS_indef,olesnik0,2D/3D problem,88263,341593,88263,341593,88263,341593,88263,341593,2559055,2559055,ok
+Watson,Baumann,2D/3D problem,112211,324010,112211,324010,112211,324010,112211,324010,1558490,1558490,ok
+IPSO,HTC_336_9129,power network problem,226340,328541,226340,328541,226340,328541,211548,313749,115674049,115674049,ok
+Lourakis,bundle1,computer graphics/vision problem,10581,380115,3602,70501,3609,70616,3557,52797,235913301,15362992,ok
+DIMACS10,ma2010,undirected weighted graph,157508,388305,157420,388069,157420,388069,155914,384030,2288997,2286908,ok
+DIMACS10,vsp_mod2_pgp2_slptsk,random unweighted graph,101364,389368,101364,389368,101364,389368,101363,389367,22940804,22940804,ok
+IPSO,HTC_336_4438,power network problem,226340,339091,226340,339091,226340,339091,211548,324299,134175950,134175950,ok
+DIMACS10,delaunay_n17,undirected graph,131072,393176,131072,393176,131072,393176,131072,393176,2084117,2084117,ok
+DIMACS10,ky2010,undirected weighted graph,161672,393889,161585,393655,161585,393655,160006,389528,2315222,2313126,ok
+FlowIPM22,uni_chimera_i2,undirected weighted graph,100000,348987,100000,348987,100000,348987,99999,348985,2477577,2477577,ok
+Grueninger,windtunnel_evap3d,computational fluid dynamics problem,40816,476194,40816,476194,40816,476194,39406,458046,13003157,13003157,ok
+Chen,pkustk02,structural problem,10800,399600,1251,5157,1259,5228,1251,5157,34209432,42268,ok
+FlowIPM22,uni_chimera_i4,undirected weighted graph,100000,357218,100000,357218,100000,357218,100000,357218,2594942,2594942,ok
+Nemeth,nemeth19,subsequent theoretical/quantum chemistry problem,9506,404398,9502,404125,9502,404125,9500,403995,34273368,34244266,ok
+DIMACS10,fe_ocean,undirected graph,143437,409593,143437,409593,143437,409593,143437,409593,1961676,1961676,ok
+IPSO,TSC_OPF_300,power network problem,9774,405515,5772,112754,5776,113010,5523,109465,215336765,187844349,ok
+DIMACS10,nj2010,undirected weighted graph,169588,414956,169521,414780,169521,414780,168471,411923,2254039,2252444,ok
+DIMACS10,nm2010,undirected weighted graph,168609,415485,168531,415272,168531,415272,167066,411242,2627308,2624905,ok
+DIMACS10,ms2010,undirected weighted graph,171778,419990,171690,419739,171690,419739,170120,415476,2348803,2346751,ok
+GHS_indef,c-71,optimization problem,76638,391441,76638,391441,76638,391441,76621,391424,36361192,36361192,ok
+DIMACS10,vsp_vibrobox_scagr7-2c_rlfddd,random unweighted graph,77328,435586,77328,435586,77328,435586,77328,435586,21798026,21798026,ok
+PARSEC,Si10H16,theoretical/quantum chemistry problem,17077,429423,17077,429423,17077,429423,17077,429423,54836046,54836046,ok
+DIMACS10,sc2010,undirected weighted graph,181908,446580,181821,446342,181822,446345,180075,441682,2584555,2582474,ok
+TKK,tube2,structural problem,21498,437779,3584,10672,3602,10794,3584,10672,17687400,54248,ok
+DIMACS10,ar2010,undirected weighted graph,186211,452155,186105,451865,186105,451865,184543,447672,2540407,2538030,ok
+DIMACS10,ne2010,undirected weighted graph,193352,456927,193269,456696,193269,456696,192199,453750,2302906,2301174,ok
+Sandia,ASIC_100k,circuit simulation problem,99340,420678,99237,420358,99237,420358,98147,413836,8155610533,8137025809,ok
+Andrianov,net50,optimization problem,16320,464440,16320,464440,16320,464440,16320,464440,38462160,38462160,ok
+DIMACS10,wa2010,undirected weighted graph,195574,473716,195509,473540,195509,473540,194063,469568,2660202,2658711,ok
+Boeing,crystk02,materials problem,13965,477309,4782,55019,4790,55217,4765,54441,33686306,1293448,ok
+Boeing,pcrystk02,duplicate materials problem,13965,477309,4782,55019,4790,55217,4765,54441,33686306,1293448,ok
+Nemeth,nemeth20,subsequent theoretical/quantum chemistry problem,9506,481182,9506,481182,9506,481182,9501,480890,48818878,48818878,ok
+DIMACS10,co2010,undirected weighted graph,201062,487287,200961,486991,200961,486991,198958,481520,2982776,2980056,ok
+DIMACS10,or2010,undirected weighted graph,196621,489756,196538,489518,196538,489518,194720,484469,3087962,3085815,ok
+DIMACS10,la2010,undirected weighted graph,204447,490317,204361,490083,204361,490083,202930,486292,3077645,3075632,ok
+GHS_indef,cont-300,optimization problem,180895,448799,180895,448799,180895,448799,180895,448799,1788618,1788618,ok
+DIMACS10,preferentialAttachment,random undirected graph,100000,499985,100000,499985,100000,499985,100000,499985,16582675,16582675,ok
+DIMACS10,smallworld,random undirected graph,100000,499998,100000,499998,100000,499998,100000,499998,4590196,4590196,ok
+DIMACS10,G_n_pin_pout,random undirected graph,100000,501198,100000,501198,100000,501198,100000,501198,5025640,5025640,ok
+VLSI,mosfet2,semiconductor device problem,46994,673211,46994,673211,46994,673211,46994,673211,23244725,23244725,ok
+Oberwolfach,gyro_k,duplicate model reduction problem,17361,501899,5840,56580,5851,56775,5682,53405,37434406,1429917,ok
+Oberwolfach,gyro,model reduction problem,17361,501899,5840,56580,5851,56775,5682,53405,37434406,1429917,ok
+DIMACS10,ia2010,undirected weighted graph,216007,510585,215949,510418,215949,510418,215111,508150,2441854,2440550,ok
+FlowIPM22,Spielman_k100,undirected weighted graph,338402,343501,338402,343501,338402,343501,338402,343501,1030100,1030100,ok
+UTEP,Dubcova2,2D/3D problem,65025,482600,65025,482600,65025,482600,65025,482600,7760388,7760388,ok
+QY,case39,power network problem sequence,40216,516021,40216,516021,40216,516021,40185,515628,2023142204,2023142204,ok
+FIDAP,ex11,computational fluid dynamics problem,16614,540167,11553,286548,11560,286781,11130,264198,36773149,15885837,ok
+FlowIPM22,uni_chimera_i1,undirected weighted graph,100000,500296,100000,500296,100000,500296,100000,500296,4921179,4921179,ok
+DIMACS10,vsp_finan512_scagr7-2c_rlfddd,random unweighted graph,139752,552020,139752,552020,139752,552020,139752,552020,19892103,19892103,ok
+DIMACS10,ks2010,undirected weighted graph,238600,560899,238507,560652,238507,560652,237231,557179,2748981,2747079,ok
+Mancktelow,viscorocks,materials problem,37762,547942,19459,133706,19459,133706,19200,130900,16810580,1924636,ok
+Boeing,msc23052,structural problem,23052,559817,4675,23683,4695,23857,4459,19946,28353021,292333,ok
+Castrillon,denormal,counter-example problem,89400,533412,89400,533412,89400,533412,89400,533412,5841912,5841912,ok
+Rothberg,struct3,structural problem,53570,560062,41945,346184,41955,346343,41644,340543,11645267,5823096,ok
+Nemeth,nemeth21,subsequent theoretical/quantum chemistry problem,9506,582120,9500,581633,9500,581633,9492,580912,71678883,71610810,ok
+Ronis,xenon1,materials problem,48600,566260,19820,79580,19849,79854,19810,79540,13068345,590580,ok
+DIMACS10,tn2010,undirected weighted graph,240116,596983,240012,596685,240013,596687,237935,591027,3449211,3446677,ok
+DIMACS10,az2010,undirected weighted graph,241666,598047,241484,597559,241484,597559,238632,589649,3961203,3956118,ok
+DIMACS10,wi2010,undirected weighted graph,253096,604702,253005,604453,253005,604453,251494,600402,3149712,3147818,ok
+GHS_indef,boyd1,optimization problem,93279,558985,93279,558985,93279,558985,93279,558985,19918413232,19918413232,ok
+Li,li,electromagnetics problem,22695,663807,22695,663807,22695,663807,22695,663807,47846522,47846522,ok
+DIMACS10,mn2010,undirected weighted graph,259777,613551,259682,613292,259682,613292,257923,608590,3274032,3271000,ok
+Mycielski,mycielskian13,undirected graph,6143,613871,6143,613871,6143,613871,6143,613871,309486710,309486710,ok
+DIMACS10,al2010,undirected weighted graph,252266,615241,252153,614937,252153,614937,249858,608767,3592765,3590139,ok
+DIMACS10,ok2010,undirected weighted graph,269118,637074,268993,636733,268994,636736,266588,630376,3493628,3490668,ok
+Schenk_IBMNA,c-73,optimization problem sequence,169422,554926,169422,554926,169422,554926,169422,554926,1947234501,1947234501,ok
+Schenk_IBMNA,c-73b,subsequent optimization problem,169422,554926,169422,554926,169422,554926,169422,554926,1947234501,1947234501,ok
+DIMACS10,in2010,undirected weighted graph,267071,640858,266972,640586,266972,640586,265184,635759,3266642,3264523,ok
+Sandia,ASIC_320ks,circuit simulation problem,321671,515300,321671,515300,321671,515300,321671,515300,4653179,4653179,ok
+PARSEC,SiO,theoretical/quantum chemistry problem,33401,642127,33401,642127,33401,642127,33401,642127,80267438,80267438,ok
+Nemeth,nemeth22,subsequent theoretical/quantum chemistry problem,9506,674663,9505,674567,9505,674567,9499,674023,96530852,96515286,ok
+Norris,heart1,2D/3D problem,3557,690951,1067,73235,1070,73394,322,4770,294974686,12526754,ok
+DIMACS10,va2010,undirected weighted graph,285762,701064,285605,700645,285606,700648,282466,692088,4352399,4348491,ok
+DIMACS10,nc2010,undirected weighted graph,288987,708310,288828,707884,288828,707884,286042,700430,4156078,4151785,ok
+DIMACS10,ga2010,undirected weighted graph,291086,709028,290923,708599,290923,708599,287593,700078,4022896,4019303,ok
+Botonakis,thermomech_dM,thermal problem,204316,609400,204316,609400,204316,609400,204316,609400,3078096,3078096,ok
+CEMW,vfem,electromagnetics problem,93476,670580,93476,670580,93476,670580,93476,670580,9405533,9405533,ok
+VLSI,imagesensor,semiconductor device problem,118758,880365,118741,880280,118741,880280,118699,880063,13099967,13099211,ok
+DIMACS10,rgg_n_2_17_s0,undirected random graph,131072,728753,130897,726696,130897,726696,124290,656134,8107841,8071721,ok
+Oberwolfach,windscreen,model reduction problem,22692,729849,7564,78573,7579,78891,7564,78573,48690948,1645382,ok
+DIMACS10,598a,undirected graph,110971,741934,110971,741934,110971,741934,110971,741934,9650458,9650458,ok
+Simon,raefsky3,computational fluid dynamics problem,21200,733784,2650,10306,2650,10306,2650,10306,50486672,70684,ok
+Andrianov,net75,optimization problem,23120,733040,23120,733040,23120,733040,23120,733040,72859960,72859960,ok
+GHS_indef,boyd2,optimization problem,466316,610306,466316,610306,466316,610306,466316,610306,8858892513,8858892513,ok
+Nemeth,nemeth24,subsequent theoretical/quantum chemistry problem,9506,748522,9506,748522,9506,748522,9503,748179,120191848,120191848,ok
+Nemeth,nemeth23,subsequent theoretical/quantum chemistry problem,9506,748652,9226,708690,9226,708690,9225,708564,119971769,110925943,ok
+Nemeth,nemeth25,subsequent theoretical/quantum chemistry problem,9506,751126,9506,751126,9506,751126,9503,750783,120965306,120965306,ok
+Nemeth,nemeth26,subsequent theoretical/quantum chemistry problem,9506,751127,9506,751127,9506,751127,9503,750784,120965543,120965543,ok
+GHS_indef,sparsine,structural problem,50000,749494,50000,749494,50000,749494,49999,749476,24830743,24830743,ok
+DIMACS10,delaunay_n18,undirected graph,262144,786396,262144,786396,262144,786396,262144,786396,4167509,4167509,ok
+DIMACS10,mi2010,undirected weighted graph,329885,789045,329757,788710,329757,788710,327188,781896,4139024,4136532,ok
+Chen,pkustk09,structural problem,33960,774840,5660,19165,5682,19337,5660,19165,38129772,127042,ok
+LAW,dblp-2010,undirected graph,326186,807700,242948,519826,243037,520074,239228,496939,12786731,8337027,ok
+VLSI,nv1,semiconductor device problem,75468,1096604,75468,1096604,75468,1096604,75468,1096604,37504158,37504158,ok
+GHS_indef,d_pretok,2D/3D problem,182730,756256,182730,756256,182730,756256,182730,756256,5990155,5990155,ok
+Andrianov,lp1,optimization problem,534388,554516,534388,554516,534388,554516,534388,554516,31161141766,31161141766,ok
+DIMACS10,mo2010,undirected weighted graph,343565,828284,343398,827845,343398,827845,340446,819865,4622596,4618961,ok
+Cunningham,qa8fm,acoustics problem,66127,797226,66113,797091,66113,797091,66113,797091,19003857,19000981,ok
+GHS_indef,turon_m,2D/3D problem,189924,778531,189924,778531,189924,778531,189924,778531,6116387,6116387,ok
+Sandia,ASIC_680ks,circuit simulation problem,682712,823232,682712,823232,682712,823232,682712,823232,7336185,7336185,ok
+DIMACS10,ny2010,undirected weighted graph,350169,854772,350053,854461,350053,854461,348006,848876,4455235,4452684,ok
+Simon,venkat25,subsequent computational fluid dynamics problem,62424,827683,15608,45892,15608,45892,15608,45892,21285108,226551,ok
+Simon,venkat50,subsequent computational fluid dynamics problem,62424,827683,15608,45892,15608,45892,15608,45892,21285108,226551,ok
+Simon,venkat01,computational fluid dynamics problem sequence,62424,827684,15606,45878,15606,45878,15606,45878,21285160,226429,ok
+Lee,fem_filter,electromagnetics problem,74062,828572,74060,828562,74060,828562,74053,827418,180520619,180520529,ok
+Boeing,crystk03,materials problem,24696,863241,8366,96827,8382,97223,8339,95999,61962085,2258174,ok
+Boeing,pcrystk03,duplicate materials problem,24696,863241,8366,96827,8382,97223,8339,95999,61962085,2258174,ok
+Lin,Lin,structural problem,256000,755200,256000,755200,256000,755200,256000,755200,3712800,3712800,ok
+DIMACS10,oh2010,undirected weighted graph,365344,884120,365176,883667,365176,883667,362654,876777,4684144,4680534,ok
+TSOPF,TSOPF_FS_b162_c3,power network problem,30798,896688,30798,896688,30798,896688,30692,894972,2872263239,2872263239,ok
+Rothberg,cfd1,computational fluid dynamics problem,70656,877462,70656,877462,70656,877462,70656,877462,21239616,21239616,ok
+SNAP,com-Amazon,undirected graph with communities,334863,925872,334793,925587,334793,925587,328109,899190,9752186,9750303,ok
+Simon,appu,directed weighted random graph,14000,919552,14000,919552,14000,919552,14000,919552,129199921,129199921,ok
+VLSI,power9,semiconductor device problem,155376,1153802,155376,1153802,155376,1153802,155376,1153802,20038477,20038477,ok
+Sandia,ASIC_320k,circuit simulation problem,321821,829007,321821,829007,321821,829007,321821,829007,24593943801,24593943801,ok
+TSOPF,TSOPF_FS_b39_c19,power network problem,76216,979241,76216,979241,76216,979241,76185,978848,7272680280,7272680280,ok
+POLYFLOW,mixtank_new,computational fluid dynamics problem,29957,982542,29957,982542,29957,982542,21784,296955,85481081,85481081,ok
+Precima,analytics,data analytics problem,303813,876187,303813,876187,303813,876187,303614,797603,2627137349,2627137349,ok
+IPSO,TSC_OPF_1047,power network problem,8140,1004381,6626,269875,6628,270485,6014,262063,673173609,197986301,ok
+vanHeukelum,cage12,directed weighted graph,130228,951154,130228,951154,130228,951154,130228,951154,14386837,14386837,ok
+Andrianov,net100,optimization problem,29920,1001640,29920,1001640,29920,1001640,29920,1001640,116076510,116076510,ok
+HB,bcsstk30,structural problem,28924,1007284,11338,167396,11358,167867,9289,111442,83704392,6068378,ok
+DIMACS10,pa2010,undirected weighted graph,421545,1029231,421382,1028797,421382,1028797,418510,1020970,5456579,5452927,ok
+Boeing,bcsstk39,structural problem,46772,1006945,22546,247548,22565,247878,19121,167990,43157172,5837251,ok
+Schenk_ISEI,para-10,subsequent semiconductor device problem,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+Schenk_ISEI,para-5,semiconductor device problem sequence,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+Schenk_ISEI,para-6,subsequent semiconductor device problem,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+Schenk_ISEI,para-7,subsequent semiconductor device problem,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+Schenk_ISEI,para-8,subsequent semiconductor device problem,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+Schenk_ISEI,para-9,subsequent semiconductor device problem,155924,1303033,155924,1303033,155924,1303033,155924,1303033,48027486,48027486,ok
+GHS_indef,darcy003,2D/3D problem,389874,931719,389874,931719,389874,931719,389775,931422,3953193,3953193,ok
+GHS_indef,mario002,duplicate 2D/3D problem,389874,931719,389874,931719,389874,931719,389775,931422,3953193,3953193,ok
+SNAP,com-DBLP,undirected graph with communities,317080,1049866,287864,900840,287889,900962,256983,776537,21780889,18197886,ok
+AG-Monien,wave,2D/3D problem,156317,1059331,156317,1059331,156317,1059331,156316,1059325,14159987,14159987,ok
+Schenk_ISEI,barrier2-1,semiconductor device problem sequence,113076,1359386,113076,1359386,113076,1359386,113076,1359386,62757591,62757591,ok
+Schenk_ISEI,barrier2-2,subsequent semiconductor device problem,113076,1359386,113076,1359386,113076,1359386,113076,1359386,62757591,62757591,ok
+Schenk_ISEI,barrier2-3,subsequent semiconductor device problem,113076,1359386,113076,1359386,113076,1359386,113076,1359386,62757591,62757591,ok
+Schenk_ISEI,barrier2-4,subsequent semiconductor device problem,113076,1359386,113076,1359386,113076,1359386,113076,1359386,62757591,62757591,ok
+GHS_psdef,oilpan,structural problem,73752,1037403,39636,159468,39667,159942,30143,53572,41189955,2581471,ok
+DIMACS10,144,undirected graph,144649,1074393,144649,1074393,144649,1074393,144649,1074393,15420324,15420324,ok
+Schenk_ISEI,barrier2-10,subsequent semiconductor device problem,115625,1394896,115625,1394896,115625,1394896,115625,1394896,75224753,75224753,ok
+Schenk_ISEI,barrier2-11,subsequent semiconductor device problem,115625,1394896,115625,1394896,115625,1394896,115625,1394896,75224753,75224753,ok
+Schenk_ISEI,barrier2-12,subsequent semiconductor device problem,115625,1394896,115625,1394896,115625,1394896,115625,1394896,75224753,75224753,ok
+Schenk_ISEI,barrier2-9,semiconductor device problem sequence,115625,1394896,115625,1394896,115625,1394896,115625,1394896,75224753,75224753,ok
+Gupta,gupta1,optimization problem,31802,1066204,31802,1066204,31802,1066204,31616,866491,2134664876,2134664876,ok
+DIMACS10,il2010,undirected weighted graph,451554,1082232,451428,1081880,451428,1081880,449460,1076521,5296919,5294272,ok
+PARSEC,H2O,theoretical/quantum chemistry problem,67024,1074856,67024,1074856,67024,1074856,67024,1074856,34172280,34172280,ok
+GHS_indef,exdata_1,optimization problem,6001,1131750,6001,1131750,6001,1131750,6001,1131750,1692005250,1692005250,ok
+DIMACS10,citationCiteseer,undirected graph,268495,1156647,268495,1156647,268495,1156647,267487,1153438,44400333,44400333,ok
+GHS_psdef,vanbody,structural problem,47072,1140992,14814,138702,14845,139044,13353,105521,61510811,3618162,ok
+Bova,rma10,computational fluid dynamics problem,46835,1144056,26124,301998,26143,302466,21941,196627,72681817,8155183,ok
+Schenk_IBMNA,c-big,optimization problem,345241,997809,345241,997809,345241,997809,345165,997733,234038214,234038214,ok
+DIMACS10,fl2010,undirected weighted graph,484481,1173147,484138,1172263,484138,1172263,477509,1155083,7443031,7434342,ok
+FEMLAB,poisson3Db,computational fluid dynamics problem,85623,1144663,85623,1144663,85623,1144663,85613,1144445,38726825,38726825,ok
+TSOPF,TSOPF_FS_b162_c4,power network problem,40798,1193898,40798,1193898,40798,1193898,40692,1192182,5075366186,5075366186,ok
+Andrianov,net4-1,optimization problem,88343,1176692,88343,1176692,88343,1176692,88221,1176509,351584380,351584380,ok
+DIMACS10,vsp_msc10848_300sep_100in_1Kout,random unweighted graph,21996,1221028,21988,1220370,21988,1220370,6885,121679,161068603,160958595,ok
+Bodendiek,CurlCurl_1,model reduction problem,226451,1122810,226451,1122810,226451,1122810,226451,1122810,10130399,10130399,ok
+Chen,pkustk06,structural problem,43164,1264302,7194,32122,7222,32411,7194,32122,86147784,316529,ok
+Andrianov,net125,optimization problem,36720,1270240,36720,1270240,36720,1270240,36720,1270240,168111810,168111810,ok
+Williams,cop20k_A,2D/3D problem,121192,1262244,82109,575456,82109,575456,81998,573936,36105039,12305597,ok
+Sandia,ASIC_680k,circuit simulation problem,682862,1587721,682862,1587721,682862,1587721,682862,1587721,145992587003,145992587003,ok
+Nasa,nasasrb,structural problem,54870,1311227,25206,280138,25242,280955,24954,275813,63353983,6350503,ok
+Oberwolfach,filter3D,model reduction problem,106437,1300371,106368,1299014,106368,1299014,106224,1296228,39024261,38977980,ok
+GHS_indef,helm2d03,2D/3D problem,392257,1174839,392257,1174839,392257,1174839,392257,1174839,5866563,5866563,ok
+Andrianov,ins2,optimization problem,309412,1221036,309412,1221036,309412,1221036,309412,1221036,53926453155,53926453155,ok
+Botonakis,thermomech_dK,thermal problem,204316,1320956,102160,304711,102160,304711,102160,304711,15968744,1539134,ok
+GHS_psdef,ramage02,computational fluid dynamics problem,16830,1424761,15787,1331071,15787,1331071,4939,117146,263314890,246410735,ok
+Schenk_ISEI,para-4,semiconductor device problem,153226,1876782,153226,1876782,153226,1876782,153226,1876782,69509977,69509977,ok
+SNAP,roadNet-PA,undirected graph,1090920,1541898,1090376,1540767,1090376,1540767,1089932,1539542,3390667,3387994,ok
+Rothberg,cfd2,computational fluid dynamics problem,123440,1480983,123440,1480983,123440,1480983,123440,1480983,34988622,34988622,ok
+DIMACS10,rgg_n_2_18_s0,undirected random graph,262144,1547283,261882,1544029,261882,1544029,249281,1400716,18276906,18216873,ok
+DIMACS10,belgium_osm,undirected graph,1441295,1549970,1441193,1549766,1441193,1549766,1441192,1549764,1958644,1958227,ok
+TSOPF,TSOPF_FS_b39_c30,power network problem,120216,1545521,120216,1545521,120216,1545521,120185,1545128,18099870929,18099870929,ok
+Andrianov,net150,optimization problem,43520,1538840,43520,1538840,43520,1538840,43520,1538840,228965860,228965860,ok
+Chen,pkustk03,structural problem,63336,1533540,10556,38200,10597,38543,10556,38200,77140776,258701,ok
+DIMACS10,delaunay_n19,undirected graph,524288,1572823,524288,1572823,524288,1572823,524288,1572823,8333417,8333417,ok
+Chen,pkustk08,structural problem,22209,1602231,6651,146084,6665,146563,6651,146084,271628763,7777652,ok
+ND,nd3k,2D/3D problem,9000,1635345,9000,1635345,9000,1635345,9000,1635345,633075222,633075222,ok
+DNVS,shipsec8,structural problem,114919,1594317,100852,1305421,100867,1305726,94556,1200754,52181495,40582913,ok
+DIMACS10,m14b,undirected graph,214765,1679018,214765,1679018,214765,1679018,214763,1679008,25626687,25626687,ok
+PARSEC,GaAsH6,theoretical/quantum chemistry problem,61349,1660230,61349,1660230,61349,1660230,61349,1660230,643937814,643937814,ok
+Botonakis,FEM_3D_thermal2,thermal problem,147900,1670700,147900,1670700,147900,1670700,147900,1670700,37559100,37559100,ok
+DIMACS10,ca2010,undirected weighted graph,710145,1744683,709807,1743741,709808,1743744,704315,1728607,9814202,9805881,ok
+Embree,ifiss_mat,computational fluid dynamics,96307,1757245,96301,1757197,96301,1757197,76895,1205072,70952664,70951570,ok
+UTEP,Dubcova3,2D/3D problem,146689,1744977,65031,482678,65159,484172,65031,482678,47376696,7762259,ok
+Wissgott,parabolic_fem,computational fluid dynamics problem,525825,1574400,525825,1574400,525825,1574400,525825,1574400,7859711,7859711,ok
+Mycielski,mycielskian14,undirected graph,12287,1847756,12287,1847756,12287,1847756,12287,1847756,1568754187,1568754187,ok
+TKK,s4dkt3m2,structural problem,90449,1831506,15251,45250,15323,45754,15251,45250,72666348,224249,ok
+DNVS,ship_003,structural problem,121728,1827654,115065,1645422,115071,1645583,111430,1566152,65627696,55491257,ok
+SNAP,roadNet-TX,undirected graph,1393383,1921660,1392462,1919818,1392462,1919818,1391811,1918075,4128025,4123882,ok
+Ronis,xenon2,materials problem,157464,1854612,64188,259884,64279,260762,64170,259812,43136109,1940868,ok
+DNVS,ship_001,structural problem,34920,1930788,22927,813486,22939,814294,19302,602505,260919246,71131486,ok
+Williams,cant,2D/3D problem,62451,1972466,62174,1963401,62174,1963401,62174,1963401,128794613,128189400,ok
+DIMACS10,vsp_bcsstk30_500sep_10in_1Kout,random unweighted graph,58348,2016578,58343,2016235,58343,2016235,20791,264407,167551021,167511954,ok
+AG-Monien,debr,undirected graph sequence,1048576,2097149,1048576,2097149,1048576,2097149,1048576,2097149,6291440,6291440,ok
+Chen,pkustk04,structural problem,55590,2081535,8791,54775,8838,55280,8791,54775,495573144,3761081,ok
+Um,offshore,electromagnetics problem,259789,1991442,259789,1991442,259789,1991442,259789,1991442,29567037,29567037,ok
+Gupta,gupta2,optimization problem,62064,2093111,62064,2093111,62064,2093111,61692,1702759,4072475455,4072475455,ok
+Chen,pkustk10,structural problem,80676,2114154,13446,53124,13498,53577,13446,53124,110431512,374712,ok
+Williams,pdb1HYS,weighted undirected graph,36417,2154174,12425,247635,12449,248596,12349,244411,271180599,10391131,ok
+Oberwolfach,t3dh_a,duplicate model reduction problem,79171,2136467,78319,2101840,78320,2101886,74614,1945422,121521193,119171882,ok
+Oberwolfach,t3dh_e,duplicate model reduction problem,79171,2136467,78319,2101840,78320,2101886,74614,1945422,121521193,119171882,ok
+Oberwolfach,t3dh,model reduction problem,79171,2136467,78319,2101840,78320,2101886,74614,1945422,121521193,119171882,ok
+TSOPF,TSOPF_FS_b300,power network problem,29214,2196173,29214,2196173,29214,2196173,29015,2193454,7006745085,7006745085,ok
+TSOPF,TSOPF_FS_b300_c1,power network problem,29214,2196173,29214,2196173,29214,2196173,29015,2193454,7006745085,7006745085,ok
+GHS_psdef,s3dkq4m2,structural problem,90449,2168638,77245,1552374,77259,1552980,72570,1364105,103068976,62390702,ok
+DNVS,thread,structural problem,29736,2207572,14269,604693,14285,605622,13204,557385,358492108,62319282,ok
+DIMACS10,tx2010,undirected weighted graph,914231,2228136,913682,2226650,913684,2226656,905237,2204184,12884042,12870013,ok
+CEMW,tmt_unsym,electromagnetics problem,917825,1833488,917825,1833488,917825,1833488,917825,1833488,5495246,5495246,ok
+DNVS,shipsec5,structural problem,179860,2209372,160657,1759981,160676,1760341,150726,1578730,62722482,43730218,ok
+TKK,engine,structural problem,143571,2281251,47857,237520,47951,238572,47857,237520,90666093,2877646,ok
+GHS_psdef,apache2,structural problem,715176,2051347,715176,2051347,715176,2051347,715176,2051347,9788255,9788255,ok
+DIMACS10,netherlands_osm,undirected graph,2216688,2441238,2216638,2441137,2216638,2441137,2216627,2441115,3310689,3310477,ok
+DIMACS10,kron_g500-logn16,undirected multigraph,65536,2456071,65536,2456071,65536,2456071,65535,2456070,3380815492,3380815492,ok
+McRae,ecology2,2D/3D problem,999999,1997996,999999,1997996,999999,1997996,999999,1997996,5987986,5987986,ok
+McRae,ecology1,2D/3D problem,1000000,1998000,1000000,1998000,1000000,1998000,1000000,1998000,5988004,5988004,ok
+FreeFieldTechnologies,mono_500Hz,acoustics problem,169410,2432193,161124,2199846,161124,2199846,160980,2196428,93569732,81266522,ok
+CEMW,tmt_sym,electromagnetics problem,726713,2177124,726713,2177124,726713,2177124,726713,2177124,11236458,11236458,ok
+PARSEC,Si34H36,theoretical/quantum chemistry problem,97569,2529405,97569,2529405,97569,2529405,97569,2529405,360440430,360440430,ok
+Chen,pkustk11,structural problem,87804,2565054,14634,65154,14691,65688,14634,65154,174812256,642366,ok
+QLi,largebasis,optimization problem,440020,2560040,440020,2560040,440020,2560040,440020,2560040,27520160,27520160,ok
+Koutsovasilis,F2,structural problem,71505,2611390,28287,446845,28330,448064,27433,414834,238533629,18774841,ok
+Oberwolfach,boneS01,model reduction problem,127224,2694689,109164,2248171,109180,2248536,101716,2036902,121542690,96655842,ok
+VLSI,radiation,semiconductor device problem,223104,3646872,223104,3646872,223104,3646872,223104,3646872,138570874,138570874,ok
+SNAP,roadNet-CA,undirected graph,1971281,2766607,1968448,2762861,1968450,2762863,1967782,2761064,5995090,5991001,ok
+PARSEC,Ga3As3H12,theoretical/quantum chemistry problem,61349,2954799,61349,2954799,61349,2954799,61349,2954799,1829878182,1829878182,ok
+SNAP,com-Youtube,undirected graph with communities,1134890,2987624,1133058,2983237,1133059,2983239,1130827,2977869,1474482560,1474413847,ok
+PARSEC,Ga10As10H30,theoretical/quantum chemistry problem,113081,3001276,113081,3001276,113081,3001276,113081,3001276,539994954,539994954,ok
+DIMACS10,NACA0015,undirected graph,1039183,3114818,1039183,3114818,1039183,3114818,1039183,3114818,15938975,15938975,ok
+DIMACS10,delaunay_n20,undirected graph,1048576,3145686,1048576,3145686,1048576,3145686,1048576,3145686,16664872,16664872,ok
+DIMACS10,rgg_n_2_19_s0,undirected random graph,524288,3269766,523933,3265108,523933,3265108,499855,2974878,40806064,40715025,ok
+Chen,pkustk13,structural problem,94893,3260967,31872,356919,31936,358280,31872,356919,271668354,9547758,ok
+DIMACS10,auto,undirected graph,448695,3314611,448695,3314611,448695,3314611,448691,3314579,47308968,47308968,ok
+Schenk_ISEI,ohne2,semiconductor device problem,181343,3908702,181343,3908702,181343,3908702,128936,1842419,199278901,199278901,ok
+ND,nd6k,2D/3D problem,18000,3439658,18000,3439658,18000,3439658,18000,3439658,1382709546,1382709546,ok
+GHS_psdef,bmw7st_1,structural problem,141347,3588526,34144,251271,34242,252309,30507,172248,190192756,5245103,ok
+vanHeukelum,cage13,directed weighted graph,445315,3517014,445315,3517014,445315,3517014,445315,3517014,57892396,57892396,ok
+AMD,G3_circuit,circuit simulation problem,1585478,3037674,1585478,3037674,1585478,3037674,1585478,3037674,8928920,8928920,ok
+PARSEC,CO,theoretical/quantum chemistry problem,221119,3722469,221119,3722469,221119,3722469,221119,3722469,127090908,127090908,ok
+Guettel,TEM181302,electromagnetics problem,181302,3828854,92963,1007406,92963,1007406,90673,935211,183153822,24424825,ok
+PARSEC,Ge87H76,theoretical/quantum chemistry problem,112985,3889605,112985,3889605,112985,3889605,112985,3889605,723040282,723040282,ok
+FlowIPM22,Spielman_k200,undirected weighted graph,2686802,2707001,2686802,2707001,2686802,2707001,2686802,2707001,8120200,8120200,ok
+PARSEC,Ge99H100,theoretical/quantum chemistry problem,112985,4169205,112985,4169205,112985,4169205,112985,4169205,808443574,808443574,ok
+Schmid,thermal2,thermal problem,1228045,3676134,1228045,3676134,1228045,3676134,1228045,3676134,18737026,18737026,ok
+DNVS,x104,structural problem,108384,4302609,48966,943804,49018,945202,37694,564043,398346773,45245649,ok
+TSOPF,TSOPF_FS_b300_c2,power network problem,56814,4376395,56814,4376395,56814,4376395,56615,4373676,26963445232,26963445232,ok
+Bourchtein,atmosmodd,computational fluid dynamics problem,1270432,3772224,1270432,3772224,1270432,3772224,1270432,3772224,18667176,18667176,ok
+Bourchtein,atmosmodj,computational fluid dynamics problem,1270432,3772224,1270432,3772224,1270432,3772224,1270432,3772224,18667176,18667176,ok
+PARSEC,Ga19As19H42,theoretical/quantum chemistry problem,133123,4375858,133123,4375858,133123,4375858,133123,4375858,991955184,991955184,ok
+Bodendiek,CurlCurl_2,model reduction problem,806529,4057630,806529,4057630,806529,4057630,806529,4057630,37112589,37112589,ok
+Gupta,gupta3,optimization problem,16783,4653322,16640,4606104,16640,4606104,16636,4603733,15344017551,15288277828,ok
+Andrianov,pattern1,optimization problem,19242,4652095,19242,4652095,19242,4652095,17721,4592629,3632191939,3632191939,ok
+VLSI,test1,semiconductor device problem,392908,6190218,392908,6190218,392908,6190218,392908,6190218,212481914,212481914,ok
+DIMACS10,kron_g500-logn17,undirected multigraph,131072,5113985,131072,5113985,131072,5113985,131068,5113981,9761527672,9761527672,ok
+Bourchtein,atmosmodl,computational fluid dynamics problem,1489752,4415004,1489752,4415004,1489752,4415004,1489752,4415004,21805496,21805496,ok
+Bourchtein,atmosmodm,computational fluid dynamics problem,1489752,4415004,1489752,4415004,1489752,4415004,1489752,4415004,21805496,21805496,ok
+Andrianov,mip1,optimization problem,66463,5143178,64967,5073056,64967,5073056,64952,5072993,4879048513,4762324000,ok
+GHS_psdef,crankseg_1,structural problem,52804,5280703,13157,325006,13196,326861,10931,240350,1258475507,19206430,ok
+PARSEC,Si87H76,theoretical/quantum chemistry problem,240369,5210631,240369,5210631,240369,5210631,240369,5210631,410035458,410035458,ok
+Mycielski,mycielskian15,undirected graph,24575,5555555,24575,5555555,24575,5555555,24575,5555555,7926641000,7926641000,ok
+PARSEC,SiO2,theoretical/quantum chemistry problem,155331,5564086,155263,5405068,155263,5405068,155239,5350048,7113870212,6548923390,ok
+GHS_indef,bmw3_2,structural problem,227362,5530634,60797,459208,60957,460974,55473,354059,285221991,9216101,ok
+DNVS,fcondp2,structural problem,201822,5546247,33913,141456,34078,143015,33913,141456,308425884,1080564,ok
+DNVS,troll,structural problem,213453,5885829,49095,337500,49247,339485,48435,330112,336437190,5161791,ok
+Hardesty,Hardesty1,computer graphics/vision problem,938905,5604157,938905,5604157,938905,5604157,938905,5604157,61550272,61550272,ok
+DNVS,halfb,structural problem,224617,6081602,38556,160703,38727,162304,38556,160703,339393208,1246444,ok
+DIMACS10,delaunay_n21,undirected graph,2097152,6291408,2097152,6291408,2097152,6291408,2097152,6291408,33329345,33329345,ok
+Zaoui,kkt_power,optimization problem,2063494,5561669,2063494,5561669,2063494,5561669,2011216,4762092,68927249,68927249,ok
+Sinclair,3Dspectralwave2,materials problem,292008,6321632,292008,6321632,292008,6321632,292008,6321632,305741025,305741025,ok
+TSOPF,TSOPF_FS_b300_c3,power network problem,84414,6557177,84414,6557177,84414,6557177,84215,6554458,59893791649,59893791649,ok
+BenElechi,BenElechi1,2D/3D problem,245874,6452311,40987,162183,41147,163596,40985,162165,333298065,1126579,ok
+Bodendiek,CurlCurl_3,model reduction problem,1219574,6162522,1219574,6162522,1219574,6162522,1219574,6162522,56594258,56594258,ok
+DIMACS10,hugetrace-00000,undirected graph,4588484,6879133,4588484,6879133,4588484,6879133,4588484,6879133,13751080,13751080,ok
+DIMACS10,rgg_n_2_20_s0,undirected random graph,1048576,6891620,1048075,6884723,1048077,6884753,1002348,6300974,90598663,90457590,ok
+DIMACS10,italy_osm,undirected graph,6686493,7013978,6686429,7013850,6686429,7013850,6686422,7013836,8258171,8257899,ok
+GHS_psdef,crankseg_2,structural problem,63838,7042510,15519,399423,15566,401882,12002,271362,1840199480,24981135,ok
+ND,nd12k,2D/3D problem,36000,7092473,36000,7092473,36000,7092473,36000,7092473,2912110361,2912110361,ok
+Chen,pkustk14,structural problem,151926,7342289,34134,432626,34247,435236,34134,432626,866640077,16270826,ok
+PARSEC,Si41Ge41H72,theoretical/quantum chemistry problem,185639,7412813,185639,7412813,185639,7412813,185639,7412813,2081016517,2081016517,ok
+DIMACS10,venturiLevel3,undirected graph,4026819,8054237,4026819,8054237,4026819,8054237,4026819,8054237,24193267,24193267,ok
+DIMACS10,great-britain_osm,undirected graph,7733822,8156517,7733477,8155827,7733478,8155829,7733448,8155768,10189845,10188436,ok
+Janna,CoupCons3D,structural problem,416800,8430310,207748,1151321,207748,1151321,206322,1118616,432916193,21989320,ok
+DIMACS10,hugetric-00000,undirected graph,5824554,8733523,5824554,8733523,5824554,8733523,5824554,8733523,17460430,17460430,ok
+Schenk_AFE,af_0_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_1_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_2_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_3_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_4_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_5_k101,structural problem,503625,8523525,100725,300651,101118,303394,100725,300651,280384300,1497338,ok
+Schenk_AFE,af_shell1,structural problem sequence,504855,8528598,123531,501147,123895,504101,112638,388350,280049835,4057707,ok
+Schenk_AFE,af_shell2,subsequent structural problem,504855,8528598,123531,501147,123895,504101,112638,388350,280049835,4057707,ok
+Schenk_AFE,af_shell3,subsequent structural problem,504855,8528598,123531,501147,123895,504101,112638,388350,280049835,4057707,ok
+Schenk_AFE,af_shell4,subsequent structural problem,504855,8528598,123531,501147,123895,504101,112638,388350,280049835,4057707,ok
+Schenk_AFE,af_shell5,subsequent structural problem,504855,8537150,110139,381535,110522,384394,105936,338277,280607595,2503407,ok
+Schenk_AFE,af_shell6,subsequent structural problem,504855,8537150,110139,381535,110522,384394,105936,338277,280607595,2503407,ok
+Schenk_AFE,af_shell7,subsequent structural problem,504855,8537150,110139,381535,110522,384394,105936,338277,280607595,2503407,ok
+Schenk_AFE,af_shell8,subsequent structural problem,504855,8537150,110139,381535,110522,384394,105936,338277,280607595,2503407,ok
+Schenk_AFE,af_shell9,subsequent structural problem,504855,8541995,101016,301637,101411,304395,101001,301502,280924490,1503655,ok
+Belcastro,human_gene2,undirected weighted graph,14340,9027024,14340,9027024,14340,9027024,14334,9026964,24914437627,24914437627,ok
+PARSEC,Ga41As41H72,theoretical/quantum chemistry problem,268096,9110190,268096,9110190,268096,9110190,268096,9110190,2098846878,2098846878,ok
+INPRO,msdoor,structural problem,415863,9378650,96669,477733,96949,480084,79589,306702,452653675,6726214,ok
+DIMACS10,hugetric-00010,undirected graph,6592765,9885854,6592765,9885854,6592765,9885854,6592765,9885854,19765121,19765121,ok

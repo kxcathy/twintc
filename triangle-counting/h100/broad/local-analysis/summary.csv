@@ -1,0 +1,8 @@
+set,graphs,comparison,geomean,ci_lo,ci_hi,wins
+A (all),72,best scalar / quotient (per-vertex),2.817,2.754,2.895,69/72
+"A, m >= 4e6",32,best scalar / quotient (per-vertex),3.388,3.340,3.436,32/32
+"A, m < 4e6",40,best scalar / quotient (per-vertex),2.430,2.327,2.539,37/40
+B (all),19,best scalar / quotient (per-vertex),0.408,0.407,0.410,0/19
+cohort 6,6,best scalar / quotient (per-vertex),3.360,3.271,3.440,6/6
+cohort 10,10,best scalar / quotient (per-vertex),3.277,3.224,3.333,10/10
+controls,4,best scalar / quotient (per-vertex),0.436,0.433,0.440,0/4

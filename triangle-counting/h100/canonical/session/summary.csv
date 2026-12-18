@@ -1,0 +1,9 @@
+graph,e_consec/m,native,cpu_policy,policy,quotient_cpu,quotient_gpu,compact_gpu,raw_gpu,fast_quotient_cpu,fast_quotient_gpu,gap,tribit,best_ours,best_public,speedup_vs_public,quotient_cpu_vs_native
+msdoor,0.051,9.40,7.77,6.34,6.75,6.21,5.90,15.06,5.66,5.73,30.36,77.90,fast_quotient_cpu,gap,5.37,1.39
+af_shell1,0.059,6.80,6.62,5.87,5.54,6.02,5.73,13.69,4.93,5.49,18.12,70.38,fast_quotient_cpu,gap,3.68,1.23
+ldoor,0.034,21.77,17.94,14.18,13.72,13.65,12.72,32.27,12.24,12.26,64.27,169.24,fast_quotient_cpu,gap,5.25,1.59
+audikw_1,0.108,51.93,54.60,42.42,53.23,41.00,42.60,61.37,40.56,29.88,274.49,326.12,fast_quotient_gpu,gap,9.19,0.98
+Geo_1438,0.107,28.51,36.86,27.00,30.44,26.16,29.09,44.44,27.23,24.06,105.79,251.90,fast_quotient_gpu,gap,4.40,0.94
+Serena,0.106,35.27,40.53,29.05,35.26,28.64,32.25,48.26,32.02,24.92,138.63,268.21,fast_quotient_gpu,gap,5.56,1.00
+hugetric-00010,1.000,36.40,36.46,96.77,130.69,94.02,83.27,23.82,106.19,69.29,40.96,112.73,raw_gpu,gap,1.72,0.28
+nd12k,1.000,49.84,49.91,17.37,154.88,26.45,17.75,20.41,151.77,25.09,242.58,57.45,policy,tribit,3.31,0.32

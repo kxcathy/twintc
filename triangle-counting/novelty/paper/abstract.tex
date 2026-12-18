@@ -1,0 +1,27 @@
+Fast triangle counters compete on intersection kernels and treat their
+input as an arbitrary sparse graph. We show that the structure of the
+input is a second axis of speed. In finite-element and structural
+matrices, the degrees of freedom of a mesh point are numbered
+consecutively, so true twins (vertices with identical closed
+neighborhoods) occupy adjacent IDs. That the triangle count has a
+closed form on a weighted quotient that merges twins is known; what
+kept this algebra out of fast counters is the cost of finding twins
+and the lack of a rule for when that cost pays. TwinTC contributes
+(i) a counter that reuses a row's count when the next row is its twin,
+(ii) a parallel streaming build of the quotient from consecutive
+twins, on the host or on the GPU, and (iii) a cost model that decides
+within each query \emph{whether} to contract and on \emph{which side}
+of the PCIe link to build, from a 64-arc sample taken before any
+build. On an H100 node, with every preprocessing step and transfer
+charged, TwinTC is 6.8--12.8$\times$ faster than each of GAP, TriBIT
+and BTC-TC on 72 large compressible matrices selected before timing,
+and faster than each on every one of them; with BTC-TC's input
+page-locked as well, it is still 7.8--13.8$\times$ faster. On ten
+evaluation matrices, the margin over the fastest public counter splits
+into 1.27$\times$ from the baselines' preprocessing and transfer
+overheads, 2.96$\times$ from row reuse and 2.36$\times$ from
+contraction. Contraction wins on all 40 compressible matrices with at
+least 4M edges that we measured, from pageable and pinned memory
+alike. The cost model's placement threshold, recalibrated on ten
+matrices per platform, picks the faster side on 65--68 of 70 held-out
+matrices on an H100, an H200 and an RTX~4060~Ti desktop.

@@ -1,0 +1,11 @@
+-----------------
+loading CUDA 12.4
+-----------------
+
+== h100-bench
+built /work/USER/tc-h100/bin/h100-bench (sm_90, host /work/HPC_software/LMOD/gcc/12.5.0/bin/g++)
+== buildprof
+built /work/USER/tc-h100/bin/buildprof (sm_90, host /work/HPC_software/LMOD/gcc/12.5.0/bin/g++)
+== tribit
+== btc
+built gbbs-tc gktc sg2metis in /work/USER/tc-h100/bin

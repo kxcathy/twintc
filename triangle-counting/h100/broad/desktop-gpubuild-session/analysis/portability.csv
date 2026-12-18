@@ -1,0 +1,11 @@
+metric,rule,threshold,heldout_right,heldout_total,geomean_regret,device_faster
+placement end to end,published H100,0.08,37,70,1.41779,2
+build plus upload stages,published H100,0.08,36,70,1.55688,1
+placement end to end,desktop refit,1.0,68,70,1.00244,2
+build plus upload stages,desktop refit,1.0,69,70,1.00124,1
+placement end to end,calibration phase model,0.4414003131853296,69,70,1.00012,2
+build plus upload stages,calibration phase model,0.4414003131853296,68,70,1.00309,1
+placement end to end,always host,inf,68,70,1.00244,2
+build plus upload stages,always host,inf,69,70,1.00124,1
+placement end to end,always device,-inf,2,70,2.34379,2
+build plus upload stages,always device,-inf,1,70,2.63667,1

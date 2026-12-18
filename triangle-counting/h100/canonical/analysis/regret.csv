@@ -1,0 +1,9 @@
+graph,oracle,oracle_old_build,policy_routes,policy/oracle,policy/oracle_old_build,cpu_policy_routes,cpu_policy/oracle,cpu_policy/oracle_old_build
+msdoor,fast_quotient_cpu,compact_gpu,weighted_fast,"1.19 [1.12, 1.27]","1.10 [1.02, 1.19]",cpu,"1.40 [1.30, 1.52]","1.29 [1.23, 1.36]"
+af_shell1,fast_quotient_cpu,quotient_cpu,weighted_fast,"1.22 [1.10, 1.36]","1.07 [1.00, 1.13]",cpu,"1.34 [1.29, 1.40]","1.17 [1.13, 1.22]"
+ldoor,fast_quotient_gpu,compact_gpu,weighted_fast,"1.15 [1.11, 1.20]","1.11 [1.08, 1.14]",cpu,"1.50 [1.45, 1.56]","1.44 [1.40, 1.48]"
+audikw_1,fast_quotient_gpu,quotient_gpu,weighted_fast,"1.40 [1.33, 1.47]","1.01 [1.00, 1.02]",cpu,"1.86 [1.81, 1.93]","1.35 [1.31, 1.39]"
+Geo_1438,fast_quotient_gpu,quotient_gpu,weighted_fast,"1.13 [1.10, 1.17]","1.02 [0.98, 1.06]",cpu,"1.52 [1.50, 1.55]","1.37 [1.34, 1.40]"
+Serena,fast_quotient_gpu,quotient_gpu,weighted_fast,"1.17 [1.15, 1.19]","1.02 [1.00, 1.03]",cpu,"1.62 [1.58, 1.66]","1.41 [1.39, 1.42]"
+hugetric-00010,raw_gpu,raw_gpu,weighted_fast,"4.04 [3.93, 4.15]","4.04 [3.93, 4.15]",cpu,"1.53 [1.50, 1.57]","1.53 [1.50, 1.57]"
+nd12k,policy,compact_gpu,new_gpu,"1.00 [1.00, 1.00]","0.96 [0.90, 1.01]",cpu,"2.83 [2.76, 2.90]","2.71 [2.59, 2.83]"

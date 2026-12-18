@@ -1,0 +1,18 @@
+# H100 cohort candidates (one per family). Large ones are censused first; keep 4-5 compressible.
+# Mid-size compressible (already censused, e_q/m <= 0.06)
+INPRO/msdoor
+Schenk_AFE/af_shell1
+# Large structural (> 2e7 nnz, census pending)
+GHS_psdef/ldoor
+GHS_psdef/audikw_1
+Janna/Flan_1565
+Janna/Hook_1498
+Janna/Geo_1438
+Janna/Serena
+Oberwolfach/bone010
+GHS_psdef/inline_1
+Janna/Fault_639
+Janna/Emilia_923
+# Incompressible controls (e_q/m = 1.000)
+DIMACS10/hugetric-00010
+ND/nd12k

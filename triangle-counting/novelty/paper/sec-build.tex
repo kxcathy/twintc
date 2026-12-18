@@ -1,0 +1,71 @@
+\section{Parallel Construction on Host and Device}
+\label{sec:build}
+The input is a sorted, symmetric host CSR without the diagonal, the
+usual starting point of counters. Three OpenMP phases produce the
+payload of \S\ref{sec:algebra} and the host correction $\sum_aC_a$:
+certify (decide exactly which adjacent IDs are twins), emit and
+scatter.
+
+\paragraph{Certify.}
+IDs are split into 1,024-ID tiles, one task each. Adjacent IDs
+$u,u+1$ are twins iff their degrees match and their sorted rows differ
+only at one position, holding $u+1$ in the first row and $u$ in the
+second. A worker finds the first mismatch with vector comparisons and
+checks the remaining suffix; since each row is tested against both
+neighbors, certification reads it twice. A run crossing a tile
+boundary is cut in two. Both pieces remain completely joined clique
+modules, so the count stays exact, and the census (\S\ref{sec:census})
+shows that the quotient's share of edges, $e_q/m$, rises by at most
+0.0016. Each tile records its run count and a bound on its forward
+entries, and a prefix sum over tiles assigns global run IDs. Each
+vertex also receives its tile-local run rank, so the run of vertex $x$
+is $\mathit{base}[x/1024]+\mathit{rank}[x]$.
+
+\paragraph{Emit.}
+For each run, the worker reads the forward part of the representative
+row, maps each entry to its run, and drops repeats of the previous run.
+Because a run's members form one contiguous block, this yields exactly
+the forward list of \S\ref{sec:algebra} with independent loads and a
+branch-free dedupe instead of the dependent \texttt{p += width[*p]}
+chain. Profiling an earlier builder showed emit, not certify, to be the
+bottleneck, with most samples on the first load of each representative
+row: certification has already streamed past those rows, and
+representatives occur about every third row, too irregularly for the
+hardware prefetcher. Emit therefore prefetches the representative row
+eight runs ahead; the payload is bit-identical and the contracted CPU
+query 1.23$\times$ faster (Table~\ref{tab:cohort}).
+
+\paragraph{Scatter and upload.}
+Each tile writes into a private buffer sized by its bound, and a final
+pass concatenates the tiles into one allocation of 32-bit offsets,
+widths and destinations, which the GPU route uploads in a single
+transfer. One warp owns a source run; its lanes intersect the forward
+lists of the run and of each forward neighbor and sum destination
+widths. A block reduction returns one 64-bit integer, to which the host
+adds its correction; a quotient without edges needs no upload. The CPU
+route computes the same sum with a private marker array per worker.
+
+\paragraph{Building on the device.}
+When the input is pre-pinned, the scalar CSR crosses the link
+quickly anyway, so a second GPU route (C-Dev) uploads it and builds the
+quotient on the device (\S\ref{sec:pricing}, P4). One warp per vertex
+applies the same twin test to the vertex and its predecessor, and a CUB
+prefix scan over the run heads assigns run IDs; runs are maximal, with
+no tile cuts. Because every run is a contiguous block starting at its
+head, the heads in a representative's row after its own block are
+exactly its forward runs, so one warp per run emits them with ballot
+compaction. The same weighted kernel then counts the quotient. The
+route uses one worst-case allocation and makes no host round trip
+before the readback. It matched the reference count on 300 random
+graphs and on every timed call.
+
+\paragraph{Cost.}
+Certification reads each row twice and emit reads each representative
+row once more, so the build does $O(n+m)$ work with $O(n)$ metadata
+and $O(n/1024)$ synchronization points. At 12 cores, certification
+alone takes 1.9--2.7$\times$ the time of a parallel read of the column
+array, and the whole build 2.7--3.9$\times$ (five compressible
+matrices). Since
+contraction must read the graph at least once, its gain over uncontracted
+counting is bounded by roughly the ratio of uncontracted time to one
+streaming read.

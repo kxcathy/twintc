@@ -1,0 +1,9 @@
+quantity,value
+uncontracted time vs m,R2=0.67 slope=0.73 rho=0.84
+uncontracted time vs e_q,R2=0.44 slope=0.52 rho=0.69
+contracted time vs m,R2=0.32 slope=0.47 rho=0.55
+contracted time vs e_q,R2=0.84 slope=0.66 rho=0.91
+"ns/edge m in [0e+00,2e+06) n=25",uncontracted=0.657 contracted=0.473
+"ns/edge m in [2e+06,4e+06) n=15",uncontracted=0.708 contracted=0.349
+"ns/edge m in [4e+06,1e+09) n=32",uncontracted=0.318 contracted=0.172
+losses (graph m e_q/m ratio),TSC_OPF_1047 1004381 0.269 0.25; cop20k_A 1262244 0.456 0.62; thermomech_dK 1320956 0.231 0.91; s3dkq4m2 2168638 0.716 0.90; shipsec5 2209372 0.797 0.68

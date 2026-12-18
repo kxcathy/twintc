@@ -1,0 +1,22 @@
+set,ratio,geomean,min,max,twintc_faster
+cohort (10),btc_pageable/rule,8.951,4.535,20.962,10/10
+cohort (10),btc_pinned/btc_pageable,0.683,0.448,0.99,0/10
+cohort (10),btc_pinned/pinned,7.774,4.468,13.449,10/10
+cohort (10),btc_pinned/pinned_hindsight,7.983,4.806,13.732,10/10
+cohort (10),btc_pinned/rule,6.115,4.054,12.736,10/10
+cohort (10),btc_resident/resident,59.957,47.463,105.538,10/10
+cohort (10),btc_kernel/resident,1.025,0.348,2.176,6/10
+large (30),btc_pageable/rule,12.671,6.464,40.274,30/30
+large (30),btc_pinned/btc_pageable,0.699,0.295,1.658,2/30
+large (30),btc_pinned/pinned,13.782,5.629,32.806,30/30
+large (30),btc_pinned/pinned_hindsight,13.758,5.578,32.806,30/30
+large (30),btc_pinned/rule,8.859,2.01,24.582,30/30
+large (30),btc_resident/resident,57.111,10.961,129.515,30/30
+large (30),btc_kernel/resident,0.454,0.305,1.672,1/30
+all (40),btc_pageable/rule,11.617,4.535,40.274,40/40
+all (40),btc_pinned/btc_pageable,0.695,0.295,1.658,2/40
+all (40),btc_pinned/pinned,11.944,4.468,32.806,40/40
+all (40),btc_pinned/pinned_hindsight,12.008,4.806,32.806,40/40
+all (40),btc_pinned/rule,8.075,2.01,24.582,40/40
+all (40),btc_resident/resident,57.809,10.961,129.515,40/40
+all (40),btc_kernel/resident,0.556,0.305,2.176,7/40

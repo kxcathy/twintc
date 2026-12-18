@@ -1,0 +1,1 @@
+raw_gpu_pinned,native_noreuse,simple_policy,policy,cpu_policy

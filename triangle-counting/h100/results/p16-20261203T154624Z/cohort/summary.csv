@@ -1,0 +1,11 @@
+graph,e_consec/m,native,fast_quotient_gpu,raw_gpu_pinned,gpu_build_pinned,gap,tribit,best_ours,best_public,speedup_vs_public
+msdoor,0.051,3.86,2.22,2.36,2.04,nan,nan,gpu_build_pinned,gap,nan
+af_shell1,0.059,2.93,1.85,2.09,1.93,nan,nan,fast_quotient_gpu,gap,nan
+ldoor,0.034,9.14,4.85,4.78,4.24,nan,nan,gpu_build_pinned,gap,nan
+audikw_1,0.108,39.29,12.80,10.92,7.33,nan,nan,gpu_build_pinned,gap,nan
+Geo_1438,0.107,22.09,8.90,6.45,6.03,nan,nan,gpu_build_pinned,gap,nan
+Serena,0.106,26.14,9.15,6.97,6.31,nan,nan,gpu_build_pinned,gap,nan
+Hook_1498,0.116,24.81,9.24,6.63,6.07,nan,nan,gpu_build_pinned,gap,nan
+inline_1,0.109,16.32,5.87,5.21,3.75,nan,nan,gpu_build_pinned,gap,nan
+Fault_639,0.149,10.76,4.74,3.19,2.98,nan,nan,gpu_build_pinned,gap,nan
+Emilia_923,0.106,14.81,5.73,4.46,4.19,nan,nan,gpu_build_pinned,gap,nan
