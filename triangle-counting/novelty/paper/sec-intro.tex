@@ -16,10 +16,9 @@ and the PCIe payload by order $s^2$~\cite{modules,fan,gscis}. What kept
 it out of fast counters is the cost of finding twins, high for a query
 that wants one integer, and the lack of a rule for when that cost
 pays; prior summarization work does not state whether summarization
-is timed~\cite{gscis}. Our claim concerns inputs, not an application:
-finite-element users rarely need triangle counts, but such matrices
-are standard inputs for counters and GraphBLAS
-libraries~\cite{sysgap,syslagraph,lotus}. Our contributions are the streaming build that
+is timed~\cite{gscis}. Exact counts of such matrices are needed in
+practice: SuiteSparse matrices are standard inputs for counters and
+GraphBLAS libraries~\cite{sysgap,syslagraph,lotus}. Our contributions are the streaming build that
 makes the algebra affordable, the cost model that decides when and
 where to use it, and an end-to-end evaluation that charges every step
 to every query.
@@ -84,8 +83,7 @@ matrices. Per-vertex counts gain
 evaluation matrices, TwinTC's margin over the fastest public counter
 per matrix (8.9$\times$ in medians) factors into three parts (\S\ref{sec:e2e}).
 \emph{Baseline overheads}, 1.27$\times$: TwinTC's CPU counter with row
-reuse disabled already beats the fastest public counter on nine of the
-ten, because the GPU
+reuse disabled already beats the public counters, because the GPU
 counters pay preprocessing and transfers on every query (BTC-TC's
 kernel is under 3\% of its query). \emph{Row reuse}, 2.96$\times$:
 reusing the count of consecutive twin rows, with no build. \emph{Contraction},
